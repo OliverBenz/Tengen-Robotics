@@ -1,0 +1,10 @@
+{
+ "source": "hardware/5_electronics/build_parts.py",
+ "printed": [
+  {
+   "name": "E01_electronics_tray",
+   "g": 19,
+   "orient": "top face on the bed, feet up"
+  }
+ ]
+}

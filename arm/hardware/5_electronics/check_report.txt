@@ -1,0 +1,16 @@
+[1] Printable:
+  [OK] E01 printable: solids 1, box 93.2 x 134.2 x 6.5, ~19 g
+[2] In the base bay (module 1 parts, from Base.FCStd):
+  [OK] tray notches at the shell's plate-bolt bosses: [(105.0, -168.0, 6.0), (105.0, -70.0, 6.0)] (from the P02 M4 inserts right of the partition)
+  [OK] tray clear of every module 1 part: clear
+  [OK] tray drops in by hand: closest side gap of the plate to the shell 0.60 mm (0.3–1.5); feet on the floor
+[3] Components (typical sizes):
+  [OK] component boxes clear of module 1 parts: clear
+  [OK] components do not overlap: none
+  [OK] components under the top plate: tallest top 50.5 vs plate underside 72.0 (3 mm room)
+  [OK] Pico USB end at the rear port: board rear edge 1.6 mm from the rear wall, x 21–71 over the port centre 70
+  [OK] bundle corner free: hose + cables reach the floor at the partition notch
+[4] Overhangs (print: top face on the bed, feet up):
+  [OK] E01 overhangs: largest 0.0 mm2
+
+RESULT: ALL CHECKS PASS

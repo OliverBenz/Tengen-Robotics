@@ -1,0 +1,227 @@
+[1] Validity and print size (A1 working area 240 x 240, height 240; a part may lie diagonally):
+  [OK] Q01_L1_hub_tail printable: solids 1, valid True, footprint 223.0 mm at 45 deg, height 50.0, ~291 g
+  [OK] Q02_J2_floor_block printable: solids 1, valid True, footprint 146.0 mm at 0 deg, height 39.5, ~346 g
+  [OK] Q03_J2_inner_sleeve printable: solids 1, valid True, footprint 34.5 mm at 0 deg, height 37.0, ~10 g
+  [OK] Q04_J2_spacer_ring printable: solids 1, valid True, footprint 37.6 mm at 0 deg, height 23.0, ~2 g
+  [OK] Q05_J2_rotor_100T_L2_root printable: solids 1, valid True, footprint 97.9 mm at 0 deg, height 38.5, ~71 g
+  [OK] Q06_J2_pusher printable: solids 1, valid True, footprint 64.8 mm at 15 deg, height 7.5, ~7 g
+  [OK] Q07_J2_cap printable: solids 1, valid True, footprint 90.0 mm at 0 deg, height 20.0, ~44 g
+  [OK] Q08_J2_collar printable: solids 1, valid True, footprint 37.6 mm at 0 deg, height 6.0, ~3 g
+  [OK] T01_J2_cassette_clip_0 printable: solids 1, valid True, footprint 19.3 mm at 0 deg, height 1.9, ~0 g
+  [OK] T01_J2_cassette_clip_1 printable: solids 1, valid True, footprint 19.3 mm at 0 deg, height 1.9, ~0 g
+  [OK] T01_J2_cassette_clip_2 printable: solids 1, valid True, footprint 19.3 mm at 0 deg, height 1.9, ~0 g
+  [OK] Q09_J2_sled printable: solids 1, valid True, footprint 118.2 mm at 0 deg, height 40.5, ~41 g
+  [OK] Q10_J2_bridge printable: solids 1, valid True, footprint 58.6 mm at 45 deg, height 8.0, ~5 g
+  [OK] Q11_J2_pulley_30T_72T printable: solids 1, valid True, footprint 49.3 mm at 0 deg, height 25.0, ~12 g
+  [OK] Q12_M2_base_plate printable: solids 1, valid True, footprint 56.7 mm at 0 deg, height 12.5, ~6 g
+  [OK] Q13_M2_upper_bracket printable: solids 1, valid True, footprint 55.2 mm at 0 deg, height 19.0, ~7 g
+  [OK] Q14_J2_stop_post_hi printable: solids 1, valid True, footprint 34.9 mm at 18 deg, height 36.0, ~8 g
+  [OK] Q14_J2_stop_post_lo printable: solids 1, valid True, footprint 30.0 mm at 75 deg, height 36.0, ~5 g
+  [OK] Q15_J2_home_switch_bracket printable: solids 1, valid True, footprint 22.0 mm at 0 deg, height 17.5, ~4 g
+  [OK] Q16_L1_cable_duct printable: solids 1, valid True, footprint 198.7 mm at 45 deg, height 53.1, ~14 g
+  [OK] Q17_L1_duct_lid printable: solids 1, valid True, footprint 139.4 mm at 45 deg, height 32.4, ~4 g
+  [OK] Q18_L1_tie_block printable: solids 1, valid True, footprint 13.2 mm at 0 deg, height 4.0, ~0 g
+  [OK] Q19_L1_hub_cover printable: solids 1, valid True, footprint 47.1 mm at 45 deg, height 4.6, ~1 g
+  [OK] Q20_J2_lower_tie printable: solids 1, valid True, footprint 34.2 mm at 0 deg, height 16.5, ~2 g
+  [OK] T02_J2_fixture_square_block printable: solids 1, valid True, footprint 60.0 mm at 0 deg, height 24.0, ~44 g
+  [OK] T03_J2_fixture_V_block printable: solids 1, valid True, footprint 82.0 mm at 0 deg, height 108.0, ~85 g
+  [OK] T04_J2_feeler_fork_st2_0 printable: solids 1, valid True, footprint 112.4 mm at 45 deg, height 14.5, ~11 g
+  [OK] T04_J2_feeler_fork_st2_1 printable: solids 1, valid True, footprint 112.4 mm at 45 deg, height 15.7, ~12 g
+  [OK] T04_J2_feeler_fork_st2_2 printable: solids 1, valid True, footprint 112.4 mm at 45 deg, height 16.9, ~13 g
+  [OK] T04_J2_feeler_fork_st2_3 printable: solids 1, valid True, footprint 69.0 mm at 42 deg, height 17.5, ~7 g
+  [OK] T04_J2_feeler_fork_st1_0 printable: solids 1, valid True, footprint 112.4 mm at 45 deg, height 18.7, ~14 g
+  [OK] T04_J2_feeler_fork_st1_1 printable: solids 1, valid True, footprint 112.4 mm at 45 deg, height 19.9, ~14 g
+  [OK] T04_J2_feeler_fork_st1_2 printable: solids 1, valid True, footprint 83.8 mm at 42 deg, height 20.7, ~10 g
+[2] Static interference (intended glue gaps are clearances; only the bearings sit on their bands at zero interference):
+  [OK] no interference: largest overlap 0.000 mm3 (limit 0.01)
+[3] Spar seating (bonded length = host material in a 1.5 mm shell around the socket bore, per spar end):
+  [OK] spar L in Q01: bonded length 142.8 mm (limit 20.0)
+  [OK] spar L in Q02: bonded length 52.5 mm (limit 20.0)
+  [OK] spar R in Q01: bonded length 142.8 mm (limit 20.0)
+  [OK] spar R in Q02: bonded length 51.9 mm (limit 20.0)
+  [OK] hub wall outside the spar bores: 2.85 mm at x = 0 (limit 2.0)
+[4] J2 tube socket and stack (single source):
+  [OK] socket length = j2_v4 IN socket_L: 21.0 mm
+  [OK] tube tilt room in the socket: 0.57 mm diametral at the largest tube over 21 mm = 27 mrad (j2_v4 'fixture room' needs the frame error, ~18 mrad)
+  [OK] tube end ledge: ledge 2.60 mm radial under the tube wall (tube r 10.5-12.5, hole r 10.5)
+  [OK] spacer ring slides over the upper band: spacer ID 35.2 vs band rib tips 34.96: 0.12 mm radial
+  [OK] sleeve bottom on the boss: sleeve/ring bottom Z 168.5 = boss top 168.5
+  [OK] glue-relief undercut volume: 237 mm3 per band vs 2 x 77 mm3 overfill (j2_v4 L22)
+[5] J2 stage-2 belt over Q01:
+  [OK] belt over the Q01 hub: hub top 166.5, belt bottom 170.5: 4.0 mm
+      (tail wall top Z 171.0: the belt ends at the intermediate, x -84.4, ahead of the wall at x -193.3)
+[6] Overhangs in the print orientation (largest unsupported down-facing face <= 60 mm2, bridges <= 30 mm):
+  [OK] Q01_L1_hub_tail overhangs: upright, hub and saddle underside on the bed; the jig-pad recess bridges core to rim; spar bores as teardrops: largest 0.0 mm2
+  [OK] Q02_J2_floor_block overhangs: upright, underside on the bed; spar sockets as teardrops, bundle hole vertical: largest 0.0 mm2
+  [OK] Q03_J2_inner_sleeve overhangs: upright, lower band down (the undercut is a 45 deg-free 1.5 mm step: a short bridge): largest 0.0 mm2
+  [OK] Q04_J2_spacer_ring overhangs: upright: largest 0.0 mm2
+  [OK] Q05_J2_rotor_100T_L2_root overhangs: INVERTED: rotor top, top flange and root top on the bed; lower 100T flange coned 45 deg, sockets teardrop apex down (= up in print), no internal shoulders: largest 0.0 mm2
+  [OK] Q06_J2_pusher overhangs: inverted: pocket side on the bed, foot up; nut slots bridge 5.9 mm: largest 1.5 mm2
+  [OK] Q07_J2_cap overhangs: inverted: roof on the bed; flange top coned 45 deg; head counterbores bridge: largest 0.0 mm2
+  [OK] Q08_J2_collar overhangs: inverted: cap face on the bed: largest 0.0 mm2
+  [OK] T01_J2_cassette_clip_0 overhangs: flat: largest 0.0 mm2
+  [OK] T01_J2_cassette_clip_1 overhangs: flat: largest 0.0 mm2
+  [OK] T01_J2_cassette_clip_2 overhangs: flat: largest 0.0 mm2
+  [OK] Q09_J2_sled overhangs: upright, plate on the bed; nut slots from the top; horizontal screw holes Ø3.4/Ø4.4: largest 16.8 mm2
+  [OK] Q10_J2_bridge overhangs: inverted: top on the bed, bearing bore open upward: largest 0.0 mm2
+  [OK] Q11_J2_pulley_30T_72T overhangs: INVERTED: flat 72T top on the bed; both lower flanges coned 45 deg: largest 0.0 mm2
+  [OK] Q12_M2_base_plate overhangs: upright, flat underside on the bed: largest 10.5 mm2
+  [OK] Q13_M2_upper_bracket overhangs: inverted: motor face on the bed, legs up: largest 0.0 mm2
+  [OK] Q14_J2_stop_post_hi overhangs: upright, foot on the bed; SUPPORTS under the finger only (14.5 mm cantilever over the belt strand, non-functional underside): largest 0.0 mm2
+  [OK] Q14_J2_stop_post_lo overhangs: upright, foot on the bed: largest 0.0 mm2
+  [OK] Q15_J2_home_switch_bracket overhangs: upright, foot on the bed; switch holes vertical: largest 0.0 mm2
+  [OK] Q16_L1_cable_duct overhangs: floor on the bed (turned by the slope), walls and wings up: largest 2.5 mm2
+  [OK] Q17_L1_duct_lid overhangs: top face on the bed, tongues up: largest 0.0 mm2
+  [OK] Q18_L1_tie_block overhangs: upright: largest 0.0 mm2
+  [OK] Q19_L1_hub_cover overhangs: inverted: plate on the bed, tongue up: largest 0.0 mm2
+  [OK] Q20_J2_lower_tie overhangs: upright, flange on the bed, stem and U-ring up: largest 21.9 mm2
+  [OK] T02_J2_fixture_square_block overhangs: upright: bar face on the bed, pads = top layer (parallel by the Z axis): largest 0.0 mm2
+  [OK] T03_J2_fixture_V_block overhangs: on its side: C profile on the bed, foot face a wall, V faces at 40 deg: largest 0.0 mm2
+  [OK] T04_J2_feeler_fork_st2_0 overhangs: flat: handle on the bed, tines up (tine height = gauge length): largest 0.0 mm2
+  [OK] T04_J2_feeler_fork_st2_1 overhangs: flat: handle on the bed, tines up (tine height = gauge length): largest 0.0 mm2
+  [OK] T04_J2_feeler_fork_st2_2 overhangs: flat: handle on the bed, tines up (tine height = gauge length): largest 0.0 mm2
+  [OK] T04_J2_feeler_fork_st2_3 overhangs: flat: handle on the bed, tines up (tine height = gauge length): largest 0.0 mm2
+  [OK] T04_J2_feeler_fork_st1_0 overhangs: flat: handle on the bed, tines up (tine height = gauge length): largest 0.0 mm2
+  [OK] T04_J2_feeler_fork_st1_1 overhangs: flat: handle on the bed, tines up (tine height = gauge length): largest 0.0 mm2
+  [OK] T04_J2_feeler_fork_st1_2 overhangs: flat: handle on the bed, tines up (tine height = gauge length): largest 0.0 mm2
+[7] Q01 over the J1 base (Base.FCStd): stationary parts under the whole swept disc, rotor parts at the home pose:
+  [OK] Q01 clears the stationary base: Q01 underside Z 121.0, highest stationary part P10_J1_housing_v4 at Z 104.0 (anywhere; the Q01 sweeps r <= 203): 17.0 mm (limit 3.0)
+  [OK] Q01 vs P19_spring_plate (rotates with Q01): 1.00 mm (J_GAP 1.0, limit 0.9)
+  [OK] Q01 vs P20_collar_nut_M34 (rotates with Q01): 1.00 mm (J_GAP 1.0, limit 0.9)
+[8] J2 rotor, cassette and bearing locators (j2_v4 sec. 1-2, m2pre L1/L12/L27):
+  [OK] lower ring drops through the rotor: passage Ø47.60 (ring Ø47), upper bore Ø47.00 undersize, sanded to the ring first; no shoulder: the lip locates the lower ring, the pusher the upper ring
+  [OK] lip on the outer-ring face only: lip r 22.3: ring shoulder r 21.7, ring OD r 23.5
+  [OK] cap inserts by free-space scan: angles [0, 120, 240] deg at r 39.5: smallest wall 3.50 mm to the spar sockets / passage / rim (limit 1.5)
+  [OK] cap screw heads beside the skirt: counterbore Ø6.5 at r 39.5: 1.35 mm to the skirt (r 34.9); 2.5 mm key straight down
+  [OK] cap seat outside the skirt (L12): flange r 34.9-45.0 on the rotor top flange
+  [OK] L2 root over the J2 belt: root bottom Z 183.0, belt top 182.0: 1.0 mm
+  [OK] spring working length = W_NOM: 12.00 mm (j1_v4 W_NOM 12.0)
+  [OK] clip thickness: 1.85 mm printed (nominal 2.00 - tol 0.15) > cap gap 1.5: holds W_PRE
+  [OK] rotating Q05 vs stationary Q02: 2.00 mm (limit 1.5)
+  [OK] rotating Q05 vs stationary Q04: 4.68 mm (limit 1.5)
+  [OK] rotating Q05 vs stationary Q03: 5.05 mm (limit 1.5)
+  [OK] rotating Q06 vs stationary Q08: 3.40 mm (limit 1.5)
+  [OK] rotating Q07 vs stationary Q08: 3.00 mm (limit 1.5)
+  [OK] rotating Q05 vs stationary Q01: 216.98 mm (limit 1.5)
+      Q05_J2_rotor_100T_L2_root: ~71 g printed (55 % of solid PETG)
+      Q06_J2_pusher: ~7 g printed (55 % of solid PETG)
+      Q07_J2_cap: ~44 g printed (55 % of solid PETG)
+      Q08_J2_collar: ~3 g printed (55 % of solid PETG)
+[9] Tail drive (l1drive_v1): float stop, gaps, travel sweeps, key paths, screw lengths:
+  [OK] upper 608 float = flat 72T top: 1.50 mm (l1drive_v1 FLOAT 1.5)
+  [OK] Q11_J2_pulley_30T_72T vs Q09_J2_sled: 1.53 mm (limit 1.4)
+  [OK] Q11_J2_pulley_30T_72T vs Q10_J2_bridge: 1.50 mm (limit 1.4)
+  [OK] Q11_J2_pulley_30T_72T vs Q13_M2_upper_bracket: 3.50 mm (limit 1.5)
+  [OK] V_20T_GT2_M2 vs Q12_M2_base_plate: 7.91 mm (limit 1.5)
+  [OK] V_belt_202x6_stage1 vs Q13_M2_upper_bracket: 1.25 mm (limit 0.5)
+  [OK] V_belt_202x6_stage1 vs Q10_J2_bridge: 3.25 mm (limit 0.5)
+  [OK] V_belt_900x10_stage2 vs Q01_L1_hub_tail: 4.25 mm (limit 1.0)
+  [OK] V_belt_900x10_stage2 vs Q09_J2_sled: 3.75 mm (limit 0.5)
+  [OK] sled travel sweep: sled group ±4.0 mm vs Q01/spars/J2: closest 0.20 mm (Q09_J2_sled vs Q01_L1_hub_tail at -4.0; the tail wall at full travel = l1drive_v1 'sled travel room')
+  [OK] M2 travel sweep: M2 group ±2.0 mm vs the sled and the fixed parts: closest 1.50 mm (V_MGN9C_carriage_M2 vs Q09_J2_sled at -2.0)
+  [OK] key path: sled carriage screw -1-1: 2.5 mm key straight down clear
+  [OK] key path: M2 carriage screw -1-1: 2.5 mm key straight down clear
+  [OK] key path: sled carriage screw -1+1: 2.5 mm key straight down clear
+  [OK] key path: M2 carriage screw -1+1: 2.5 mm key straight down clear
+  [OK] key path: sled carriage screw +1-1: 2.5 mm key straight down clear
+  [OK] key path: M2 carriage screw +1-1: 2.5 mm key straight down clear
+  [OK] key path: sled carriage screw +1+1: 2.5 mm key straight down clear
+  [OK] key path: M2 carriage screw +1+1: 2.5 mm key straight down clear
+  [OK] key path: bracket leg screw -1: 2.5 mm key straight down clear
+  [OK] key path: bridge screw -1: 2.5 mm key straight down clear
+  [OK] key path: bracket leg screw +1: 2.5 mm key straight down clear
+  [OK] key path: bridge screw +1: 2.5 mm key straight down clear
+  [OK] sled M2-rail insert at x -172 (E2 exception): plate 6.00 mm around the through hole vs insert 5.7 mm: 0.30 mm (≥ 0.3), set on a tile
+  [OK] sled M2-rail insert at x -152 (E2 exception): plate 6.00 mm around the through hole vs insert 5.7 mm: 0.30 mm (≥ 0.3), set on a tile
+  [OK] sled M2-rail insert at x -132 (E2 exception): plate 6.00 mm around the through hole vs insert 5.7 mm: 0.30 mm (≥ 0.3), set on a tile
+  [OK] sled M2-rail insert at x -112 (E2 exception): plate 6.00 mm around the through hole vs insert 5.7 mm: 0.30 mm (≥ 0.3), set on a tile
+  [OK] sled M2-rail insert at x -92 (E2 exception): plate 6.00 mm around the through hole vs insert 5.7 mm: 0.30 mm (≥ 0.3), set on a tile
+  [OK] M2 rail screw tips in the sled: M3 x 8: tip Z 154.0, sled underside 153.0
+  [OK] bracket leg screws: M3 x 16: 5.0 mm into the 5.7 mm insert (hole 6.7)
+      jack screw st2: head seat x -216.0, tip x -176.0 at Z 164.5; deepest tip x -171.8
+  [OK] jack screw st2 tip clearance: deepest tip x -171.8 (+4.2 mm: shortest step, slide toward the head) + 0.5 mm touches nothing (fails without the st2 tip pocket: the stage-1 wall face is at x -173.7)
+      jack screw st1: head seat x -193.8, tip x -148.8 at Z 176.8; deepest tip x -146.2
+  [OK] jack screw st1 tip clearance: deepest tip x -146.2 (+2.6 mm: shortest step, slide toward the head) + 1.0 mm touches nothing (fails without the st2 tip pocket: the stage-1 wall face is at x -173.7)
+[10] J2 stops and sweep (j2_v4 STOP, m2pre L18; review E3: the real rotor and cap over the range):
+  [OK] stop post hi foot on Q02: 100.0 % of the foot over the floor block
+  [OK] stop post hi insert at (256, -43) in Q02: 21.5 mm to the block edge
+  [OK] stop post hi insert at (236, -36) in Q02: 12.1 mm to the block edge
+  [OK] stop post lo foot on Q02: 100.0 % of the foot over the floor block
+  [OK] stop post lo insert at (339, -30) in Q02: 31.4 mm to the block edge
+  [OK] stop post lo insert at (359, -25) in Q02: 11.1 mm to the block edge
+  [OK] J2 root meets the pads at the stops: 163 deg: 0.00 mm, 15 deg: 0.00 mm (<= 0.05)
+  [OK] J2 sweep 1 deg inside the stops: rotor + cap + spar stubs vs posts, pads, L1 frame and tail drive: closest 0.61 mm at 16.0 deg (41 poses)
+  [OK] stop post hi vs the stage-2 belt: 2.75 mm (finger over the strand: j2_v4 2.5 nominal)
+  [OK] stop post lo vs the stage-2 belt: 10.73 mm (finger over the strand: j2_v4 2.5 nominal)
+[12] J2 home switch and cam (m2pre L19; same lever travel as the J1 cam):
+  [OK] switch bracket insert at (294, -55) in Q02: 8.6 mm to the block edge
+  [OK] switch bracket insert at (306, -55) in Q02: 8.6 mm to the block edge
+  [OK] switch bracket foot on Q02: 100.0 % of the foot over the floor block
+  [OK] home cam window: lever pressed for J2 in [10.0 .. 19.0] deg (one window from <= stop 15 - 3 (pad squeeze) to stop + 1.5 .. soft limit 20 - 1; plateau 1.9 mm into the roller, as the J1 cam)
+  [OK] switch body clear of the rotor and root: 3.83 mm at the low stop and 5 deg above (limit 1.0)
+  [OK] switch bracket vs the stage-2 belt: 6.07 mm
+[13] L1 cable path (j2_v4 sec. 0, cable_v11; m2pre L19): bends, belt, spars, duct fitting path, lowest point:
+  [OK] bundle bends: two bends R 18 (hose R_min 15, cable_v11), joined by one straight fall of 8.8 deg from x 20.8 to 279.2
+  [OK] Q17_L1_duct_lid under the stage-2 belt: 10.85 mm (j2_v4 Y2: >= 1.5)
+  [OK] Q19_L1_hub_cover under the stage-2 belt: 5.39 mm (j2_v4 Y2: >= 1.5)
+  [OK] Q16_L1_cable_duct under the stage-2 belt: 11.54 mm (j2_v4 Y2: >= 1.5)
+  [OK] Q16_L1_cable_duct between the spars: 7.26 mm to the nearer spar
+  [OK] Q17_L1_duct_lid between the spars: 9.55 mm to the nearer spar
+  [OK] duct fitting path: slides 10 mm along the slope out of the Q01 chamber, then drops 40 mm: clear
+      lowest point of the L1 group: Z 110.8 (Q16_L1_cable_duct, x 299); j2_v4 bundle centre at J2 120.5: the whole-arm sweep must use this (system model)
+  [OK] duct screw at (240, 12): M3 x 12 from below: 4.5 mm into the insert (hole 6.7); head in a Ø6.6 counterbore
+  [OK] duct screw at (270, -12): M3 x 12 from below: 4.5 mm into the insert (hole 6.7); head in a Ø6.6 counterbore
+  [OK] Q01 glue alignment line: 0.8 deep x 1.2 wide groove on the hub top Z 166.5, r 34..41 at 90 deg; cut into material (6.7 of 6.7 mm³); seen from above: free
+  [OK] J2 lower tie height: tie top Z 142.5 (j2_v4 tie_lo 142.5); free twist length to the cap tie 71.5 mm >= 50 (cable_v11 J2)
+  [OK] J2 tie insert at (324, -11): 46.0 mm to the Q02 edge, 12.0 mm from the tunnel; M3 x 8: 3 mm flange + 5 into the insert
+  [OK] J2 tie insert at (324, 11): 31.0 mm to the Q02 edge, 12.0 mm from the tunnel; M3 x 8: 3 mm flange + 5 into the insert
+[11] Mass properties (review m2pre L16): printed parts by print_mass (1.2 mm shell + 25 % infill), vendor by catalogue
+      V_NEMA17_M2                             340.0 g
+      Q02_J2_floor_block                      226.1 g
+      Q01_L1_hub_tail                         221.8 g
+      V_L1_spar_R_Al20x1_5                    113.9 g
+      V_L1_spar_L_Al20x1_5                    113.9 g
+      Q05_J2_rotor_100T_L2_root                69.2 g
+      Q09_J2_sled                              47.3 g
+      Q07_J2_cap                               43.5 g
+      V_MGN9_rail_M2                           38.0 g
+      V_MGN9_rail_L1                           38.0 g
+      V_MGN9C_carriage_sled                    26.0 g
+      V_MGN9C_carriage_M2                      26.0 g
+      not yet modelled (added): bundle along L1 (cable_v11, ~0.55 m wires + hose) 19 g, J2 home switch wires (estimate) 4 g, inserts, small screws (estimate) 15 g
+      L1 group: 1.508 kg, CG x 18 mm, Izz(J1) 0.0527 kg*m2 (v1.0 CAD: 1.178 kg, CG 69 mm, 0.0431); J2 rotating group 132 g (v1.0 rotor + L2 flange hub 213 g)
+  [OK] J1 inertia of module 2 within the cycle allowance: L1 group + J2 rotating parts at L1: 0.0646 kg*m2 vs v1.0 0.0622 x 1.15 = 0.0716 (cycle_v11 allowance); +4 %
+[15] Hardware the CAD does not draw (screws, inserts, nuts): lengths from clamp + engagement (E29), counts from the hole lists
+  [OK] screw length: cap to rotor inserts: ISO 4762 M3 x 10 x 3 (clamp 4.0 + engagement 3.0..6.5)
+  [OK] screw length: sled to the L1 carriage: ISO 4762 M3 x 5 x 4 (clamp 3.0 + engagement 2.0..2.5)
+  [OK] screw length: bridge to the sled legs: ISO 4762 M3 x 12 x 2 (clamp 8.0 + engagement 3.0..6.5)
+  [OK] screw length: M2 base plate to its carriage: ISO 4762 M3 x 5 x 4 (clamp 3.0 + engagement 2.0..2.5)
+  [OK] screw length: motor to the upper bracket: ISO 4762 M3 x 6 x 4 (clamp 2.0 + engagement 2.4..4.5)
+  [OK] screw length: upper bracket legs: ISO 4762 M3 x 16 x 2: 5.0 mm into the insert (window 3.0..6.5), clamped part on its seat (gap 0.000)
+  [OK] screw length: L1 rail into Q01: ISO 4762 M3 x 8 x 5: 5.0 mm into the insert (window 3.0..6.5), clamped part on its seat (gap 0.000)
+  [OK] screw length: M2 rail into the sled: ISO 4762 M3 x 8 x 5: 5.0 mm into the insert (window 3.0..6.5), clamped part on its seat (gap 0.000)
+  [OK] screw length: stop posts into Q02: ISO 4762 M3 x 8 x 4: 4.0 mm into the insert (window 3.0..6.5), clamped part on its seat (gap 0.000)
+  [OK] screw length: switch bracket into Q02: ISO 4762 M3 x 10 x 2 (clamp 4.0 + engagement 3.0..6.5)
+  [OK] screw length: duct wings into Q02: ISO 4762 M3 x 12 x 2: 4.5 mm into the insert (window 3.0..6.5), clamped part on its seat (gap 0.000)
+  [OK] screw length: J2 lower tie into Q02: ISO 4762 M3 x 8 x 2: 5.0 mm into the insert (window 3.0..6.5), clamped part on its seat (gap 0.000)
+      inserts: 27 x M3 (M3 rotor (cap) 3, M3 Q01 (L1 rail) 5, M3 sled (bridge legs) 2, M3 sled (M2 rail) 5, M3 M2 base plate (legs) 2, M3 Q02 (posts, switch, duct, tie) 10)
+[14] J2 bonding fixture (Step C [G2], j2_v4 sec. 6, lesson E30):
+  [OK] fixture square block on the pad annulus: 3 pads r 26.4 (annulus 19.2..33.5) touch Q01's pad face (gaps 0.00, 0.00, 0.00), overlap 0.000 mm³; the block body 1.0 mm below Q01
+  [OK] fixture square block: L1 lowered onto it: block 0.3..20 mm below its seat: overlap 0.000 mm³
+  [OK] fixture V-block on both rings: 100 deg V, apex at r 30.7: ring gaps 0.000 / 0.000 mm, overlap 0.000 mm³; closest other part 4.0 mm (Q02_J2_floor_block)
+  [OK] fixture V-block slides in along -y: 0.3..60 mm out along +y: overlap 0.000 mm³
+  [OK] fixture bar under both blocks, clear of the arm: blocks on the bar (gaps 0.000 / 0.000); closest module-2 part 10.8 mm (Q16_L1_cable_duct)
+  [OK] Step C: L1 stands on the fixture pads with the bottle on the tail: [G2] 769 g, CG (116.8, -3.6) mm; bottle through the tail-wall hole at x -197: 385..505 g keeps the CG ≥ 5 mm inside the pad triangle (x and y); bottle 30..550 g; overlap ≥ 100 g
+  [OK] Step C: the bottle hangs free beside the table edge: hang point 192 mm beyond the table edge (bar sticks out 20 mm), bottle radius 35: 157 mm clear (≥ 20); below it only the floor
+  [OK] Step G: complete L1 stands on the J1 jig pads with a bag on the tail: L1 1603 g, CG (39.9, -2.7) mm; pads r 29.5; bag at x -217: 175..380 g (window ≥ 100 g)
+  [OK] Step G: the bag hangs free above the desk: hang point 164 mm above the desk − loop 30 − bag 100 = 34 mm (≥ 20; the 0.5 l bottle, 210 mm, would stand on the desk)
+[16] J2 feeler forks T04 (review m2release M4): the nominal tine on the modelled spring, and its way in
+  [OK] st2: nominal tine (15.74 mm) seats on the washer and the wall: washer gap 0.000, wall gap 0.000 mm (Q01_L1_hub_tail); limit 0.05
+  [OK] st2: the fork has a clear way in: clear: from above, from +y, from -y; blocked: 
+  [OK] st2: fork steps cover the spring corners: 21 tines -11..+9 × 0.2 mm = 13.54..17.54 mm (j2_v4 fork range); 4 pieces
+  [OK] st1: nominal tine (19.33 mm) seats on the washer and the wall: washer gap 0.000, wall gap 0.000 mm (Q09_J2_sled); limit 0.05
+  [OK] st1: the fork has a clear way in: clear: from above; blocked: from +y by Q09_J2_sled (240.6 mm³); from -y by Q09_J2_sled (240.6 mm³)
+  [OK] st1: fork steps cover the spring corners: 16 tines -8..+7 × 0.2 mm = 17.73..20.73 mm (j2_v4 fork range); 3 pieces
+
+RESULT: ALL CHECKS PASS
+l1_under_envelope.brep sha256 1493e04fec1b09a07f8330d11e2ec317aeda9dd4412b8a344ff1c3c2e8afc630

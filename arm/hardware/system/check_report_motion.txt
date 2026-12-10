@@ -1,0 +1,32 @@
+GoArm range of motion with the real parts
+  bodies: base 184 items (incl. environment), rotor 121, L2 85
+[1] kinematics
+  [OK] cup axis at L2 from the J2 axis: 300.00 mm (L2 300)
+    saved elbow angle t2 = 112.71 deg (CCW, elbow sign +1); cup tip Z 6.0 at the bottom of the stroke
+[2] reach inside the soft limits (J1 (-50.0, 160.0), J2 (20.0, 162.0)), elbow sign +1
+  [OK] grid: 361 targets reachable: J1 -9.0..131.7, J2 23.3..160.8 deg; out: none
+  [OK] pick: 2 targets reachable: J1 -9.1..126.0, J2 116.9..116.9 deg; out: none
+  [OK] bin: 2 targets reachable: J1 -26.9..149.1, J2 122.2..122.2 deg; out: none
+[3] every target at travel height (cup tip 10 mm over a stone top, slider +78.0 mm): clearance >= 3 mm
+  [OK] moving parts vs base and environment at every target: closest 7.12 mm at (69, 100): H01_head_frame x P01_top_plate
+[4] placing on every grid point (cup tip on its stone top): head clear of the board and the other stones
+  [OK] head (cup stack excepted) clear of board and stones when placing: nothing within 15 mm at any grid point
+[5] J2 sweep over the hard stops (15.0, 163.0) (L2 spars + head, joint parts excepted, vs everything on L1), 2 deg + both stops
+  [OK] L2 spars and head clear of the stop posts and pads, 1 deg past each stop (stall): closest 1.71 mm at J2 14: V_L2_spar_R x V_stop_pad_lo_3mm_shore70 (the root, a joint part, is what lands on the pad)
+  [OK] L2 and head clear of L1 over the J2 range: closest 4.97 mm at J2 23, slider +0: V_L2_spar_L x V_6807_upper
+[6] J1 sweep over the hard stops (-60.0, 170.0) (rotor vs base and environment), 5 deg + both stops, 6 parallel workers
+    stop pads, stop block and home-switch lever left out (designed contacts: module 1 [3] home cam, [7] stop dog)
+  [OK] every J1 angle evaluated: 47 of 47
+    8 rotor/base pairs within 3 mm at J1 = 0 (joint contacts): checked to keep that distance at every angle
+    rotor/deck pair under 3 mm: P03_J1_rotor_120T_GT2_15 x P05_intermediate_pulley_pair 2.34 mm at J1 35
+    rotor/deck pair under 3 mm: P03_J1_rotor_120T_GT2_15 x P02_base_shell 2.50 mm at J1 -5
+  [OK] rotor clear of the module 1 deck and module 5 over the J1 range (>= 1.5 mm, module 1 rule): closest 2.34 mm at J1 35: P03_J1_rotor_120T_GT2_15 x P05_intermediate_pulley_pair
+  [OK] L1 clear of the environment over the J1 range (>= 3 mm): nothing within 3 mm
+  [OK] joint contacts stay put while J1 turns (no new interference): largest closing 0.00 mm J1 170: V_Al_tube_25x2x106_5 x P18_bundle_anchor 1.50 -> 1.50
+[7] J1 x J2 sweep, 5 deg: L2 and the head vs the base (D57 keep-out: cup over the top plate +15 mm = x -130..130, y -205..65 -> Z at the top of the stroke)
+  [OK] no board, tray or bin target in the keep-out zone: 0 inside
+    travel: 70 poses within 3 mm, closest 0.00 mm at J1 -50 J2 155, cup (-103, -79): V_cup_bellows_10 x P01_top_plate
+  [OK] travel: every pose near the base has the cup in the keep-out zone (Z goes up there, D57): 0 outside
+    top of stroke (J1 -60..170, J2 15..163): 4 poses within 3 mm, 4 of them at J2 > 160.8 (highest commanded: homing only) and >= 2 mm; closest 2.15 mm at J1 -10 J2 163, cup (-89, -2): HW_pull_M3x20 x HW_plate_3_M4x20 (homing only)
+  [OK] top of stroke: clear of the base (3 mm; homing-only poses 2 mm) at every pose incl. the hard stops: 0 poses
+RESULT: ALL CHECKS PASS

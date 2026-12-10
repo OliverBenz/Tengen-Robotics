@@ -1,0 +1,151 @@
+<title>L2 Tubes Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* layout: one reading column of numbered build steps; screws as a parts tray up front; pictures beside each step */
+:root {
+  --bg: #f3f4f2; --panel: #ffffff; --fg: #1d2125; --muted: #5c646c; --line: #d6dad9;
+  --accent: #d9661a; --accent-soft: #fbe6d6; --printed: #4f9a5f; --steel: #7b8794; --brass: #c08a2a; --belt: #222;
+  --later: #8a93a0;
+  --f-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15181b; --panel: #1e2226; --fg: #e8eaec; --muted: #9aa3ab; --line: #343a40;
+  --accent: #f08a3c; --accent-soft: #3a2616; --printed: #6dbb7d; --steel: #9aa7b4; --brass: #d9a443; --belt: #cfd3d6; --later: #77808b;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15181b; --panel: #1e2226; --fg: #e8eaec; --muted: #9aa3ab; --line: #343a40;
+  --accent: #f08a3c; --accent-soft: #3a2616; --printed: #6dbb7d; --steel: #9aa7b4; --brass: #d9a443; --belt: #cfd3d6; --later: #77808b;
+  color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 var(--f-body); }
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.1; }
+h2 { font-size: 22px; }
+p { margin: 0; max-width: 68ch; }
+.lead { color: var(--muted); font-size: 17px; }
+.eyebrow { font: 600 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.hero { display: grid; gap: 14px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+nav.steps { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); display: flex; flex-wrap: wrap; gap: 6px;
+  padding-block: 10px; border-bottom: 1px solid var(--line); }
+nav.steps a { font: 600 14px/1 var(--f-mono); color: var(--fg); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; background: var(--panel); }
+nav.steps a.ok { background: var(--accent-soft); border-color: var(--accent); }
+nav.steps a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.figs.four { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+figure { margin: 0; background: #f4f3ef; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 13px; color: #4b535b; padding: 6px 10px 8px; background: #f4f3ef; }
+.tray { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+.sc { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 8px; min-width: 0; }
+.sc.later { opacity: .72; }
+.sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.sc-top h3 { font: 600 20px/1.1 var(--f-mono); }
+.qty { font: 600 15px/1 var(--f-mono); color: var(--accent); white-space: nowrap; }
+.sc-draw { overflow-x: auto; }
+.sc-where { font-size: 14.5px; }
+.sc-meta { font-size: 13px; color: var(--muted); }
+svg.screw { max-width: 100%; height: auto; display: block; }
+.sc-head, .d-screw { fill: var(--accent); }
+.sc-key { fill: var(--bg); }
+.sc-washer, .d-washer { fill: var(--steel); }
+.sc-shank { fill: var(--accent); opacity: .85; }
+.sc-thread { stroke: var(--bg); stroke-width: 1; opacity: .55; }
+.sc-dim { stroke: var(--muted); stroke-width: 1; }
+.sc-dimtxt, .lbl { fill: var(--muted); font: 12px var(--f-mono); text-anchor: middle; }
+.lbl.t { fill: var(--fg); font-weight: 600; text-anchor: start; }
+.lbl.s { font-size: 11px; }
+.d-printed { fill: var(--printed); } .d-motor { fill: var(--steel); opacity: .65; }
+.d-pulley { fill: var(--panel); stroke: var(--steel); stroke-width: 3; }
+.d-belt { fill: none; stroke: var(--belt); stroke-width: 4; }
+.d-clamp { fill: var(--printed); } .d-slider { fill: var(--printed); opacity: .45; }
+.d-arrow { fill: none; stroke: var(--muted); stroke-width: 2; }
+.diagrams { overflow-x: auto; }
+.diagrams svg { max-width: 100%; height: auto; display: block; }
+svg.stack { width: 420px; } svg.diagram { width: 360px; }
+.step { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: grid; gap: 14px; scroll-margin-top: 64px; }
+.step.later { border-style: dashed; }
+.step header { display: flex; align-items: center; gap: 12px; }
+.step .no { font: 700 15px/1 var(--f-mono); color: var(--panel); background: var(--fg); border-radius: 8px; padding: 8px 10px; min-width: 2.4em; text-align: center; }
+.step.later .no { background: var(--later); }
+.step h2 { flex: 1; min-width: 0; }
+.done { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.done input { width: 18px; height: 18px; accent-color: var(--accent); }
+.body { display: grid; gap: 10px; }
+.body ul, .body ol { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 14px/1 var(--f-mono); background: var(--accent-soft); color: var(--fg); border: 1px solid var(--accent); border-radius: 999px; padding: 6px 11px; }
+.chip i { font-style: normal; color: var(--muted); }
+.chip.later { background: transparent; border-color: var(--later); }
+.tip { font-size: 14.5px; border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; color: var(--fg); }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 14.5px; width: 100%; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 12px/1.2 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+td:nth-child(2) { font-family: var(--f-mono); white-space: nowrap; }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 24px; padding: 0; margin: 0; list-style: none; font-size: 15px; }
+.tools li::before { content: "·"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+.sectionhead { display: grid; gap: 6px; }
+footer { font-size: 13px; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+<style>
+.badge { font: 600 12px/1 var(--f-mono); color: var(--fg); background: var(--panel); border: 1px dashed var(--muted); border-radius: 999px; padding: 6px 10px; white-space: nowrap; }
+.step.tube { border-left: 4px solid var(--steel); }
+nav.steps a.t { border-style: dashed; }
+.warn { font-size: 14.5px; border-left: 3px solid #c0392b; padding: 4px 0 4px 12px; font-weight: 600; }
+.split { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; display: grid; gap: 8px; }
+@media (max-width: 560px) { .step header { flex-wrap: wrap; } }
+</style>
+<div class="wrap">
+<header class="hero">
+  <span class="eyebrow">GoArm · module 3 · L2 link</span>
+  <h1>L2 tubes</h1>
+  <p class="lead">Two aluminium tubes glued between the elbow rotor and the head. No screws. Half an hour of work and one night of curing.</p>
+  <div class="legend"><span style="--c: var(--steel)">tubes, new</span><span style="--c: #c9c9c9">already mounted</span></div>
+</header>
+<section class="sectionhead"><span class="eyebrow">Before you start</span><h2>Tools and supplies</h2></section>
+<ul class="tools"><li>Hacksaw, file, 400 grit sandpaper</li><li>Slow 2-part epoxy, isopropanol</li><li>Printed tool H08 (glue stand)</li></ul>
+<nav class="steps" aria-label="Steps"><a href="#step-1">1</a><a href="#step-2">2</a><a href="#step-3">3</a></nav>
+<section class="step" id="step-1"><header><span class="no">1</span><h2>Cut the two tubes</h2><label class="done"><input type="checkbox" id="chk-1" data-step="1"> done</label></header><div class="chips"><span class="chip"><b>2 ×</b> Al tube Ø16 × 1 <i>239 mm</i></span></div><div class="body"><ol><li>Mark <b>2 × 239 mm</b> on the Ø16 × 1 aluminium tube.</li>
+<li>Cut with a hacksaw. ±1 mm is fine: the sockets leave 1 mm of end play.</li>
+<li>File the burr (the sharp cut edge) off, inside and outside, until the tube end slides into a socket without
+catching.</li></ol></div><div class="figs "><figure><img src="img/00_l2_overview.png" alt="The two L2 tubes (in colour) between the elbow and the head" loading="lazy" width="1400" height="1050"><figcaption>The two L2 tubes (in colour) between the elbow and the head</figcaption></figure></div></section><section class="step" id="step-2"><header><span class="no">2</span><h2>Dry fit</h2><label class="done"><input type="checkbox" id="chk-2" data-step="2"> done</label></header><div class="body"><ol><li>Push each tube into a J2 root socket on the elbow rotor (30 mm deep).</li>
+<li>Push its other end into an H01 socket on the head (25 mm deep).</li>
+<li>Both ends must slide in by hand. Pull the tubes out again.</li></ol></div><div class="figs "><figure><img src="img/02_root_sockets.png" alt="Root sockets on the J2 rotor, clear of the cap screws" loading="lazy" width="1400" height="1050"><figcaption>Root sockets on the J2 rotor, clear of the cap screws</figcaption></figure><figure><img src="img/03_head_sockets.png" alt="Head sockets in H01" loading="lazy" width="1400" height="1050"><figcaption>Head sockets in H01</figcaption></figure></div></section><section class="step" id="step-3"><header><span class="no">3</span><h2>Glue (after module 2 stands on the base)</h2><label class="done"><input type="checkbox" id="chk-3" data-step="3"> done</label></header><div class="chips"><span class="chip"><b>1 ×</b> H08 glue stand (printed tool)</span></div><div class="body"><ol>
+<li>Roughen the last 30 mm of each tube end with sandpaper and wipe them with isopropanol.</li>
+<li>Put epoxy into the two H01 sockets. Push the tubes in to the bottom.</li>
+<li>Put epoxy into the two root sockets. Push the head, with its tubes, onto them.</li>
+<li>Turn the arm so the head is over the table. Put the <b>H08 glue stand</b> under the head plate, so the plate sits
+flat on it.</li>
+<li>Leave it for 24 h.</li></ol></div><p class="tip">The stand sets the head level and the sockets set the distance, so there is nothing to measure.</p><div class="figs "><figure><img src="img/04_glued.png" alt="Elbow, L2 tubes and head as one rigid link" loading="lazy" width="1400" height="1050"><figcaption>Elbow, L2 tubes and head as one rigid link</figcaption></figure></div></section>
+<footer>Generated from the CAD (tube length cut from both sockets in hardware/4_head/build_parts.py; seating checked in
+hardware/system/build_assembly.py). Something does not fit? Open an issue with a photo and the part name; reprinting a part is cheap.</footer>
+</div>
+<script>
+(function () {
+  var KEY = "l2-guide-done";
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { state = {}; }
+  function mark() {
+    document.querySelectorAll("nav.steps a").forEach(function (a) {
+      a.classList.toggle("ok", !!state[a.getAttribute("href").slice(6)]);
+    });
+  }
+  document.querySelectorAll(".done input").forEach(function (box) {
+    box.checked = !!state[box.dataset.step];
+    box.addEventListener("change", function () {
+      state[box.dataset.step] = box.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+      mark();
+    });
+  });
+  mark();
+})();
+</script>

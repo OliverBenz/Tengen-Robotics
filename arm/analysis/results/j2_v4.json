@@ -1,0 +1,440 @@
+{
+ "checks": {
+  "J2 cap screw start": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "L4/E29",
+   "unit": "turns",
+   "value": 9.2
+  },
+  "J2 cassette screw tip": {
+   "limit": 0.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "L27/E29",
+   "unit": "mm",
+   "value": 1.3
+  },
+  "J2 fill on a 5 kg scale": {
+   "limit": 5000.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "L5",
+   "unit": "g",
+   "value": 4673.501532847
+  },
+  "J2 fork range": {
+   "limit": 9.041,
+   "ok": true,
+   "op": ">=",
+   "ref": "L5",
+   "unit": "mm",
+   "value": 13.538333352
+  },
+  "J2 homing current": {
+   "limit": 43.700787402,
+   "ok": true,
+   "op": "<=",
+   "ref": "P11",
+   "unit": "N",
+   "value": 36.02522284
+  },
+  "J2 pusher walls": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "E2/L23",
+   "unit": "mm",
+   "value": 1.0
+  },
+  "J2 stage 1 setting": {
+   "limit": 0.11,
+   "ok": true,
+   "op": "<=",
+   "ref": "L5/L26",
+   "unit": "-",
+   "value": 0.107926776
+  },
+  "J2 stage 2 setting": {
+   "limit": 0.1,
+   "ok": true,
+   "op": "<=",
+   "ref": "L5",
+   "unit": "-",
+   "value": 0.077746644
+  },
+  "bearings": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "belt over Q01": {
+   "limit": 1.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "Y2",
+   "unit": "mm",
+   "value": 2.0
+  },
+  "calibration": {
+   "limit": 0.75,
+   "ok": true,
+   "op": "<=",
+   "ref": "Z7/P6",
+   "unit": "mm",
+   "value": 0.695974825
+  },
+  "cap gap": {
+   "limit": 0.3,
+   "ok": true,
+   "op": ">=",
+   "ref": "P9",
+   "unit": "mm",
+   "value": 0.75
+  },
+  "cap inserts": {
+   "limit": 1.8,
+   "ok": true,
+   "op": "<=",
+   "ref": "B6",
+   "unit": "MPa",
+   "value": 0.734883796
+  },
+  "collar": {
+   "limit": 1.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "",
+   "unit": "MPa",
+   "value": 0.190985932
+  },
+  "collar hole": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "far-corner margin": {
+   "limit": 3.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "review 2026-12-08",
+   "unit": "mm",
+   "value": 3.461373718
+  },
+  "fixture room": {
+   "limit": 0.018358071,
+   "ok": true,
+   "op": ">=",
+   "ref": "L9",
+   "unit": "rad",
+   "value": 0.027142857
+  },
+  "gaps": {
+   "limit": 1.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "P9/Z13",
+   "unit": "mm",
+   "value": 1.51
+  },
+  "glue relief": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "E19/L3/L22",
+   "unit": "-",
+   "value": 3.076530612
+  },
+  "height drift": {
+   "limit": 3.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "D44/R1",
+   "unit": "mm",
+   "value": 2.559471429
+  },
+  "near-row margin": {
+   "limit": 4.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "Y7",
+   "unit": "mm",
+   "value": 6.134055696
+  },
+  "parallelism": {
+   "limit": 0.15,
+   "ok": true,
+   "op": "<=",
+   "ref": "D35/Z7",
+   "unit": "mm",
+   "value": 0.14343345
+  },
+  "preload": {
+   "limit": 20.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "B18/P3",
+   "unit": "N",
+   "value": 39.308627725
+  },
+  "preload substitute": {
+   "limit": 20.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "S3/B21",
+   "unit": "N",
+   "value": 20.500523648
+  },
+  "pusher ring": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "root sockets": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1, S2-11",
+   "unit": "MPa",
+   "value": 2.155001188
+  },
+  "sled rail": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "socket": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "spring acceptance": {
+   "limit": 16.792012152,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2/R4/K5",
+   "unit": "N",
+   "value": 19.134396774
+  },
+  "stop": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "stop post fixing": {
+   "limit": 1.8,
+   "ok": true,
+   "op": "<=",
+   "ref": "L18/B6",
+   "unit": "MPa",
+   "value": 0.815838721
+  },
+  "tensioners": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "twist length": {
+   "limit": 50.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "Z12",
+   "unit": "mm",
+   "value": 71.5
+  },
+  "z stop": {
+   "limit": 10.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "D44",
+   "unit": "mm",
+   "value": 2.85
+  }
+ },
+ "script": "j2_v4",
+ "values": {
+  "calibration_max": {
+   "ref": "",
+   "unit": "mm",
+   "value": 1.076569011
+  },
+  "calibration_p95": {
+   "ref": "",
+   "unit": "mm",
+   "value": 0.695974825
+  },
+  "cycle_mean_capped": {
+   "ref": "",
+   "unit": "s",
+   "value": 1.913113566
+  },
+  "gravity_moment": {
+   "ref": "",
+   "unit": "N*m",
+   "value": 1.211235869
+  },
+  "j2_fill_st1_g": {
+   "ref": "",
+   "unit": "g",
+   "value": 2863.508854097
+  },
+  "j2_fill_st2_g": {
+   "ref": "",
+   "unit": "g",
+   "value": 4673.501532847
+  },
+  "j2_fork_steps": {
+   "ref": "",
+   "unit": "-",
+   "value": 21.0
+  },
+  "j2_st1_Lw": {
+   "ref": "",
+   "unit": "mm",
+   "value": 19.325268909
+  },
+  "j2_st1_fork_hi": {
+   "ref": "",
+   "unit": "-",
+   "value": 7.0
+  },
+  "j2_st1_fork_lo": {
+   "ref": "",
+   "unit": "-",
+   "value": -8.0
+  },
+  "j2_st2_Lw": {
+   "ref": "",
+   "unit": "mm",
+   "value": 15.738333352
+  },
+  "j2_st2_fork_hi": {
+   "ref": "",
+   "unit": "-",
+   "value": 9.0
+  },
+  "j2_st2_fork_lo": {
+   "ref": "",
+   "unit": "-",
+   "value": -11.0
+  },
+  "mass_j2": {
+   "ref": "",
+   "unit": "g",
+   "value": 175.33693241
+  },
+  "preload_F_max": {
+   "ref": "",
+   "unit": "N",
+   "value": 157.915458648
+  },
+  "preload_F_min": {
+   "ref": "",
+   "unit": "N",
+   "value": 80.492236869
+  },
+  "preload_left_worst": {
+   "ref": "",
+   "unit": "N",
+   "value": 39.308627725
+  },
+  "preload_nominal": {
+   "ref": "",
+   "unit": "N",
+   "value": 120.059270058
+  },
+  "pusher_sigma_max": {
+   "ref": "",
+   "unit": "MPa",
+   "value": 3.137318726
+  },
+  "spring_accept_g": {
+   "ref": "",
+   "unit": "g",
+   "value": 1711.723970629
+  },
+  "st1_T0": {
+   "ref": "",
+   "unit": "N",
+   "value": 14.804672348
+  },
+  "st1_pluck": {
+   "ref": "",
+   "unit": "Hz",
+   "value": 441.341108356
+  },
+  "st1_tight": {
+   "ref": "",
+   "unit": "N",
+   "value": 22.609344695
+  },
+  "st2_T0": {
+   "ref": "",
+   "unit": "N",
+   "value": 22.96214227
+  },
+  "st2_pluck": {
+   "ref": "",
+   "unit": "Hz",
+   "value": 55.119606239
+  },
+  "st2_tight": {
+   "ref": "",
+   "unit": "N",
+   "value": 38.92428454
+  },
+  "static_safety_min": {
+   "ref": "",
+   "unit": "-",
+   "value": 11.940478194
+  },
+  "stop_overtravel": {
+   "ref": "",
+   "unit": "deg",
+   "value": 0.575335726
+  },
+  "tilt_total": {
+   "ref": "",
+   "unit": "mrad",
+   "value": 23.905574954
+  },
+  "tilt_total_mrad": {
+   "ref": "",
+   "unit": "mrad",
+   "value": 23.905574954
+  },
+  "tube_length": {
+   "ref": "",
+   "unit": "mm",
+   "value": 65.5
+  },
+  "twist_length": {
+   "ref": "",
+   "unit": "mm",
+   "value": 71.5
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

@@ -1,0 +1,22 @@
+# License of every file in the repository, by path (https://reuse.software).
+# Check with: reuse lint
+version = 1
+
+SPDX-PackageName = "Tengen-Robotics"
+SPDX-PackageSupplier = "Oliver Benz <oliver.benz@proton.me>"
+SPDX-PackageDownloadLocation = "https://github.com/OliverBenz/Tengen-Robotics"
+
+# Default: the hardware design. CAD models, exports (STEP, STL, 3MF), renders, build guides, design documents,
+# calculation results and parts data.
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 Oliver Benz"
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+# Software: CAD build scripts, calculations, generators, tests, tools, and firmware or host software to come (by
+# extension anywhere; whole firmware/ and software/ folders, so their build files are software too).
+[[annotations]]
+path = ["**/*.py", "**/*.sh", "**/*.rs", "**/*.c", "**/*.h", "**/*.cpp", "**/*.hpp", "**/*.cc", "**/*.hh", "**/*.ino",
+        "**/*.pio", "**/*.S", "**/*.cmake", "**/firmware/**", "**/software/**"]
+SPDX-FileCopyrightText = "2026 Oliver Benz"
+SPDX-License-Identifier = "AGPL-3.0-only"

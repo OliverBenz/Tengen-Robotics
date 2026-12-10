@@ -1,0 +1,221 @@
+<title>CUM Assembly Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* layout: one reading column of numbered build steps; screws as a parts tray up front; pictures beside each step */
+:root {
+  --bg: #f3f4f2; --panel: #ffffff; --fg: #1d2125; --muted: #5c646c; --line: #d6dad9;
+  --accent: #d9661a; --accent-soft: #fbe6d6; --printed: #4f9a5f; --steel: #7b8794; --brass: #c08a2a; --belt: #222;
+  --later: #8a93a0;
+  --f-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15181b; --panel: #1e2226; --fg: #e8eaec; --muted: #9aa3ab; --line: #343a40;
+  --accent: #f08a3c; --accent-soft: #3a2616; --printed: #6dbb7d; --steel: #9aa7b4; --brass: #d9a443; --belt: #cfd3d6; --later: #77808b;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15181b; --panel: #1e2226; --fg: #e8eaec; --muted: #9aa3ab; --line: #343a40;
+  --accent: #f08a3c; --accent-soft: #3a2616; --printed: #6dbb7d; --steel: #9aa7b4; --brass: #d9a443; --belt: #cfd3d6; --later: #77808b;
+  color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 var(--f-body); }
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.1; }
+h2 { font-size: 22px; }
+p { margin: 0; max-width: 68ch; }
+.lead { color: var(--muted); font-size: 17px; }
+.eyebrow { font: 600 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.hero { display: grid; gap: 14px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+nav.steps { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); display: flex; flex-wrap: wrap; gap: 6px;
+  padding-block: 10px; border-bottom: 1px solid var(--line); }
+nav.steps a { font: 600 14px/1 var(--f-mono); color: var(--fg); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; background: var(--panel); }
+nav.steps a.ok { background: var(--accent-soft); border-color: var(--accent); }
+nav.steps a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.figs.four { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+figure { margin: 0; background: #f4f3ef; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 13px; color: #4b535b; padding: 6px 10px 8px; background: #f4f3ef; }
+.tray { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+.sc { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 8px; min-width: 0; }
+.sc.later { opacity: .72; }
+.sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.sc-top h3 { font: 600 20px/1.1 var(--f-mono); }
+.qty { font: 600 15px/1 var(--f-mono); color: var(--accent); white-space: nowrap; }
+.sc-draw { overflow-x: auto; }
+.sc-where { font-size: 14.5px; }
+.sc-meta { font-size: 13px; color: var(--muted); }
+svg.screw { max-width: 100%; height: auto; display: block; }
+.sc-head, .d-screw { fill: var(--accent); }
+.sc-key { fill: var(--bg); }
+.sc-washer, .d-washer { fill: var(--steel); }
+.sc-shank { fill: var(--accent); opacity: .85; }
+.sc-thread { stroke: var(--bg); stroke-width: 1; opacity: .55; }
+.sc-dim { stroke: var(--muted); stroke-width: 1; }
+.sc-dimtxt, .lbl { fill: var(--muted); font: 12px var(--f-mono); text-anchor: middle; }
+.lbl.t { fill: var(--fg); font-weight: 600; text-anchor: start; }
+.lbl.s { font-size: 11px; }
+.d-printed { fill: var(--printed); } .d-motor { fill: var(--steel); opacity: .65; }
+.d-pulley { fill: var(--panel); stroke: var(--steel); stroke-width: 3; }
+.d-belt { fill: none; stroke: var(--belt); stroke-width: 4; }
+.d-clamp { fill: var(--printed); } .d-slider { fill: var(--printed); opacity: .45; }
+.d-arrow { fill: none; stroke: var(--muted); stroke-width: 2; }
+.diagrams { overflow-x: auto; }
+.diagrams svg { max-width: 100%; height: auto; display: block; }
+svg.stack { width: 420px; } svg.diagram { width: 360px; }
+.step { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: grid; gap: 14px; scroll-margin-top: 64px; }
+.step.later { border-style: dashed; }
+.step header { display: flex; align-items: center; gap: 12px; }
+.step .no { font: 700 15px/1 var(--f-mono); color: var(--panel); background: var(--fg); border-radius: 8px; padding: 8px 10px; min-width: 2.4em; text-align: center; }
+.step.later .no { background: var(--later); }
+.step h2 { flex: 1; min-width: 0; }
+.done { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.done input { width: 18px; height: 18px; accent-color: var(--accent); }
+.body { display: grid; gap: 10px; }
+.body ul, .body ol { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 14px/1 var(--f-mono); background: var(--accent-soft); color: var(--fg); border: 1px solid var(--accent); border-radius: 999px; padding: 6px 11px; }
+.chip i { font-style: normal; color: var(--muted); }
+.chip.later { background: transparent; border-color: var(--later); }
+.tip { font-size: 14.5px; border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; color: var(--fg); }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 14.5px; width: 100%; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 12px/1.2 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+td:nth-child(2) { font-family: var(--f-mono); white-space: nowrap; }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 24px; padding: 0; margin: 0; list-style: none; font-size: 15px; }
+.tools li::before { content: "·"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+.sectionhead { display: grid; gap: 6px; }
+footer { font-size: 13px; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+<div class="wrap">
+<header class="hero">
+  <span class="eyebrow">GoArm · module 4 · Z head</span>
+  <h1>CUM assembly guide</h1>
+  <p class="lead">The carriage-utility mechanism (CUM) is the head that lifts and lowers the suction cup. First build it
+  as a Z axis you move by hand: rail, motor, belt and slider. Steps 1–8 need no cup parts and no electronics. Steps 9–11 follow
+  when the cup, plunger and opto sensor arrive.</p>
+  <div class="legend"><span style="--c: var(--printed)">printed part, new in this step</span><span style="--c: var(--steel)">bought part, new</span>
+  <span style="--c: var(--accent)">screws and washers, new</span><span style="--c: var(--brass)">heat-set inserts</span><span style="--c: #c9c9c9">already mounted</span></div>
+</header>
+<div class="figs "><figure><img src="img/00_overview_front.png" alt="Finished head from the front (rail side)" loading="lazy" width="1400" height="1050"><figcaption>Finished head from the front (rail side)</figcaption></figure><figure><img src="img/00_overview_back.png" alt="From the back (motor side)" loading="lazy" width="1400" height="1050"><figcaption>From the back (motor side)</figcaption></figure></div>
+
+<section class="sectionhead"><span class="eyebrow">Parts tray</span><h2>Screws: all button head (ISO 7380), from your kit</h2>
+<p class="lead">24 screws for steps 1–8, drawn to scale. Lengths are measured under the head. If your kit lacks
+a length, the card says which other lengths fit (checked in the CAD).</p></section>
+<div class="tray"><article class="sc"><div class="sc-top"><h3>M2 × 6</h3><span class="qty">10×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 211 61" width="211" role="img" aria-label="M2 × 6 button head"><path class="sc-head" d="M16.6,10.0 L16.6,31.0 Q8.7,31.0 10.0,20.5 Q8.7,10.0 16.6,10.0 Z"/><rect class="sc-key" x="10.7" y="16.6" width="3.6" height="7.8" rx="1"/><rect class="sc-shank" x="16.6" y="14.5" width="36.0" height="12.0" rx="1.2"/><line class="sc-thread" x1="20.2" y1="14.5" x2="21.4" y2="26.5"/><line class="sc-thread" x1="24.0" y1="14.5" x2="25.2" y2="26.5"/><line class="sc-thread" x1="27.9" y1="14.5" x2="29.1" y2="26.5"/><line class="sc-thread" x1="31.7" y1="14.5" x2="32.9" y2="26.5"/><line class="sc-thread" x1="35.6" y1="14.5" x2="36.8" y2="26.5"/><line class="sc-thread" x1="39.4" y1="14.5" x2="40.6" y2="26.5"/><line class="sc-thread" x1="43.2" y1="14.5" x2="44.4" y2="26.5"/><line class="sc-thread" x1="47.1" y1="14.5" x2="48.3" y2="26.5"/><line class="sc-dim" x1="16.6" y1="43.0" x2="52.6" y2="43.0"/><line class="sc-dim" x1="16.6" y1="38.0" x2="16.6" y2="48.0"/><line class="sc-dim" x1="52.6" y1="38.0" x2="52.6" y2="48.0"/><text class="sc-dimtxt" x="34.6" y="58.0">6 mm</text></svg></div><p class="sc-where">MGN7 rail to H01 (rail face).</p><p class="sc-meta">Step 2 · 1.3 mm hex key · Also fits: M2 × 5.</p></article><article class="sc"><div class="sc-top"><h3>M2 × 8</h3><span class="qty">4×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 211 61" width="211" role="img" aria-label="M2 × 8 button head"><path class="sc-head" d="M16.6,10.0 L16.6,31.0 Q8.7,31.0 10.0,20.5 Q8.7,10.0 16.6,10.0 Z"/><rect class="sc-key" x="10.7" y="16.6" width="3.6" height="7.8" rx="1"/><rect class="sc-shank" x="16.6" y="14.5" width="48.0" height="12.0" rx="1.2"/><line class="sc-thread" x1="20.2" y1="14.5" x2="21.4" y2="26.5"/><line class="sc-thread" x1="24.0" y1="14.5" x2="25.2" y2="26.5"/><line class="sc-thread" x1="27.9" y1="14.5" x2="29.1" y2="26.5"/><line class="sc-thread" x1="31.7" y1="14.5" x2="32.9" y2="26.5"/><line class="sc-thread" x1="35.6" y1="14.5" x2="36.8" y2="26.5"/><line class="sc-thread" x1="39.4" y1="14.5" x2="40.6" y2="26.5"/><line class="sc-thread" x1="43.2" y1="14.5" x2="44.4" y2="26.5"/><line class="sc-thread" x1="47.1" y1="14.5" x2="48.3" y2="26.5"/><line class="sc-thread" x1="50.9" y1="14.5" x2="52.1" y2="26.5"/><line class="sc-thread" x1="54.8" y1="14.5" x2="56.0" y2="26.5"/><line class="sc-thread" x1="58.6" y1="14.5" x2="59.8" y2="26.5"/><line class="sc-thread" x1="62.4" y1="14.5" x2="63.6" y2="26.5"/><line class="sc-dim" x1="16.6" y1="43.0" x2="64.6" y2="43.0"/><line class="sc-dim" x1="16.6" y1="38.0" x2="16.6" y2="48.0"/><line class="sc-dim" x1="64.6" y1="38.0" x2="64.6" y2="48.0"/><text class="sc-dimtxt" x="40.6" y="58.0">8 mm</text></svg></div><p class="sc-where">H02 slider to the carriage, from the front.</p><p class="sc-meta">Step 6 · 1.3 mm hex key · Use exactly this length. Longer than 8 hits the rail.</p></article><article class="sc"><div class="sc-top"><h3>M3 × 6</h3><span class="qty">4×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 214 74" width="214" role="img" aria-label="M3 × 6 button head"><path class="sc-head" d="M19.9,10.0 L19.9,44.2 Q8.0,44.2 10.0,27.1 Q8.0,10.0 19.9,10.0 Z"/><rect class="sc-key" x="11.0" y="21.1" width="5.4" height="12.0" rx="1"/><rect class="sc-shank" x="19.9" y="18.1" width="36.0" height="18.0" rx="1.2"/><line class="sc-thread" x1="23.5" y1="18.1" x2="25.0" y2="36.1"/><line class="sc-thread" x1="28.3" y1="18.1" x2="29.8" y2="36.1"/><line class="sc-thread" x1="33.1" y1="18.1" x2="34.6" y2="36.1"/><line class="sc-thread" x1="37.9" y1="18.1" x2="39.4" y2="36.1"/><line class="sc-thread" x1="42.7" y1="18.1" x2="44.2" y2="36.1"/><line class="sc-thread" x1="47.5" y1="18.1" x2="49.0" y2="36.1"/><line class="sc-thread" x1="52.3" y1="18.1" x2="53.8" y2="36.1"/><line class="sc-dim" x1="19.9" y1="56.2" x2="55.9" y2="56.2"/><line class="sc-dim" x1="19.9" y1="51.2" x2="19.9" y2="61.2"/><line class="sc-dim" x1="55.9" y1="51.2" x2="55.9" y2="61.2"/><text class="sc-dimtxt" x="37.9" y="71.2">6 mm</text></svg></div><p class="sc-where">pancake motor to H01, from the rail side.</p><p class="sc-meta">Step 4 · 2 mm hex key · Use exactly this length.</p></article><article class="sc"><div class="sc-top"><h3>M3 × 10</h3><span class="qty">4×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 214 74" width="214" role="img" aria-label="M3 × 10 button head"><path class="sc-head" d="M19.9,10.0 L19.9,44.2 Q8.0,44.2 10.0,27.1 Q8.0,10.0 19.9,10.0 Z"/><rect class="sc-key" x="11.0" y="21.1" width="5.4" height="12.0" rx="1"/><rect class="sc-shank" x="19.9" y="18.1" width="60.0" height="18.0" rx="1.2"/><line class="sc-thread" x1="23.5" y1="18.1" x2="25.0" y2="36.1"/><line class="sc-thread" x1="28.3" y1="18.1" x2="29.8" y2="36.1"/><line class="sc-thread" x1="33.1" y1="18.1" x2="34.6" y2="36.1"/><line class="sc-thread" x1="37.9" y1="18.1" x2="39.4" y2="36.1"/><line class="sc-thread" x1="42.7" y1="18.1" x2="44.2" y2="36.1"/><line class="sc-thread" x1="47.5" y1="18.1" x2="49.0" y2="36.1"/><line class="sc-thread" x1="52.3" y1="18.1" x2="53.8" y2="36.1"/><line class="sc-thread" x1="57.1" y1="18.1" x2="58.6" y2="36.1"/><line class="sc-thread" x1="61.9" y1="18.1" x2="63.4" y2="36.1"/><line class="sc-thread" x1="66.7" y1="18.1" x2="68.2" y2="36.1"/><line class="sc-thread" x1="71.5" y1="18.1" x2="73.0" y2="36.1"/><line class="sc-thread" x1="76.3" y1="18.1" x2="77.8" y2="36.1"/><line class="sc-dim" x1="19.9" y1="56.2" x2="79.9" y2="56.2"/><line class="sc-dim" x1="19.9" y1="51.2" x2="19.9" y2="61.2"/><line class="sc-dim" x1="79.9" y1="51.2" x2="79.9" y2="61.2"/><text class="sc-dimtxt" x="49.9" y="71.2">10 mm</text></svg></div><p class="sc-where">H06 end stop to H01, under the rail.</p><p class="sc-meta">Step 3, 7 · 2 mm hex key · Also fits: M3 × 8.</p></article><article class="sc"><div class="sc-top"><h3>M3 × 20</h3><span class="qty">1×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 214 74" width="214" role="img" aria-label="M3 × 20 button head"><path class="sc-head" d="M19.9,10.0 L19.9,44.2 Q8.0,44.2 10.0,27.1 Q8.0,10.0 19.9,10.0 Z"/><rect class="sc-key" x="11.0" y="21.1" width="5.4" height="12.0" rx="1"/><rect class="sc-shank" x="19.9" y="18.1" width="120.0" height="18.0" rx="1.2"/><line class="sc-thread" x1="23.5" y1="18.1" x2="25.0" y2="36.1"/><line class="sc-thread" x1="28.3" y1="18.1" x2="29.8" y2="36.1"/><line class="sc-thread" x1="33.1" y1="18.1" x2="34.6" y2="36.1"/><line class="sc-thread" x1="37.9" y1="18.1" x2="39.4" y2="36.1"/><line class="sc-thread" x1="42.7" y1="18.1" x2="44.2" y2="36.1"/><line class="sc-thread" x1="47.5" y1="18.1" x2="49.0" y2="36.1"/><line class="sc-thread" x1="52.3" y1="18.1" x2="53.8" y2="36.1"/><line class="sc-thread" x1="57.1" y1="18.1" x2="58.6" y2="36.1"/><line class="sc-thread" x1="61.9" y1="18.1" x2="63.4" y2="36.1"/><line class="sc-thread" x1="66.7" y1="18.1" x2="68.2" y2="36.1"/><line class="sc-thread" x1="71.5" y1="18.1" x2="73.0" y2="36.1"/><line class="sc-thread" x1="76.3" y1="18.1" x2="77.8" y2="36.1"/><line class="sc-thread" x1="81.1" y1="18.1" x2="82.6" y2="36.1"/><line class="sc-thread" x1="85.9" y1="18.1" x2="87.4" y2="36.1"/><line class="sc-thread" x1="90.7" y1="18.1" x2="92.2" y2="36.1"/><line class="sc-thread" x1="95.5" y1="18.1" x2="97.0" y2="36.1"/><line class="sc-thread" x1="100.3" y1="18.1" x2="101.8" y2="36.1"/><line class="sc-thread" x1="105.1" y1="18.1" x2="106.6" y2="36.1"/><line class="sc-thread" x1="109.9" y1="18.1" x2="111.4" y2="36.1"/><line class="sc-thread" x1="114.7" y1="18.1" x2="116.2" y2="36.1"/><line class="sc-thread" x1="119.5" y1="18.1" x2="121.0" y2="36.1"/><line class="sc-thread" x1="124.3" y1="18.1" x2="125.8" y2="36.1"/><line class="sc-thread" x1="129.1" y1="18.1" x2="130.6" y2="36.1"/><line class="sc-thread" x1="133.9" y1="18.1" x2="135.4" y2="36.1"/><line class="sc-dim" x1="19.9" y1="56.2" x2="139.9" y2="56.2"/><line class="sc-dim" x1="19.9" y1="51.2" x2="19.9" y2="61.2"/><line class="sc-dim" x1="139.9" y1="51.2" x2="139.9" y2="61.2"/><text class="sc-dimtxt" x="79.9" y="71.2">20 mm</text></svg></div><p class="sc-where">pull screw: up through the H01 ledge into H04.</p><p class="sc-meta">Step 5 · 2 mm hex key · Use exactly this length.</p></article><article class="sc"><div class="sc-top"><h3>M5 × 30</h3><span class="qty">1×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 220 97" width="220" role="img" aria-label="M5 × 30 button head"><path class="sc-head" d="M26.5,10.0 L26.5,67.0 Q6.7,67.0 10.0,38.5 Q6.7,10.0 26.5,10.0 Z"/><rect class="sc-key" x="11.7" y="29.5" width="9.1" height="18.0" rx="1"/><rect class="sc-shank" x="26.5" y="23.5" width="180.0" height="30.0" rx="1.2"/><line class="sc-thread" x1="30.1" y1="23.5" x2="32.5" y2="53.5"/><line class="sc-thread" x1="37.8" y1="23.5" x2="40.2" y2="53.5"/><line class="sc-thread" x1="45.5" y1="23.5" x2="47.9" y2="53.5"/><line class="sc-thread" x1="53.1" y1="23.5" x2="55.5" y2="53.5"/><line class="sc-thread" x1="60.8" y1="23.5" x2="63.2" y2="53.5"/><line class="sc-thread" x1="68.5" y1="23.5" x2="70.9" y2="53.5"/><line class="sc-thread" x1="76.2" y1="23.5" x2="78.6" y2="53.5"/><line class="sc-thread" x1="83.9" y1="23.5" x2="86.3" y2="53.5"/><line class="sc-thread" x1="91.5" y1="23.5" x2="93.9" y2="53.5"/><line class="sc-thread" x1="99.2" y1="23.5" x2="101.6" y2="53.5"/><line class="sc-thread" x1="106.9" y1="23.5" x2="109.3" y2="53.5"/><line class="sc-thread" x1="114.6" y1="23.5" x2="117.0" y2="53.5"/><line class="sc-thread" x1="122.3" y1="23.5" x2="124.7" y2="53.5"/><line class="sc-thread" x1="129.9" y1="23.5" x2="132.3" y2="53.5"/><line class="sc-thread" x1="137.6" y1="23.5" x2="140.0" y2="53.5"/><line class="sc-thread" x1="145.3" y1="23.5" x2="147.7" y2="53.5"/><line class="sc-thread" x1="153.0" y1="23.5" x2="155.4" y2="53.5"/><line class="sc-thread" x1="160.7" y1="23.5" x2="163.1" y2="53.5"/><line class="sc-thread" x1="168.3" y1="23.5" x2="170.7" y2="53.5"/><line class="sc-thread" x1="176.0" y1="23.5" x2="178.4" y2="53.5"/><line class="sc-thread" x1="183.7" y1="23.5" x2="186.1" y2="53.5"/><line class="sc-thread" x1="191.4" y1="23.5" x2="193.8" y2="53.5"/><line class="sc-thread" x1="199.1" y1="23.5" x2="201.5" y2="53.5"/><line class="sc-dim" x1="26.5" y1="79.0" x2="206.5" y2="79.0"/><line class="sc-dim" x1="26.5" y1="74.0" x2="26.5" y2="84.0"/><line class="sc-dim" x1="206.5" y1="74.0" x2="206.5" y2="84.0"/><text class="sc-dimtxt" x="116.5" y="94.0">30 mm</text></svg></div><p class="sc-where">idler bolt: through idler + washer + slot into H04.</p><p class="sc-meta">Step 5 · 3 mm hex key · Also fits: M5 × 25 / 35. M5 × 25 is enough if the idler is under 10 mm wide.</p></article><article class="sc later"><div class="sc-top"><h3>M3 × 6</h3><span class="qty">1×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 214 74" width="214" role="img" aria-label="M3 × 6 button head"><path class="sc-head" d="M19.9,10.0 L19.9,44.2 Q8.0,44.2 10.0,27.1 Q8.0,10.0 19.9,10.0 Z"/><rect class="sc-key" x="11.0" y="21.1" width="5.4" height="12.0" rx="1"/><rect class="sc-shank" x="19.9" y="18.1" width="36.0" height="18.0" rx="1.2"/><line class="sc-thread" x1="23.5" y1="18.1" x2="25.0" y2="36.1"/><line class="sc-thread" x1="28.3" y1="18.1" x2="29.8" y2="36.1"/><line class="sc-thread" x1="33.1" y1="18.1" x2="34.6" y2="36.1"/><line class="sc-thread" x1="37.9" y1="18.1" x2="39.4" y2="36.1"/><line class="sc-thread" x1="42.7" y1="18.1" x2="44.2" y2="36.1"/><line class="sc-thread" x1="47.5" y1="18.1" x2="49.0" y2="36.1"/><line class="sc-thread" x1="52.3" y1="18.1" x2="53.8" y2="36.1"/><line class="sc-dim" x1="19.9" y1="56.2" x2="55.9" y2="56.2"/><line class="sc-dim" x1="19.9" y1="51.2" x2="19.9" y2="61.2"/><line class="sc-dim" x1="55.9" y1="51.2" x2="55.9" y2="61.2"/><text class="sc-dimtxt" x="37.9" y="71.2">6 mm</text></svg></div><p class="sc-where">opto board on the H07 standoff.</p><p class="sc-meta">Step 10 · 2 mm hex key · Also fits: M3 × 5 / 8. M3 × 8 + 2 washers works too. <b>Later</b> (cup and sensor parts).</p></article><article class="sc later"><div class="sc-top"><h3>M3 × 8</h3><span class="qty">2×</span></div><div class="sc-draw"><svg class="screw" viewBox="0 0 214 74" width="214" role="img" aria-label="M3 × 8 button head"><path class="sc-head" d="M19.9,10.0 L19.9,44.2 Q8.0,44.2 10.0,27.1 Q8.0,10.0 19.9,10.0 Z"/><rect class="sc-key" x="11.0" y="21.1" width="5.4" height="12.0" rx="1"/><rect class="sc-shank" x="19.9" y="18.1" width="48.0" height="18.0" rx="1.2"/><line class="sc-thread" x1="23.5" y1="18.1" x2="25.0" y2="36.1"/><line class="sc-thread" x1="28.3" y1="18.1" x2="29.8" y2="36.1"/><line class="sc-thread" x1="33.1" y1="18.1" x2="34.6" y2="36.1"/><line class="sc-thread" x1="37.9" y1="18.1" x2="39.4" y2="36.1"/><line class="sc-thread" x1="42.7" y1="18.1" x2="44.2" y2="36.1"/><line class="sc-thread" x1="47.5" y1="18.1" x2="49.0" y2="36.1"/><line class="sc-thread" x1="52.3" y1="18.1" x2="53.8" y2="36.1"/><line class="sc-thread" x1="57.1" y1="18.1" x2="58.6" y2="36.1"/><line class="sc-thread" x1="61.9" y1="18.1" x2="63.4" y2="36.1"/><line class="sc-dim" x1="19.9" y1="56.2" x2="67.9" y2="56.2"/><line class="sc-dim" x1="19.9" y1="51.2" x2="19.9" y2="61.2"/><line class="sc-dim" x1="67.9" y1="51.2" x2="67.9" y2="61.2"/><text class="sc-dimtxt" x="43.9" y="71.2">8 mm</text></svg></div><p class="sc-where">H07 front plate to the H02 cage.</p><p class="sc-meta">Step 9 · 2 mm hex key · Also fits: M3 × 6. <b>Later</b> (cup and sensor parts).</p></article></div>
+
+<section class="sectionhead"><span class="eyebrow">Before you start</span><h2>Tools and parts</h2></section>
+<ul class="tools">
+<li>Soldering iron with the insert tip</li><li>Hex keys 1.3, 2 and 3 mm (button heads)</li><li>The small key from the belt kit (pulley set screws)</li>
+<li>Scissors or side cutters for the belt</li><li>Superglue for the rubber pads</li>
+<li>Printed: H01, H02, H03, H04, H06 (H05, H07 later)</li><li>MGN7 150 mm rail + carriage, NEMA 17 pancake (20–25 mm body)</li>
+<li>From the belt kit: 20T pulley, 20T idler, belt</li><li>10 × M2 and 8 × M3 heat-set inserts</li></ul>
+
+<nav class="steps" aria-label="Steps"><a href="#step-1">1</a><a href="#step-2">2</a><a href="#step-3">3</a><a href="#step-4">4</a><a href="#step-5">5</a><a href="#step-6">6</a><a href="#step-7">7</a><a href="#step-8">8</a><a href="#step-9">9</a><a href="#step-10">10</a><a href="#step-11">11</a></nav>
+<section class="step" id="step-1"><header><span class="no">1</span><h2>Heat-set inserts</h2><label class="done"><input type="checkbox" id="chk-1" data-step="1"> done</label></header><div class="body"><p>Fit all 18 brass inserts first, while the parts are still empty. A heat-set
+insert is a small threaded brass sleeve that you melt into a printed hole. Use a soldering iron with an insert tip at
+about 230 °C.</p><ol>
+<li>Set the insert on the hole.</li><li>Let it sink in under its own weight plus a light push. Stop when it is
+flush.</li>
+<li>Press it level with a flat tool for a few seconds while it cools.</li></ol>
+<div class="tablewrap"><table><thead><tr><th>Part</th><th>Inserts</th><th>Where</th></tr></thead><tbody><tr><td>H01 head frame</td><td>10 × M2, 2 × M3</td><td>10 × M2 in the row on the rail face, 2 × M3 below the row (end stop)</td></tr><tr><td>H02 slider</td><td>4 × M3</td><td>2 × M3 in the belt arm (clamp), 2 × M3 in the cage side walls at the front</td></tr><tr><td>H04 idler sled</td><td>1 × M3</td><td>1 × M3 in the bottom face (pull screw). The big hole has no insert: the M5 cuts its own thread</td></tr><tr><td>H07 front plate</td><td>1 × M3</td><td>1 × M3 in the round standoff (opto board, later)</td></tr></tbody></table></div></div><p class="tip">Insert went in crooked? Heat it again and pull it out with the iron. Or leave it: the screw still finds its way in.</p><div class="figs four"><figure><img src="img/01_inserts_H01.png" alt="H01: 10 × M2 on the rail face, 2 × M3 for the end stop" loading="lazy" width="1400" height="1050"><figcaption>H01: 10 × M2 on the rail face, 2 × M3 for the end stop</figcaption></figure><figure><img src="img/01_inserts_H02.png" alt="H02: 2 × M3 belt clamp, 2 × M3 front plate" loading="lazy" width="1400" height="1050"><figcaption>H02: 2 × M3 belt clamp, 2 × M3 front plate</figcaption></figure><figure><img src="img/01_inserts_H04.png" alt="H04: 1 × M3 in the bottom" loading="lazy" width="1400" height="1050"><figcaption>H04: 1 × M3 in the bottom</figcaption></figure><figure><img src="img/01_inserts_H07.png" alt="H07: 1 × M3 in the standoff (later)" loading="lazy" width="1400" height="1050"><figcaption>H07: 1 × M3 in the standoff (later)</figcaption></figure></div></section><section class="step" id="step-2"><header><span class="no">2</span><h2>Rail on the head frame</h2><label class="done"><input type="checkbox" id="chk-2" data-step="2"> done</label></header><div class="chips"><span class="chip"><b>10 ×</b> M2 × 6</span></div><div class="body"><p>Lay the MGN7 linear rail on the H01 rail face, over the row of M2 inserts.
+Screw it down with the 10 button heads. Start in the middle and work out to both ends. Tighten snug only: M2 screws
+strip the brass easily.</p>
+<p><b>Leave the carriage on the rail.</b> If it slides off the end, its little balls fall out.</p></div><p class="tip">Slide the carriage from end to end. It should run smoothly with no rough spot.</p><div class="figs "><figure><img src="img/02_rail.png" alt="Rail on H01, carriage on the rail" loading="lazy" width="1400" height="1050"><figcaption>Rail on H01, carriage on the rail</figcaption></figure></div></section><section class="step" id="step-3"><header><span class="no">3</span><h2>End stop with rubber pads</h2><label class="done"><input type="checkbox" id="chk-3" data-step="3"> done</label></header><div class="chips"><span class="chip"><b>2 ×</b> M3 × 10</span></div><div class="body"><ol><li>Put H06 below the bottom end of the rail and screw it into the two
+M3 inserts.</li>
+<li>Glue two small pieces of 3 mm rubber on its top face, one on each side of the rail. The carriage lands on them at
+the bottom of its travel.</li></ol></div><p class="tip">No rubber yet? Skip the pads for the hand test. Any 2–4 mm rubber, cork or felt works later.</p><div class="figs "><figure><img src="img/03_end_stop.png" alt="H06 under the rail end, pads on top" loading="lazy" width="1400" height="1050"><figcaption>H06 under the rail end, pads on top</figcaption></figure></div></section><section class="step" id="step-4"><header><span class="no">4</span><h2>Motor and pulley</h2><label class="done"><input type="checkbox" id="chk-4" data-step="4"> done</label></header><div class="chips"><span class="chip"><b>4 ×</b> M3 × 6</span></div><div class="body"><ol><li>Push the motor into the pocket on the back of H01, cable pointing <b>up</b>.
+Its round collar sits in the big hole and the shaft comes out at the front.</li>
+<li>From the front, screw the motor on with the 4 × M3 × 6, <b>no washers</b>. Tighten crosswise.</li>
+<li>Slide the 20T pulley onto the shaft with its hub facing you. Turn it so a set screw faces the flat side of the
+shaft. Tighten it lightly for now; you line it up with the belt in step 7.</li></ol>
+<div class="diagrams"><svg class="stack" viewBox="0 0 170 140" role="img" aria-label="One motor screw, cut through"><text class="lbl t" x="14" y="16">One motor screw, cut through</text><rect class="d-screw" x="14.0" y="26" width="14.8" height="64" rx="2"/><rect class="d-printed" x="28.9" y="26" width="27.0" height="64" rx="2"/><rect class="d-motor" x="55.9" y="26" width="54.0" height="64" rx="2"/><line class="sc-dim" x1="21.4" y1="90" x2="21.4" y2="97.0"/><text class="lbl" x="21.4" y="108.0">head</text><line class="sc-dim" x1="42.4" y1="90" x2="42.4" y2="115.0"/><text class="lbl" x="42.4" y="126.0">H01 wall 3 mm</text><line class="sc-dim" x1="82.8" y1="90" x2="82.8" y2="97.0"/><text class="lbl" x="82.8" y="108.0">pancake (4 mm thread)</text></svg></div></div><p class="tip">Motor still wiggles after the screws are tight? A screw has hit the bottom of its hole: put one M3 washer under that head. Never use M3 × 8 here without two washers; it hits the bottom of the pancake motor's 4 mm thread.</p><div class="figs "><figure><img src="img/04_motor_back.png" alt="From the back: motor in its pocket" loading="lazy" width="1400" height="1050"><figcaption>From the back: motor in its pocket</figcaption></figure><figure><img src="img/04_motor_front.png" alt="From the front: 4 screws, pulley" loading="lazy" width="1400" height="1050"><figcaption>From the front: 4 screws, pulley</figcaption></figure></div></section><section class="step" id="step-5"><header><span class="no">5</span><h2>Idler and tension sled</h2><label class="done"><input type="checkbox" id="chk-5" data-step="5"> done</label></header><div class="chips"><span class="chip"><b>1 ×</b> M3 × 20</span><span class="chip"><b>1 ×</b> M5 × 30</span><span class="chip"><b>1 ×</b> M5 washer</span></div><div class="body"><p><b>a. Sled.</b> Hold H04 behind the plate, insert facing down, so it sits
+over the slot near the bottom. Push the M3 × 20 up through the hole in the ledge below it into the sled's insert. Give
+it 3–4 turns only.</p>
+<p><b>b. Idler.</b> The idler is the free-turning wheel the belt runs round at the bottom. From the front, slide the
+M5 × 30 through the idler, then through <b>one</b> M5 washer, then through the slot into the big hole of the sled. The
+screw cuts its own thread in the plastic, so turn it in slowly. Once it is snug, back it off a quarter turn so the sled
+can still slide.</p>
+<div class="diagrams"><svg class="stack" viewBox="0 0 346 140" role="img" aria-label="Idler bolt, cut through"><text class="lbl t" x="14" y="16">Idler bolt, cut through</text><rect class="d-screw" x="14.0" y="26" width="24.8" height="64" rx="2"/><rect class="d-motor" x="38.8" y="26" width="76.5" height="64" rx="2"/><rect class="d-washer" x="115.2" y="26" width="9.0" height="64" rx="2"/><rect class="d-printed" x="124.2" y="26" width="72.0" height="64" rx="2"/><rect class="d-printed" x="196.2" y="26" width="90.0" height="64" rx="2"/><line class="sc-dim" x1="26.4" y1="90" x2="26.4" y2="97.0"/><text class="lbl" x="26.4" y="108.0">head</text><line class="sc-dim" x1="77.0" y1="90" x2="77.0" y2="115.0"/><text class="lbl" x="77.0" y="126.0">idler</text><line class="sc-dim" x1="119.8" y1="90" x2="119.8" y2="97.0"/><text class="lbl" x="119.8" y="108.0">1 washer</text><line class="sc-dim" x1="160.2" y1="90" x2="160.2" y2="115.0"/><text class="lbl" x="160.2" y="126.0">H01 slot</text><line class="sc-dim" x1="241.2" y1="90" x2="241.2" y2="97.0"/><text class="lbl" x="241.2" y="108.0">H04 sled</text></svg></div></div><p class="tip">Use exactly one washer: two push the idler off the belt line. An idler narrower than 10 mm also works with M5 × 25.</p><div class="figs "><figure><img src="img/05_idler_back.png" alt="From the back, below: sled, pull screw from below" loading="lazy" width="1400" height="1050"><figcaption>From the back, below: sled, pull screw from below</figcaption></figure><figure><img src="img/05_idler_front.png" alt="From the front: idler, washer, M5 bolt" loading="lazy" width="1400" height="1050"><figcaption>From the front: idler, washer, M5 bolt</figcaption></figure></div></section><section class="step" id="step-6"><header><span class="no">6</span><h2>Slider on the carriage</h2><label class="done"><input type="checkbox" id="chk-6" data-step="6"> done</label></header><div class="chips"><span class="chip"><b>4 ×</b> M2 × 8</span></div><div class="body"><p>Put H02 on the carriage, with the belt arm toward the belt side. The 4 deep
+holes on its front line up with the carriage's threads. Screw in the 4 × M2 × 8 from the front with a long 1.3 mm
+key.</p></div><p class="tip">Use exactly 8 mm here. A longer screw goes through the carriage and scrapes the rail.</p><div class="figs "><figure><img src="img/06_slider.png" alt="H02 on the carriage, 4 screws from the front" loading="lazy" width="1400" height="1050"><figcaption>H02 on the carriage, 4 screws from the front</figcaption></figure></div></section><section class="step" id="step-7"><header><span class="no">7</span><h2>Belt, clamp and tension</h2><label class="done"><input type="checkbox" id="chk-7" data-step="7"> done</label></header><div class="chips"><span class="chip"><b>2 ×</b> M3 × 10</span></div><div class="body"><ol><li>Cut about <b>329 mm</b> of the 6 mm belt (a little longer
+is fine).</li>
+<li>Lay one end into the clamp on the slider's belt arm, teeth facing out.</li>
+<li>Run the belt up and over the pulley, down and round the idler, and back up into the clamp. The two ends should
+almost meet.</li>
+<li>Put the H03 plate over the belt ends, grooves on the teeth. Screw it on with 2 × M3 × 10, <b>snug only</b>; tighter
+tilts the plate.</li>
+<li><b>Tension:</b> turn the pull screw (from below) until the long belt strand twangs with a low note when you pluck
+it.</li>
+<li><b>Tighten the M5 idler bolt</b>: it locks the sled.</li>
+<li>Line up the pulley with the belt and tighten both set screws.</li></ol>
+<div class="diagrams"><svg class="diagram" viewBox="0 0 360 330" role="img" aria-label="Belt path seen from the side">
+<text class="lbl t" x="12" y="18">Belt path, seen from the side (motor on top)</text>
+<circle class="d-pulley" cx="150" cy="60" r="22"/><text class="lbl" x="186" y="58" text-anchor="start">pulley on the motor</text>
+<circle class="d-pulley" cx="150" cy="282" r="22"/><text class="lbl" x="186" y="290" text-anchor="start">idler (M5 bolt)</text>
+<path class="d-belt" d="M128,60 L128,282"/>
+<path class="d-belt" d="M128,60 A22,22 0 0 1 172,60"/>
+<path class="d-belt" d="M128,282 A22,22 0 0 0 172,282"/>
+<path class="d-belt" d="M172,60 L172,176"/><path class="d-belt" d="M172,184 L172,282"/>
+<rect class="d-clamp" x="176" y="150" width="20" height="60" rx="3"/>
+<rect class="d-slider" x="196" y="130" width="70" height="100" rx="4"/>
+<text class="lbl" x="231" y="184">slider</text>
+<text class="lbl" x="186" y="140" text-anchor="end">clamp</text>
+<path class="d-arrow" d="M300,150 L300,110 M292,120 L300,108 L308,120"/><text class="lbl" x="300" y="100">up</text>
+<text class="lbl s" x="172" y="246" text-anchor="start">  both belt ends meet in the clamp</text>
+<text class="lbl s" x="12" y="316" text-anchor="start">Teeth face the pulley and the idler; in the clamp they face the H03 plate.</text>
+</svg></div></div><div class="figs "><figure><img src="img/07_belt.png" alt="Belt round the pulley and the idler" loading="lazy" width="1400" height="1050"><figcaption>Belt round the pulley and the idler</figcaption></figure><figure><img src="img/07_clamp.png" alt="H03 clamp plate on the belt ends" loading="lazy" width="1400" height="1050"><figcaption>H03 clamp plate on the belt ends</figcaption></figure></div></section><section class="step" id="step-8"><header><span class="no">8</span><h2>Check: turn it by hand</h2><label class="done"><input type="checkbox" id="chk-8" data-step="8"> done</label></header><div class="body"><p>Turn the pulley slowly by hand. The slider must run the full height, about
+100 mm, without rubbing, and land softly on the pads at the bottom. The belt must run centred on the pulley and the
+idler.</p>
+<ul><li>Belt climbs a flange? Move the pulley on its shaft until the belt runs straight, then retighten.</li>
+<li>Belt slips on the pulley? Pull screw one more turn, then lock the M5 again.</li>
+<li>Slider rubs the motor screws at the top? A washer crept under a motor screw: take it out.</li></ul></div><div class="figs "><figure><img src="img/08_bench_done.png" alt="Done for now: the Z axis moves by hand" loading="lazy" width="1400" height="1050"><figcaption>Done for now: the Z axis moves by hand</figcaption></figure></div></section>
+<section class="sectionhead"><span class="eyebrow">Later</span><h2>When the cup parts and the sensor arrive</h2></section>
+<section class="step later" id="step-9"><header><span class="no">9</span><h2>Cup stack (when the cup parts arrive)</h2><label class="done"><input type="checkbox" id="chk-9" data-step="9"> done</label></header><div class="body"><ol>
+<li>Screw the suction cup into the bottom of the spring plunger.</li>
+<li>Turn the <b>upper nut</b> to the very end of the plunger's thread, so it is flush.</li>
+<li>Put the H05 fin collar on the plunger's top.</li>
+<li>Wrap PTFE tape on the thread of the PC6-M5 push-in fitting. Screw it through the collar into the plunger: finger
+tight plus a quarter turn.</li>
+<li>Slide the whole stack into the cage <b>from the front</b>, fin pointing forward. The upper nut sits on the cage
+floor between the walls.</li>
+<li>Tighten the <b>lower nut</b> from below. The walls stop the upper nut from turning.</li></ol></div></section><section class="step later" id="step-10"><header><span class="no">10</span><h2>Front plate and opto sensor (later)</h2><label class="done"><input type="checkbox" id="chk-10" data-step="10"> done</label></header><div class="chips"><span class="chip later"><b>2 ×</b> M3 × 8</span><span class="chip later"><b>1 ×</b> M3 × 6</span></div><div class="body"><ol><li>Screw H07 onto the cage front with 2 × M3 × 8. The fin
+must slide freely in its slot when you push the cup up.</li>
+<li>Screw the opto board (the light-gate sensor) onto the standoff with 1 × M3 × 6, its fork around the fin path. Bend
+the pin header 90° if it points at the plate.</li></ol>
+<p><b>Set the trigger (once, with power on):</b> with the cup hanging free, the LED is off. It must turn on when you
+push the cup up 3–5 mm. Turns on too late? Loosen the lower nut, turn the upper nut one turn down, then tighten the
+lower nut again.</p></div><div class="figs "><figure><img src="img/09_cup_later.png" alt="Later: cup stack, front plate, opto, hose" loading="lazy" width="1400" height="1050"><figcaption>Later: cup stack, front plate, opto, hose</figcaption></figure></div></section><section class="step later" id="step-11"><header><span class="no">11</span><h2>Hose (later)</h2><label class="done"><input type="checkbox" id="chk-11" data-step="11"> done</label></header><div class="body"><p>Push the 4/6 mm hose down through the hole in the slider into the fitting until it
+clicks. Tie it to the head frame with about 12 cm of slack, so it never pulls the cup up.</p></div></section>
+<footer>Generated from the CAD (hardware/4_head/build_assembly.py: every screw checked for thread length, fit and clearance
+over the full stroke). Something does not fit? Open an issue with a photo and the part name; reprinting a part is cheap.</footer>
+</div>
+<script>
+(function () {
+  var KEY = "cum-guide-done";
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { state = {}; }
+  function mark() {
+    document.querySelectorAll("nav.steps a").forEach(function (a) {
+      a.classList.toggle("ok", !!state[a.getAttribute("href").slice(6)]);
+    });
+  }
+  document.querySelectorAll(".done input").forEach(function (box) {
+    box.checked = !!state[box.dataset.step];
+    box.addEventListener("change", function () {
+      state[box.dataset.step] = box.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+      mark();
+    });
+  });
+  mark();
+})();
+</script>

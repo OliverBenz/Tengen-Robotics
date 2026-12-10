@@ -1,0 +1,85 @@
+v1.0 integration model (D42) — check report
+======================================================================
+
+[1] Interface with module 1 (v3.3 as built)
+  OK   J1 flange top Z 113.00 = L1 interface Z 113.0
+  OK   J1 flange Ø 96.0 = adapter Ø 96.0
+  OK   L1 adapter does not overlap the J1 flange (common 0.00 mm3)
+  OK   J1 rotor spans Z 44..98 (bore continuous to the adapter)
+  info J2 stage 1 C 52.4 mm (belt 202), stage 2 C 360.3 mm (belt 852); intermediate x -60.3, M2 x -112.7
+
+[2] Static interference inside the arm (pose t1 90, t2 90, cup up), intended contacts whitelisted
+  OK   no unintended overlaps among 74 arm bodies
+
+[3] Workspace sweep: moving groups vs base, environment and each other (margin 3 mm)
+  info base bodies above Z 85 (candidates): 26
+  info 281 poses, 110 targets (fold sweeps at the J2 soft limit 162 deg with the margin, at the hard stop 165 deg with 0.5 mm)
+  OK   no collisions or gaps below the margin over the workspace
+  info closest: Q10_head_plate vs Q01_L1_adapter_tail: 4.2 mm
+  info closest: Q10_head_plate vs V_L1_spar_L: 8.2 mm
+  info closest: V_head_bellows_cup vs Q01_L1_adapter_tail: 23.3 mm
+  info closest: V_head_MGN7_rail vs Q01_L1_adapter_tail: 26.1 mm
+  info closest: V_head_quill_tube vs Q01_L1_adapter_tail: 26.3 mm
+  info closest: Q10_head_plate vs V_J2_belt_stage2_852_9mm: 28.9 mm
+  info closest: V_head_MGN7_rail vs V_L1_spar_L: 30.1 mm
+  info closest: V_head_quill_tube vs V_L1_spar_L: 35.6 mm
+
+[4] Z head: stroke and heights
+  OK   lowest cup tip Z 3 reaches a 6 mm stone on a board lying flat (Z 6) with the 5 mm sprung quill
+  OK   highest cup tip Z 103 clears stones on the 60 mm board by >= 10 mm (need 83)
+  OK   tray pick Z 60 inside the stroke
+  OK   lowest fixed head/L2 part Z 106 >= stones on the 60 mm board + 10 (83)
+  OK   lowest L1 part beyond the base Z 104 clears the 60 mm board + stones + 10
+  info slider top at full lift Z 353 (rises above the arm, as designed)
+  OK   rack meshes with the pinion (Z 230) over the full stroke
+  info stroke 100 mm: 28BYJ at 15 rpm on a Ø20 pinion = 16 mm/s
+
+[5] Base interior: electronics, pump, valve, ballast, J1 cable cavity vs module 1 parts
+  OK   E1_controller_PCB: free
+  OK   E2_vacuum_pump: free
+  OK   E3_valve: free
+  OK   E4_DC_jack: free
+  OK   E5_ballast_rear_L: free
+  OK   E6_ballast_front_R: free
+  V3.4 K_J1_clock_spring: hits P02_base_shell 6143 mm3 -> relieve the central floor rib (x 15-17.4) inside r 42 under the J1 bore, Z 4-44
+  V3.4 E4_DC_jack: Ø8 hole for the panel jack in the rear wall (x 62, Z 47)
+  V3.4 J1 cable exit: the bundle leaves the J1 bore at Z 44 into the clock-spring cavity and must pass the central rib to the right bay (PCB, pump): notch in the rib
+
+[6] Cables and hose through the joints
+  OK   J1 bore Ø18: 5 items, 62 mm2, fill 24 % (<= 40 %)
+  OK   J2 bore Ø18: 3 items, 36 mm2, fill 14 % (<= 40 %)
+  OK   J1 clock-spring cavity r 40 x h 38: loose spiral ~204 mm for 210 deg (no torsion in the cable)
+  OK   J2 clock-spring cavity r 40 x h 16: loose spiral ~204 mm for 138 deg (no torsion in the cable)
+
+[7] Print size (A1 working limit 240 x 240 x 240) of the new printed parts
+  OK   Q01_L1_adapter_tail             188.0 x   96.0 x   46.0  ~ 224 g  valid=True
+  OK   Q02_L1_bulkhead_100               8.0 x   80.0 x   22.0  ~   9 g  valid=True
+  OK   Q02_L1_bulkhead_200               8.0 x   80.0 x   22.0  ~   9 g  valid=True
+  OK   Q03_L1_cable_channel            212.0 x   20.0 x   12.0  ~  13 g  valid=True
+  OK   Q04_J2_housing                  101.0 x   82.0 x   23.5  ~ 171 g  valid=True
+  OK   Q05_J2_cable_drum                84.0 x   84.0 x   16.0  ~  26 g  valid=True
+  OK   Q06_J2_intermediate_72T_30T      49.8 x   49.8 x   32.0  ~  15 g  valid=True
+  OK   Q07_J2_rotor_100T                67.7 x   67.7 x   49.0  ~  81 g  valid=True
+  OK   Q08_L2_flange_hub                85.0 x   80.0 x   26.5  ~ 131 g  valid=True
+  OK   Q09_L2_end_block                 43.0 x   64.0 x   21.0  ~  36 g  valid=True
+  OK   Q10_head_plate                    8.0 x   52.0 x  156.0  ~  55 g  valid=True
+  OK   Q11_head_pinion                  22.0 x   22.0 x   22.0  ~   4 g  valid=True
+  OK   Q12_head_slider_rack              6.0 x   21.5 x  145.0  ~  24 g  valid=True
+  OK   Q13_head_quill_holder            16.0 x   16.0 x   14.0  ~   4 g  valid=True
+
+[8] Mass properties (group frames: base = world; L1 = J1 axis; L2 = J2 axis; ZQ = J2 axis, carriage low)
+  base m    2691 g   CG (   -0.9,  -73.4,   44.7) mm   Izz about its axis 0.0391 kg m2
+  L1   m    1499 g   CG (   54.1,   -0.0,  137.0) mm   Izz about its axis 0.0433 kg m2
+  L2   m     484 g   CG (  121.3,   -1.4,  181.4) mm   Izz about its axis 0.0146 kg m2
+  ZQ   m      76 g   CG (  291.9,   -0.2,  110.2) mm   Izz about its axis 0.0065 kg m2
+  info L1 heaviest (g): V_M2_NEMA17 340, Q01_L1_adapter_tail 224, Q04_J2_housing 171, P03_J1_rotor_120T 152, P04_J1_flange 119, V_J2_51107_lower 75
+  info L2 heaviest (g): Q08_L2_flange_hub 131, Q07_J2_rotor_100T 81, Q10_head_plate 55, V_L2_spar_R 38, V_L2_spar_L 38, V_head_28BYJ48 37
+  info ZQ heaviest (g): V_head_quill_tube 26, Q12_head_slider_rack 24, V_head_MGN7H_carriage 15, V_head_bellows_cup 8, Q13_head_quill_holder 4
+  info mass per module: M1 1966 g, M1-int 1047 g, M2 1177 g, M3 344 g, M4 216 g
+
+Module 1 changes required by the integration (v3.4 backlog):
+  - K_J1_clock_spring: hits P02_base_shell 6143 mm3 -> relieve the central floor rib (x 15-17.4) inside r 42 under the J1 bore, Z 4-44
+  - E4_DC_jack: Ø8 hole for the panel jack in the rear wall (x 62, Z 47)
+  - J1 cable exit: the bundle leaves the J1 bore at Z 44 into the clock-spring cavity and must pass the central rib to the right bay (PCB, pump): notch in the rib
+
+ALL CHECKS PASS (3 module-1 change(s) for v3.4)

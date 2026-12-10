@@ -1,0 +1,34 @@
+[1] Fasteners vs parts (no overlap; a screw in a thread it cuts or a vendor thread is intended):
+  [OK] no fastener overlaps a part or another fastener: largest 0.000 mm3 HW_front_1_M3x8 x H07_cage_front_plate
+[2] Thread length per screw (grip = head to where the thread starts):
+  [OK] HW_rail_1_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_2_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_3_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_4_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_5_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_6_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_7_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_8_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_9_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_rail_10_M2x6: 3.5 mm of thread in the M2 insert in H01 (needs 2.5, room 4.7); lengths that work: 5, 6
+  [OK] HW_stop_1_M3x10: 5.2 mm of thread in the M3 insert in H01 (needs 3.0, room 6.4); lengths that work: 8, 10
+  [OK] HW_stop_2_M3x10: 5.2 mm of thread in the M3 insert in H01 (needs 3.0, room 6.4); lengths that work: 8, 10
+  [OK] HW_motor_1_M3x6: 3.0 mm of thread in the motor thread (needs 3.0, room 4.0); lengths that work: 6
+  [OK] HW_motor_2_M3x6: 3.0 mm of thread in the motor thread (needs 3.0, room 4.0); lengths that work: 6
+  [OK] HW_motor_3_M3x6: 3.0 mm of thread in the motor thread (needs 3.0, room 4.0); lengths that work: 6
+  [OK] HW_motor_4_M3x6: 3.0 mm of thread in the motor thread (needs 3.0, room 4.0); lengths that work: 6
+  [OK] HW_pull_M3x20: 10.0 mm of thread in the M3 insert in H04 (needs 3.0); lengths that work: 20
+  [OK] HW_idler_M5x30: 12.3 mm of thread in the H04 (cuts its own thread) (needs 6.0); lengths that work: 25, 30, 35
+  [OK] HW_carriage_1_M2x8: 2.0 mm of thread in the carriage thread (needs 1.6, room 2.3); lengths that work: 8
+  [OK] HW_carriage_2_M2x8: 2.0 mm of thread in the carriage thread (needs 1.6, room 2.3); lengths that work: 8
+  [OK] HW_carriage_3_M2x8: 2.0 mm of thread in the carriage thread (needs 1.6, room 2.3); lengths that work: 8
+  [OK] HW_carriage_4_M2x8: 2.0 mm of thread in the carriage thread (needs 1.6, room 2.3); lengths that work: 8
+  [OK] HW_clamp_1_M3x10: 4.6 mm of thread in the M3 insert in H02 (needs 3.0, room 6.4); lengths that work: 10
+  [OK] HW_clamp_2_M3x10: 4.6 mm of thread in the M3 insert in H02 (needs 3.0, room 6.4); lengths that work: 10
+  [OK] HW_front_1_M3x8: 5.5 mm of thread in the M3 insert in H02 (needs 3.0, room 6.4); lengths that work: 6, 8
+  [OK] HW_front_2_M3x8: 5.5 mm of thread in the M3 insert in H02 (needs 3.0, room 6.4); lengths that work: 6, 8
+  [OK] HW_opto_M3x6: 4.4 mm of thread in the M3 insert in H07 (needs 3.0, room 6.4); lengths that work: 5, 6, 8
+[3] Slider stroke vs the fixed screw heads:
+  [OK] stroke sweep vs screw heads and washers: closest 1.21 mm (V_MGN7H_carriage vs HW_rail_1_M2x6 at +0)
+
+RESULT: ALL CHECKS PASS

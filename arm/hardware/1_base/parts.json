@@ -1,0 +1,719 @@
+{
+ "printed": [
+  {
+   "name": "P01_top_plate",
+   "grams": 503.3,
+   "size": [
+    230.0,
+    240.0,
+    30.5
+   ],
+   "orient": "as modelled, underside on the bed",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P02_base_shell",
+   "grams": 351.4,
+   "size": [
+    230.0,
+    240.0,
+    72.0
+   ],
+   "orient": "upright, floor on the bed",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P10_J1_housing_v4",
+   "grams": 42.6,
+   "size": [
+    90.0,
+    90.0,
+    43.0
+   ],
+   "orient": "inverted: the seating face prints as a top face (flat, B14); supports under the flange top only (washers bear on the brass sleeves)",
+   "supports": [
+    10.0,
+    14.0
+   ],
+   "tool": false
+  },
+  {
+   "name": "P16_stop_block",
+   "grams": 8.2,
+   "size": [
+    48.2,
+    69.5,
+    10.5
+   ],
+   "orient": "as modelled",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P03_J1_rotor_120T_GT2_15",
+   "grams": 88.8,
+   "size": [
+    82.0,
+    86.4,
+    90.4
+   ],
+   "orient": "upright, hub down",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P17_pusher_ring",
+   "grams": 8.2,
+   "size": [
+    63.0,
+    63.0,
+    8.0
+   ],
+   "orient": "inverted: body on the bed, foot up",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P19_spring_plate",
+   "grams": 10.2,
+   "size": [
+    63.0,
+    63.0,
+    9.5
+   ],
+   "orient": "as modelled",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P20_collar_nut_M34",
+   "grams": 1.0,
+   "size": [
+    43.5,
+    43.5,
+    7.5
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P05_intermediate_pulley_pair",
+   "grams": 29.4,
+   "size": [
+    61.0,
+    61.0,
+    41.9
+   ],
+   "orient": "upright, 90T bottom flange on the bed",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P05b_cage",
+   "grams": 35.8,
+   "size": [
+    67.6,
+    47.9,
+    89.5
+   ],
+   "orient": "upright, wall bottom on the bed; tree supports from the bed under the arm only (not a functional face)",
+   "supports": [
+    42.0,
+    47.0
+   ],
+   "tool": false
+  },
+  {
+   "name": "P05c_foot",
+   "grams": 7.9,
+   "size": [
+    67.6,
+    47.9,
+    8.0
+   ],
+   "orient": "upright, underside on the bed",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P06_motor_hanger",
+   "grams": 34.0,
+   "size": [
+    85.9,
+    71.5,
+    67.3
+   ],
+   "orient": "upright, floor on the bed",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P07_home_switch_bracket",
+   "grams": 6.8,
+   "size": [
+    26.4,
+    29.7,
+    41.5
+   ],
+   "orient": "as modelled",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P08_clamp_lug_L",
+   "grams": 10.3,
+   "size": [
+    40.0,
+    25.0,
+    30.0
+   ],
+   "orient": "as modelled",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P08_clamp_lug_R",
+   "grams": 10.3,
+   "size": [
+    40.0,
+    25.0,
+    30.0
+   ],
+   "orient": "as modelled",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P18_bundle_anchor",
+   "grams": 4.2,
+   "size": [
+    66.5,
+    34.2,
+    34.5
+   ],
+   "orient": "as modelled",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P23_knob_cage",
+   "grams": 0.5,
+   "size": [
+    15.2,
+    10.4,
+    14.0
+   ],
+   "orient": "standing on an end face (either way: the nut pocket and bore are vertical)",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P23_knob_hanger",
+   "grams": 0.5,
+   "size": [
+    15.2,
+    10.4,
+    14.0
+   ],
+   "orient": "standing on an end face (either way: the nut pocket and bore are vertical)",
+   "supports": null,
+   "tool": false
+  },
+  {
+   "name": "P21_tool_nut_spanner",
+   "grams": 4.6,
+   "size": [
+    104.6,
+    47.4,
+    5.3
+   ],
+   "orient": "flat, key teeth up",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P22_tool_split_clip_0",
+   "grams": 0.0,
+   "size": [
+    7.0,
+    6.9,
+    2.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P22_tool_split_clip_1",
+   "grams": 0.0,
+   "size": [
+    7.0,
+    6.9,
+    2.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P22_tool_split_clip_2",
+   "grams": 0.0,
+   "size": [
+    7.0,
+    6.9,
+    2.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P24_tool_shaft_setting_cup",
+   "grams": 2.4,
+   "size": [
+    20.0,
+    20.0,
+    13.6
+   ],
+   "orient": "upright",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P25_tool_feeler_fork_stage1_0",
+   "grams": 13.1,
+   "size": [
+    130.0,
+    26.0,
+    17.4
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P25_tool_feeler_fork_stage1_1",
+   "grams": 13.8,
+   "size": [
+    130.0,
+    26.0,
+    18.6
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P25_tool_feeler_fork_stage1_2",
+   "grams": 12.1,
+   "size": [
+    110.0,
+    26.0,
+    19.6
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P25_tool_feeler_fork_stage2_0",
+   "grams": 13.2,
+   "size": [
+    130.0,
+    26.0,
+    17.5
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P25_tool_feeler_fork_stage2_1",
+   "grams": 13.9,
+   "size": [
+    130.0,
+    26.0,
+    18.7
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P25_tool_feeler_fork_stage2_2",
+   "grams": 12.1,
+   "size": [
+    110.0,
+    26.0,
+    19.7
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P29_tool_weigh_bracket",
+   "grams": 52.5,
+   "size": [
+    150.0,
+    50.0,
+    12.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P29b_tool_weigh_hook",
+   "grams": 6.1,
+   "size": [
+    31.0,
+    12.0,
+    52.0
+   ],
+   "orient": "on its side (12 mm face on the bed): layers along the hook, not across it",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P26_tool_spring_gauge",
+   "grams": 2.4,
+   "size": [
+    26.0,
+    38.0,
+    12.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P28_tool_plate_leg_0",
+   "grams": 8.4,
+   "size": [
+    20.0,
+    20.0,
+    38.5
+   ],
+   "orient": "upright",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P28_tool_plate_leg_1",
+   "grams": 8.4,
+   "size": [
+    20.0,
+    20.0,
+    38.5
+   ],
+   "orient": "upright",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P28_tool_plate_leg_2",
+   "grams": 8.4,
+   "size": [
+    20.0,
+    20.0,
+    38.5
+   ],
+   "orient": "upright",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P27_tool_jig_pad_0",
+   "grams": 0.0,
+   "size": [
+    4.7,
+    10.6,
+    1.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P27_tool_jig_pad_1",
+   "grams": 0.0,
+   "size": [
+    9.7,
+    8.8,
+    1.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  },
+  {
+   "name": "P27_tool_jig_pad_2",
+   "grams": 0.0,
+   "size": [
+    10.6,
+    6.3,
+    1.0
+   ],
+   "orient": "flat",
+   "supports": null,
+   "tool": true
+  }
+ ],
+ "vendor": {
+  "V_home_switch_KW11": 1,
+  "V_home_switch_lever": 1,
+  "V_6807_lower": 1,
+  "V_6807_upper": 1,
+  "V_spring": 10,
+  "V_Al_tube_25x2x106": 1,
+  "V_608_deck_lower": 1,
+  "V_608_deck_upper": 1,
+  "V_shaft_8g6x60": 1,
+  "V_washer8_lower": 1,
+  "V_MGN9_rail": 1,
+  "V_MGN9H_cage": 1,
+  "V_MGN9H_hanger": 1,
+  "V_M1_NEMA17": 1,
+  "V_M1_connector": 1,
+  "V_M1_cable_envelope": 1,
+  "V_M1_pulley_20T_metal": 1,
+  "V_spring_tension_cage": 1,
+  "V_washer9021_M4_cage": 1,
+  "V_nut_M4_knob_cage": 1,
+  "V_rod_M4x55_cage": 1,
+  "V_nut_DIN562_M4_cage": 1,
+  "V_spring_tension_hanger": 1,
+  "V_washer9021_M4_hanger": 1,
+  "V_nut_M4_knob_hanger": 1,
+  "V_rod_M4x55_hanger": 1,
+  "V_nut_DIN562_M4_hanger": 1,
+  "V_scr_rail_M3x8": 7,
+  "V_scr_car_cage_M3x5": 4,
+  "V_scr_car_hanger_M3x5": 4,
+  "V_scr_motor_M3x6": 4,
+  "V_scr_foot_M3x10": 2,
+  "V_sleeve_6x5": 3,
+  "V_screw_housing_M4x12": 3,
+  "V_screw_stopblock_M4x20": 2,
+  "V_screw_M3x8_anchor": 2,
+  "V_pad_lo": 1,
+  "V_padpin_lo": 1,
+  "V_pad_hi": 1,
+  "V_padpin_hi": 1,
+  "V_bundle_hose_wires": 1,
+  "V_belt_stage1": 1,
+  "V_belt_stage2_GT2": 1
+ },
+ "screws": {
+  "rail": 8,
+  "car_cage": 5,
+  "car_hanger": 5,
+  "motor": 6,
+  "foot": 10
+ },
+ "screws_m4": {
+  "housing": 12,
+  "stopblock": 20
+ },
+ "forks": {
+  "stage1": [
+   -9,
+   17
+  ],
+  "stage2": [
+   -9,
+   17
+  ]
+ },
+ "inserts": {
+  "M4 housing": 3,
+  "M3 rail": 7,
+  "M4 shell": 9,
+  "M3 anchor": 2,
+  "M4 stop block": 2,
+  "M3 foot": 2,
+  "M3 switch bracket": 2
+ },
+ "geom": {
+  "stop_overtravel_deg": 8.9,
+  "plate_t": 15.0,
+  "shell_wall": 3.2,
+  "lug_wall": 6.0,
+  "lug_screws": 4,
+  "insert_L": 5.7,
+  "plate_bolts": [
+   [
+    -75,
+    -180
+   ],
+   [
+    105,
+    -168
+   ],
+   [
+    -105,
+    40
+   ],
+   [
+    105,
+    40
+   ],
+   [
+    -105,
+    -70
+   ],
+   [
+    105,
+    -70
+   ],
+   [
+    0,
+    -180
+   ],
+   [
+    -55,
+    40
+   ],
+   [
+    55,
+    40
+   ]
+  ]
+ },
+ "kinematics": {
+  "rotor": {
+   "parts": [
+    "P03_J1_rotor_120T_GT2_15",
+    "P17_pusher_ring",
+    "P19_spring_plate",
+    "P20_collar_nut_M34",
+    "V_spring_0",
+    "V_spring_1",
+    "V_spring_2",
+    "V_spring_3",
+    "V_spring_4",
+    "V_spring_5",
+    "V_spring_6",
+    "V_spring_7",
+    "V_spring_8",
+    "V_spring_9",
+    "V_Al_tube_25x2x106_5",
+    "X_Q01_interface_stub"
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "limits": [
+    -60.0,
+    170.0
+   ]
+  },
+  "tools": [
+   "P21_tool_nut_spanner",
+   "P22_tool_split_clip_0",
+   "P22_tool_split_clip_1",
+   "P22_tool_split_clip_2",
+   "P24_tool_shaft_setting_cup",
+   "P25_tool_feeler_fork_stage1_0",
+   "P25_tool_feeler_fork_stage1_1",
+   "P25_tool_feeler_fork_stage1_2",
+   "P25_tool_feeler_fork_stage2_0",
+   "P25_tool_feeler_fork_stage2_1",
+   "P25_tool_feeler_fork_stage2_2",
+   "P29_tool_weigh_bracket",
+   "P29b_tool_weigh_hook",
+   "P26_tool_spring_gauge",
+   "P28_tool_plate_leg_0",
+   "P28_tool_plate_leg_1",
+   "P28_tool_plate_leg_2",
+   "P27_tool_jig_pad_0",
+   "P27_tool_jig_pad_1",
+   "P27_tool_jig_pad_2"
+  ],
+  "slide_cage": {
+   "parts": [
+    "P05_intermediate_pulley_pair",
+    "P05b_cage",
+    "P05c_foot",
+    "V_608_deck_lower",
+    "V_608_deck_upper",
+    "V_shaft_8g6x60",
+    "V_washer8_lower",
+    "V_MGN9H_cage",
+    "V_washer9021_M4_cage",
+    "P23_knob_cage",
+    "V_nut_M4_knob_cage",
+    "V_rod_M4x55_cage",
+    "V_nut_DIN562_M4_cage",
+    "V_scr_car_cage_M3x5_7",
+    "V_scr_car_cage_M3x5_8",
+    "V_scr_car_cage_M3x5_9",
+    "V_scr_car_cage_M3x5_10",
+    "V_scr_foot_M3x10_19",
+    "V_scr_foot_M3x10_20"
+   ],
+   "axis": [
+    -0.3420201433256687,
+    -0.9396926207859084,
+    0.0
+   ],
+   "origin": [
+    -25.451166997936298,
+    -69.92650662559868,
+    62.0
+   ],
+   "limits": [
+    -3.75,
+    3.75
+   ]
+  },
+  "slide_hanger": {
+   "parts": [
+    "P06_motor_hanger",
+    "V_MGN9H_hanger",
+    "V_M1_NEMA17",
+    "V_M1_connector",
+    "V_M1_cable_envelope",
+    "V_M1_pulley_20T_metal",
+    "V_washer9021_M4_hanger",
+    "P23_knob_hanger",
+    "V_nut_M4_knob_hanger",
+    "V_rod_M4x55_hanger",
+    "V_nut_DIN562_M4_hanger",
+    "V_scr_car_hanger_M3x5_11",
+    "V_scr_car_hanger_M3x5_12",
+    "V_scr_car_hanger_M3x5_13",
+    "V_scr_car_hanger_M3x5_14",
+    "V_scr_motor_M3x6_15",
+    "V_scr_motor_M3x6_16",
+    "V_scr_motor_M3x6_17",
+    "V_scr_motor_M3x6_18"
+   ],
+   "axis": [
+    -0.3420201433256687,
+    -0.9396926207859084,
+    0.0
+   ],
+   "origin": [
+    -46.27153736788585,
+    -127.13000408171715,
+    62.0
+   ],
+   "limits": [
+    -3.75,
+    3.75
+   ]
+  }
+ }
+}

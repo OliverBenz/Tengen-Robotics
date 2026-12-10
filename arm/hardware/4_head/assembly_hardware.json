@@ -1,0 +1,541 @@
+{
+ "source": "hardware/4_head/build_assembly.py",
+ "screws": [
+  {
+   "name": "HW_rail_1_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_2_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_3_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_4_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_5_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_6_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_7_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_8_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_9_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_rail_10_M2x6",
+   "m": 2,
+   "L": 6,
+   "step": 2,
+   "where": "MGN7 rail to H01 (rail face)",
+   "grip": 2.5,
+   "eng": 3.5,
+   "target": "M2 insert in H01",
+   "min_eng": 2.5,
+   "max_depth": 4.7,
+   "washers": 0,
+   "note": "",
+   "key": 1.3,
+   "ok_lengths": [
+    5,
+    6
+   ]
+  },
+  {
+   "name": "HW_stop_1_M3x10",
+   "m": 3,
+   "L": 10,
+   "step": 3,
+   "where": "H06 end stop to H01, under the rail",
+   "grip": 4.8,
+   "eng": 5.2,
+   "target": "M3 insert in H01",
+   "min_eng": 3.0,
+   "max_depth": 6.4,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "HW_stop_2_M3x10",
+   "m": 3,
+   "L": 10,
+   "step": 3,
+   "where": "H06 end stop to H01, under the rail",
+   "grip": 4.8,
+   "eng": 5.2,
+   "target": "M3 insert in H01",
+   "min_eng": 3.0,
+   "max_depth": 6.4,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    8,
+    10
+   ]
+  },
+  {
+   "name": "HW_motor_1_M3x6",
+   "m": 3,
+   "L": 6,
+   "step": 4,
+   "where": "pancake motor to H01, from the rail side",
+   "grip": 3.0,
+   "eng": 3.0,
+   "target": "motor thread",
+   "min_eng": 3.0,
+   "max_depth": 4.0,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    6
+   ]
+  },
+  {
+   "name": "HW_motor_2_M3x6",
+   "m": 3,
+   "L": 6,
+   "step": 4,
+   "where": "pancake motor to H01, from the rail side",
+   "grip": 3.0,
+   "eng": 3.0,
+   "target": "motor thread",
+   "min_eng": 3.0,
+   "max_depth": 4.0,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    6
+   ]
+  },
+  {
+   "name": "HW_motor_3_M3x6",
+   "m": 3,
+   "L": 6,
+   "step": 4,
+   "where": "pancake motor to H01, from the rail side",
+   "grip": 3.0,
+   "eng": 3.0,
+   "target": "motor thread",
+   "min_eng": 3.0,
+   "max_depth": 4.0,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    6
+   ]
+  },
+  {
+   "name": "HW_motor_4_M3x6",
+   "m": 3,
+   "L": 6,
+   "step": 4,
+   "where": "pancake motor to H01, from the rail side",
+   "grip": 3.0,
+   "eng": 3.0,
+   "target": "motor thread",
+   "min_eng": 3.0,
+   "max_depth": 4.0,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    6
+   ]
+  },
+  {
+   "name": "HW_pull_M3x20",
+   "m": 3,
+   "L": 20,
+   "step": 5,
+   "where": "pull screw: up through the H01 ledge into H04",
+   "grip": 10.0,
+   "eng": 10.0,
+   "target": "M3 insert in H04",
+   "min_eng": 3.0,
+   "max_depth": 99.0,
+   "washers": 0,
+   "note": "17\u201321 mm work over the slot travel (checked in head_checks.py [3])",
+   "key": 2.0,
+   "ok_lengths": [
+    20
+   ]
+  },
+  {
+   "name": "HW_idler_M5x30",
+   "m": 5,
+   "L": 30,
+   "step": 5,
+   "where": "idler bolt: through idler + washer + slot into H04",
+   "grip": 17.69999999999999,
+   "eng": 12.300000000000011,
+   "target": "H04 (cuts its own thread)",
+   "min_eng": 6.0,
+   "max_depth": 99.0,
+   "washers": 0,
+   "note": "M5 \u00d7 25 is enough if the idler is under 10 mm wide",
+   "key": 3.0,
+   "ok_lengths": [
+    25,
+    30,
+    35
+   ]
+  },
+  {
+   "name": "HW_carriage_1_M2x8",
+   "m": 2,
+   "L": 8,
+   "step": 6,
+   "where": "H02 slider to the carriage, from the front",
+   "grip": 6.0,
+   "eng": 2.0,
+   "target": "carriage thread",
+   "min_eng": 1.6,
+   "max_depth": 2.3,
+   "washers": 0,
+   "note": "longer than 8 hits the rail",
+   "key": 1.3,
+   "ok_lengths": [
+    8
+   ]
+  },
+  {
+   "name": "HW_carriage_2_M2x8",
+   "m": 2,
+   "L": 8,
+   "step": 6,
+   "where": "H02 slider to the carriage, from the front",
+   "grip": 6.0,
+   "eng": 2.0,
+   "target": "carriage thread",
+   "min_eng": 1.6,
+   "max_depth": 2.3,
+   "washers": 0,
+   "note": "longer than 8 hits the rail",
+   "key": 1.3,
+   "ok_lengths": [
+    8
+   ]
+  },
+  {
+   "name": "HW_carriage_3_M2x8",
+   "m": 2,
+   "L": 8,
+   "step": 6,
+   "where": "H02 slider to the carriage, from the front",
+   "grip": 6.0,
+   "eng": 2.0,
+   "target": "carriage thread",
+   "min_eng": 1.6,
+   "max_depth": 2.3,
+   "washers": 0,
+   "note": "longer than 8 hits the rail",
+   "key": 1.3,
+   "ok_lengths": [
+    8
+   ]
+  },
+  {
+   "name": "HW_carriage_4_M2x8",
+   "m": 2,
+   "L": 8,
+   "step": 6,
+   "where": "H02 slider to the carriage, from the front",
+   "grip": 6.0,
+   "eng": 2.0,
+   "target": "carriage thread",
+   "min_eng": 1.6,
+   "max_depth": 2.3,
+   "washers": 0,
+   "note": "longer than 8 hits the rail",
+   "key": 1.3,
+   "ok_lengths": [
+    8
+   ]
+  },
+  {
+   "name": "HW_clamp_1_M3x10",
+   "m": 3,
+   "L": 10,
+   "step": 7,
+   "where": "H03 clamp plate over the belt ends into H02",
+   "grip": 5.399999999999999,
+   "eng": 4.600000000000001,
+   "target": "M3 insert in H02",
+   "min_eng": 3.0,
+   "max_depth": 6.4,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    10
+   ]
+  },
+  {
+   "name": "HW_clamp_2_M3x10",
+   "m": 3,
+   "L": 10,
+   "step": 7,
+   "where": "H03 clamp plate over the belt ends into H02",
+   "grip": 5.399999999999999,
+   "eng": 4.600000000000001,
+   "target": "M3 insert in H02",
+   "min_eng": 3.0,
+   "max_depth": 6.4,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    10
+   ]
+  },
+  {
+   "name": "HW_front_1_M3x8",
+   "m": 3,
+   "L": 8,
+   "step": 9,
+   "where": "H07 front plate to the H02 cage",
+   "grip": 2.5,
+   "eng": 5.5,
+   "target": "M3 insert in H02",
+   "min_eng": 3.0,
+   "max_depth": 6.4,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    6,
+    8
+   ]
+  },
+  {
+   "name": "HW_front_2_M3x8",
+   "m": 3,
+   "L": 8,
+   "step": 9,
+   "where": "H07 front plate to the H02 cage",
+   "grip": 2.5,
+   "eng": 5.5,
+   "target": "M3 insert in H02",
+   "min_eng": 3.0,
+   "max_depth": 6.4,
+   "washers": 0,
+   "note": "",
+   "key": 2.0,
+   "ok_lengths": [
+    6,
+    8
+   ]
+  },
+  {
+   "name": "HW_opto_M3x6",
+   "m": 3,
+   "L": 6,
+   "step": 10,
+   "where": "opto board on the H07 standoff",
+   "grip": 1.6,
+   "eng": 4.4,
+   "target": "M3 insert in H07",
+   "min_eng": 3.0,
+   "max_depth": 6.4,
+   "washers": 0,
+   "note": "M3 \u00d7 8 + 2 washers works too",
+   "key": 2.0,
+   "ok_lengths": [
+    5,
+    6,
+    8
+   ]
+  }
+ ],
+ "inserts": {
+  "H01": {
+   "M2": 10,
+   "M3": 2
+  },
+  "H04": {
+   "M3": 1
+  },
+  "H02": {
+   "M3": 4
+  },
+  "H07": {
+   "M3": 1
+  }
+ },
+ "motor": {
+  "body": 20.0,
+  "shaft": 20.0
+ },
+ "belt_mm": 329,
+ "washers": {
+  "M3": [
+   7.0,
+   3.2,
+   0.5
+  ],
+  "M5": [
+   10.0,
+   5.3,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "checks": {
+  "608 seat pressure": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1",
+   "unit": "MPa",
+   "value": 0.503656317
+  },
+  "arm step clear of the strand": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "D18",
+   "unit": "mm",
+   "value": 2.231515435
+  },
+  "axial float": {
+   "limit": 0.2,
+   "ok": true,
+   "op": ">=",
+   "ref": "D5",
+   "unit": "mm",
+   "value": 0.5
+  },
+  "cage post on the arm": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "cage stress": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1",
+   "unit": "MPa",
+   "value": 1.5385398
+  },
+  "carriage combined": {
+   "limit": 1.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "D7, SF 1.5",
+   "unit": "-",
+   "value": 0.504243426
+  },
+  "carriages apart": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 13.474690501
+  },
+  "carriages on the rail": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 10.714234058
+  },
+  "deck stack fit": {
+   "limit": 0.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "E26",
+   "unit": "mm",
+   "value": 0.1
+  },
+  "jack chains apart": {
+   "limit": 5.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 7.99279101
+  },
+  "lug nut boss": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2-6, E2",
+   "unit": "mm",
+   "value": 3.9
+  },
+  "post bending": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1",
+   "unit": "MPa",
+   "value": 2.421690989
+  },
+  "post nut boss": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2-6, E2",
+   "unit": "mm",
+   "value": 3.5
+  },
+  "rail inserts sustained": {
+   "limit": 1.8,
+   "ok": true,
+   "op": "<=",
+   "ref": "B6",
+   "unit": "MPa",
+   "value": 1.115445358
+  },
+  "screw length": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "shaft bending": {
+   "limit": 200.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "",
+   "unit": "MPa",
+   "value": 20.214194804
+  },
+  "shaft length": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "shaft tilt": {
+   "limit": 4.36332313,
+   "ok": true,
+   "op": "<=",
+   "ref": "D12",
+   "unit": "mrad",
+   "value": 1.823667205
+  },
+  "shoulders on the outer rings": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "D15",
+   "unit": "",
+   "value": null
+  },
+  "spring seats": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "wall clear of the 90T": {
+   "limit": 3.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 3.352110243
+  }
+ },
+ "script": "j1deck_v1",
+ "values": {
+  "R_lo608": {
+   "ref": "",
+   "unit": "N",
+   "value": 13.715272443
+  },
+  "R_up608": {
+   "ref": "",
+   "unit": "N",
+   "value": 77.563072853
+  },
+  "belt_fit_slack": {
+   "ref": "",
+   "unit": "mm",
+   "value": 5.0
+  },
+  "combined_worst": {
+   "ref": "",
+   "unit": "-",
+   "value": 0.504243426
+  },
+  "deck_u_end": {
+   "ref": "",
+   "unit": "mm",
+   "value": 185.188924559
+  },
+  "jack_z": {
+   "ref": "",
+   "unit": "mm",
+   "value": 97.0
+  },
+  "motor_top": {
+   "ref": "",
+   "unit": "mm",
+   "value": 78.2
+  },
+  "shaft_sigma": {
+   "ref": "",
+   "unit": "MPa",
+   "value": 20.214194804
+  },
+  "st1_z0": {
+   "ref": "",
+   "unit": "mm",
+   "value": 17.2
+  },
+  "tilt": {
+   "ref": "",
+   "unit": "mrad",
+   "value": 1.823667205
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

@@ -1,0 +1,793 @@
+{
+ "source": "hardware/2_elbow/build_assembly.py",
+ "screws": [
+  {
+   "name": "HW_rail_L1_1_M3x8",
+   "grp": "rail_L1",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 7,
+   "where": "L1 rail onto the hub tail Q01, head in the rail counterbore",
+   "target": "M3 insert in Q01",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_L1_2_M3x8",
+   "grp": "rail_L1",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 7,
+   "where": "L1 rail onto the hub tail Q01, head in the rail counterbore",
+   "target": "M3 insert in Q01",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_L1_3_M3x8",
+   "grp": "rail_L1",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 7,
+   "where": "L1 rail onto the hub tail Q01, head in the rail counterbore",
+   "target": "M3 insert in Q01",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_L1_4_M3x8",
+   "grp": "rail_L1",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 7,
+   "where": "L1 rail onto the hub tail Q01, head in the rail counterbore",
+   "target": "M3 insert in Q01",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_L1_5_M3x8",
+   "grp": "rail_L1",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 7,
+   "where": "L1 rail onto the hub tail Q01, head in the rail counterbore",
+   "target": "M3 insert in Q01",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_posts_1_M3x8",
+   "grp": "posts",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 14,
+   "where": "stop post Q14 onto the J2 floor block Q02",
+   "target": "M3 insert in Q02",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_swbracket_1_M3x10",
+   "grp": "swbracket",
+   "kind": "button",
+   "m": 3,
+   "L": 10.0,
+   "step": 15,
+   "where": "switch bracket Q15 onto the J2 floor block Q02",
+   "target": "M3 insert in Q02",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 6.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_posts_2_M3x8",
+   "grp": "posts",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 14,
+   "where": "stop post Q14 onto the J2 floor block Q02",
+   "target": "M3 insert in Q02",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_swbracket_2_M3x10",
+   "grp": "swbracket",
+   "kind": "button",
+   "m": 3,
+   "L": 10.0,
+   "step": 15,
+   "where": "switch bracket Q15 onto the J2 floor block Q02",
+   "target": "M3 insert in Q02",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 6.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_posts_3_M3x8",
+   "grp": "posts",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 14,
+   "where": "stop post Q14 onto the J2 floor block Q02",
+   "target": "M3 insert in Q02",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_posts_4_M3x8",
+   "grp": "posts",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 14,
+   "where": "stop post Q14 onto the J2 floor block Q02",
+   "target": "M3 insert in Q02",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_duct_1_M3x12",
+   "grp": "duct",
+   "kind": "button",
+   "m": 3,
+   "L": 12.0,
+   "step": 16,
+   "where": "cable duct Q16 under Q02, from below through its wings",
+   "target": "M3 insert in Q02",
+   "grip": 7.5,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.5,
+   "ok_lengths": [
+    12
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_tie_1_M3x8",
+   "grp": "tie",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 16,
+   "where": "lower tie Q20 under Q02, from below",
+   "target": "M3 insert in Q02",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_duct_2_M3x12",
+   "grp": "duct",
+   "kind": "button",
+   "m": 3,
+   "L": 12.0,
+   "step": 16,
+   "where": "cable duct Q16 under Q02, from below through its wings",
+   "target": "M3 insert in Q02",
+   "grip": 7.5,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.5,
+   "ok_lengths": [
+    12
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_tie_2_M3x8",
+   "grp": "tie",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 16,
+   "where": "lower tie Q20 under Q02, from below",
+   "target": "M3 insert in Q02",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_cap_1_M3x10",
+   "grp": "cap",
+   "kind": "button",
+   "m": 3,
+   "L": 10.0,
+   "step": 13,
+   "where": "cap Q07 onto the J2 rotor",
+   "target": "M3 insert in Q05",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 6.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_cap_2_M3x10",
+   "grp": "cap",
+   "kind": "button",
+   "m": 3,
+   "L": 10.0,
+   "step": 13,
+   "where": "cap Q07 onto the J2 rotor",
+   "target": "M3 insert in Q05",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 6.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_cap_3_M3x10",
+   "grp": "cap",
+   "kind": "button",
+   "m": 3,
+   "L": 10.0,
+   "step": 13,
+   "where": "cap Q07 onto the J2 rotor",
+   "target": "M3 insert in Q05",
+   "grip": 4.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 6.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_M2_1_M3x8",
+   "grp": "rail_M2",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "M2 rail onto the sled Q09, head in the rail counterbore",
+   "target": "M3 insert in Q09",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_M2_2_M3x8",
+   "grp": "rail_M2",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "M2 rail onto the sled Q09, head in the rail counterbore",
+   "target": "M3 insert in Q09",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_M2_3_M3x8",
+   "grp": "rail_M2",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "M2 rail onto the sled Q09, head in the rail counterbore",
+   "target": "M3 insert in Q09",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_M2_4_M3x8",
+   "grp": "rail_M2",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "M2 rail onto the sled Q09, head in the rail counterbore",
+   "target": "M3 insert in Q09",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_M2_5_M3x8",
+   "grp": "rail_M2",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "M2 rail onto the sled Q09, head in the rail counterbore",
+   "target": "M3 insert in Q09",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_bridge_1_M3x12",
+   "grp": "bridge",
+   "kind": "button",
+   "m": 3,
+   "L": 12.0,
+   "step": 11,
+   "where": "bridge Q10 onto the sled legs",
+   "target": "M3 insert in Q09",
+   "grip": 8.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    12,
+    14
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_bridge_2_M3x12",
+   "grp": "bridge",
+   "kind": "button",
+   "m": 3,
+   "L": 12.0,
+   "step": 11,
+   "where": "bridge Q10 onto the sled legs",
+   "target": "M3 insert in Q09",
+   "grip": 8.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    12,
+    14
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_legs_1_M3x16",
+   "grp": "legs",
+   "kind": "button",
+   "m": 3,
+   "L": 16.0,
+   "step": 10,
+   "where": "upper bracket Q13 onto the M2 base plate, through its legs",
+   "target": "M3 insert in Q12",
+   "grip": 11.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    14,
+    16
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_legs_2_M3x16",
+   "grp": "legs",
+   "kind": "button",
+   "m": 3,
+   "L": 16.0,
+   "step": 10,
+   "where": "upper bracket Q13 onto the M2 base plate, through its legs",
+   "target": "M3 insert in Q12",
+   "grip": 11.0,
+   "washers": "",
+   "key": 2.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    14,
+    16
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_car_sled_1_M3x5",
+   "grp": "car_sled",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "sled Q09 onto its MGN9C carriage, heads in the counterbores",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_M2_1_M3x5",
+   "grp": "car_M2",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "M2 base plate Q12 onto its MGN9C carriage",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_1_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 6,
+   "where": "motor onto the upper bracket Q13, from below",
+   "target": "motor thread",
+   "grip": 2.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 4.0,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_sled_2_M3x5",
+   "grp": "car_sled",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "sled Q09 onto its MGN9C carriage, heads in the counterbores",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_M2_2_M3x5",
+   "grp": "car_M2",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "M2 base plate Q12 onto its MGN9C carriage",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_2_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 6,
+   "where": "motor onto the upper bracket Q13, from below",
+   "target": "motor thread",
+   "grip": 2.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 4.0,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_sled_3_M3x5",
+   "grp": "car_sled",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "sled Q09 onto its MGN9C carriage, heads in the counterbores",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_M2_3_M3x5",
+   "grp": "car_M2",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "M2 base plate Q12 onto its MGN9C carriage",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_3_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 6,
+   "where": "motor onto the upper bracket Q13, from below",
+   "target": "motor thread",
+   "grip": 2.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 4.0,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_sled_4_M3x5",
+   "grp": "car_sled",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "sled Q09 onto its MGN9C carriage, heads in the counterbores",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_M2_4_M3x5",
+   "grp": "car_M2",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "M2 base plate Q12 onto its MGN9C carriage",
+   "target": "carriage thread (3 mm deep)",
+   "grip": 3.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_4_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 6,
+   "where": "motor onto the upper bracket Q13, from below",
+   "target": "motor thread",
+   "grip": 2.0,
+   "washers": "",
+   "key": 2.5,
+   "eng": 4.0,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_kw11_1_M2x12",
+   "grp": "kw11",
+   "kind": "button",
+   "m": 2,
+   "L": 12.0,
+   "step": 15,
+   "where": "KW11 switch onto its bracket Q15 (self-tapping)",
+   "target": "Q15 (cuts its own thread in the \u00d81.8 hole)",
+   "grip": 6.4,
+   "washers": "",
+   "key": 1.3,
+   "eng": 5.6,
+   "ok_lengths": [
+    10,
+    12
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_kw11_2_M2x12",
+   "grp": "kw11",
+   "kind": "button",
+   "m": 2,
+   "L": 12.0,
+   "step": 15,
+   "where": "KW11 switch onto its bracket Q15 (self-tapping)",
+   "target": "Q15 (cuts its own thread in the \u00d81.8 hole)",
+   "grip": 6.4,
+   "washers": "",
+   "key": 1.3,
+   "eng": 5.6,
+   "ok_lengths": [
+    10,
+    12
+   ],
+   "kit": true
+  }
+ ],
+ "inserts": {
+  "Q01": 5,
+  "Q02": 10,
+  "Q05": 3,
+  "Q09": 7,
+  "Q12": 2
+ },
+ "jack_screws": {
+  "V_jack_screw_st2_M4x40": {
+   "L": 40.0,
+   "m": 4
+  },
+  "V_jack_screw_st1_M3x45": {
+   "L": 45.0,
+   "m": 3
+  }
+ },
+ "spar_L": 483.8,
+ "tube_L": 65.5
+}

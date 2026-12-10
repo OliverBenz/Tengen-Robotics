@@ -1,0 +1,149 @@
+<title>Electronics Tray Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* layout: one reading column of numbered build steps; screws as a parts tray up front; pictures beside each step */
+:root {
+  --bg: #f3f4f2; --panel: #ffffff; --fg: #1d2125; --muted: #5c646c; --line: #d6dad9;
+  --accent: #d9661a; --accent-soft: #fbe6d6; --printed: #4f9a5f; --steel: #7b8794; --brass: #c08a2a; --belt: #222;
+  --later: #8a93a0;
+  --f-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15181b; --panel: #1e2226; --fg: #e8eaec; --muted: #9aa3ab; --line: #343a40;
+  --accent: #f08a3c; --accent-soft: #3a2616; --printed: #6dbb7d; --steel: #9aa7b4; --brass: #d9a443; --belt: #cfd3d6; --later: #77808b;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15181b; --panel: #1e2226; --fg: #e8eaec; --muted: #9aa3ab; --line: #343a40;
+  --accent: #f08a3c; --accent-soft: #3a2616; --printed: #6dbb7d; --steel: #9aa7b4; --brass: #d9a443; --belt: #cfd3d6; --later: #77808b;
+  color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 var(--f-body); }
+.wrap { max-width: 920px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.1; }
+h2 { font-size: 22px; }
+p { margin: 0; max-width: 68ch; }
+.lead { color: var(--muted); font-size: 17px; }
+.eyebrow { font: 600 12px/1 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.hero { display: grid; gap: 14px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--c); }
+nav.steps { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); display: flex; flex-wrap: wrap; gap: 6px;
+  padding-block: 10px; border-bottom: 1px solid var(--line); }
+nav.steps a { font: 600 14px/1 var(--f-mono); color: var(--fg); text-decoration: none; border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; background: var(--panel); }
+nav.steps a.ok { background: var(--accent-soft); border-color: var(--accent); }
+nav.steps a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.figs.four { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+figure { margin: 0; background: #f4f3ef; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 13px; color: #4b535b; padding: 6px 10px 8px; background: #f4f3ef; }
+.tray { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+.sc { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 8px; min-width: 0; }
+.sc.later { opacity: .72; }
+.sc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.sc-top h3 { font: 600 20px/1.1 var(--f-mono); }
+.qty { font: 600 15px/1 var(--f-mono); color: var(--accent); white-space: nowrap; }
+.sc-draw { overflow-x: auto; }
+.sc-where { font-size: 14.5px; }
+.sc-meta { font-size: 13px; color: var(--muted); }
+svg.screw { max-width: 100%; height: auto; display: block; }
+.sc-head, .d-screw { fill: var(--accent); }
+.sc-key { fill: var(--bg); }
+.sc-washer, .d-washer { fill: var(--steel); }
+.sc-shank { fill: var(--accent); opacity: .85; }
+.sc-thread { stroke: var(--bg); stroke-width: 1; opacity: .55; }
+.sc-dim { stroke: var(--muted); stroke-width: 1; }
+.sc-dimtxt, .lbl { fill: var(--muted); font: 12px var(--f-mono); text-anchor: middle; }
+.lbl.t { fill: var(--fg); font-weight: 600; text-anchor: start; }
+.lbl.s { font-size: 11px; }
+.d-printed { fill: var(--printed); } .d-motor { fill: var(--steel); opacity: .65; }
+.d-pulley { fill: var(--panel); stroke: var(--steel); stroke-width: 3; }
+.d-belt { fill: none; stroke: var(--belt); stroke-width: 4; }
+.d-clamp { fill: var(--printed); } .d-slider { fill: var(--printed); opacity: .45; }
+.d-arrow { fill: none; stroke: var(--muted); stroke-width: 2; }
+.diagrams { overflow-x: auto; }
+.diagrams svg { max-width: 100%; height: auto; display: block; }
+svg.stack { width: 420px; } svg.diagram { width: 360px; }
+.step { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: grid; gap: 14px; scroll-margin-top: 64px; }
+.step.later { border-style: dashed; }
+.step header { display: flex; align-items: center; gap: 12px; }
+.step .no { font: 700 15px/1 var(--f-mono); color: var(--panel); background: var(--fg); border-radius: 8px; padding: 8px 10px; min-width: 2.4em; text-align: center; }
+.step.later .no { background: var(--later); }
+.step h2 { flex: 1; min-width: 0; }
+.done { font-size: 14px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+.done input { width: 18px; height: 18px; accent-color: var(--accent); }
+.body { display: grid; gap: 10px; }
+.body ul, .body ol { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { font: 14px/1 var(--f-mono); background: var(--accent-soft); color: var(--fg); border: 1px solid var(--accent); border-radius: 999px; padding: 6px 11px; }
+.chip i { font-style: normal; color: var(--muted); }
+.chip.later { background: transparent; border-color: var(--later); }
+.tip { font-size: 14.5px; border-left: 3px solid var(--accent); padding: 4px 0 4px 12px; color: var(--fg); }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 14.5px; width: 100%; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 12px/1.2 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+td:nth-child(2) { font-family: var(--f-mono); white-space: nowrap; }
+.tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 24px; padding: 0; margin: 0; list-style: none; font-size: 15px; }
+.tools li::before { content: "·"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+.sectionhead { display: grid; gap: 6px; }
+footer { font-size: 13px; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+<style>
+.badge { font: 600 12px/1 var(--f-mono); color: var(--fg); background: var(--panel); border: 1px dashed var(--muted); border-radius: 999px; padding: 6px 10px; white-space: nowrap; }
+.step.tube { border-left: 4px solid var(--steel); }
+nav.steps a.t { border-style: dashed; }
+.warn { font-size: 14.5px; border-left: 3px solid #c0392b; padding: 4px 0 4px 12px; font-weight: 600; }
+.split { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; display: grid; gap: 8px; }
+@media (max-width: 560px) { .step header { flex-wrap: wrap; } }
+</style>
+<div class="wrap">
+<header class="hero">
+  <span class="eyebrow">GoArm · module 5 · electronics</span>
+  <h1>Electronics tray</h1>
+  <p class="lead">One printed tray in the base's right-hand bay carries the controller, the power boards and the vacuum parts.
+  Tape and cable ties only; about one evening.</p>
+  <div class="legend"><span style="--c: var(--printed)">tray</span><span style="--c: var(--steel)">boards and vacuum parts (typical sizes)</span><span style="--c: #c9c9c9">base shell</span></div>
+</header>
+<nav class="steps" aria-label="Steps"><a href="#step-1">1</a><a href="#step-2">2</a><a href="#step-3">3</a></nav>
+<section class="step" id="step-1"><header><span class="no">1</span><h2>Tray into the base</h2><label class="done"><input type="checkbox" id="chk-1" data-step="1"> done</label></header><div class="chips"><span class="chip"><b>2 ×</b> double-sided tape strip</span></div><div class="body"><ol><li>Take the base plate off (or do this before step 18 of the base guide).</li>
+<li>Put two strips of double-sided tape under the tray <b>E01</b>.</li>
+<li>Put E01 into the right-hand bay: the partition on one side, the outer wall on the other, its two notches around the
+screw posts.</li></ol></div><div class="figs "><figure><img src="img/01_tray_in_bay.png" alt="E01 in the right-hand bay of the base shell" loading="lazy" width="1400" height="1050"><figcaption>E01 in the right-hand bay of the base shell</figcaption></figure></div></section><section class="step" id="step-2"><header><span class="no">2</span><h2>Boards on the tray</h2><label class="done"><input type="checkbox" id="chk-2" data-step="2"> done</label></header><div class="chips"><span class="chip"><b>16 ×</b> cable tie 2.5 × 100</span></div><div class="body"><p>Every board is held by cable ties through the slot grid, so the exact board
+sizes don't matter. Lay them out as in the picture:</p><ul>
+<li><b>along the partition, rear:</b> perfboard with the Pico 2 (USB end to the rear wall port) and the 3 TMC2209 in
+female headers;</li>
+<li><b>middle column:</b> the two LM2596 boards, in front of the lug screw tips;</li>
+<li><b>along the outer wall:</b> the two MOSFET boards (pump, valve);</li>
+<li><b>front:</b> vacuum sensor and vent valve, then the pump.</li></ul></div><p class="warn">Before you connect anything, set the LM2596 boards (step-down power converters) to 12.0 V (pump) and 5.0 V (Pico, valve, opto) using their displays.</p><div class="figs "><figure><img src="img/02_layout.png" alt="Layout on the tray" loading="lazy" width="1400" height="1050"><figcaption>Layout on the tray</figcaption></figure><figure><img src="img/03_layout_top.png" alt="From above" loading="lazy" width="1400" height="1050"><figcaption>From above</figcaption></figure></div></section><section class="step" id="step-3"><header><span class="no">3</span><h2>Hose</h2><label class="done"><input type="checkbox" id="chk-3" data-step="3"> done</label></header><div class="body"><p>Connect the pump to a T piece (pump → T): one leg to the vent valve, one to the sensor (second
+T), one up to the head. Cables and hose leave through the notch at the partition.</p></div><p class="tip">The wiring plan (which pin goes where) comes with the firmware. Until then, connect nothing to power.</p></section>
+<footer>Generated from the CAD (hardware/5_electronics/build_parts.py: tray and boards checked clear of every module 1 part,
+screw and nut). Something does not fit? Open an issue with a photo and the part name; reprinting a part is cheap.</footer>
+</div>
+<script>
+(function () {
+  var KEY = "tray-guide-done";
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { state = {}; }
+  function mark() {
+    document.querySelectorAll("nav.steps a").forEach(function (a) {
+      a.classList.toggle("ok", !!state[a.getAttribute("href").slice(6)]);
+    });
+  }
+  document.querySelectorAll(".done input").forEach(function (box) {
+    box.checked = !!state[box.dataset.step];
+    box.addEventListener("change", function () {
+      state[box.dataset.step] = box.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+      mark();
+    });
+  });
+  mark();
+})();
+</script>

@@ -1,0 +1,114 @@
+Fit-test coupon v4.2: check report
+============================================================
+[1] Solids valid, single body
+  A1  plate 1  solids 1  V   5.85 cm³  OK
+  A2  plate 1  solids 1  V   5.85 cm³  OK
+  A3  plate 1  solids 1  V   5.85 cm³  OK
+  B1  plate 1  solids 1  V   6.19 cm³  OK
+  B2  plate 1  solids 1  V   6.19 cm³  OK
+  B3  plate 1  solids 1  V   6.19 cm³  OK
+  C1  plate 1  solids 1  V   4.31 cm³  OK
+  C2  plate 1  solids 1  V   4.31 cm³  OK
+  C3  plate 1  solids 1  V   4.31 cm³  OK
+  D1  plate 1  solids 1  V   3.98 cm³  OK
+  D2  plate 1  solids 1  V   3.97 cm³  OK
+  D3  plate 1  solids 1  V   3.97 cm³  OK
+  F1  plate 1  solids 1  V   2.07 cm³  OK
+  F2  plate 1  solids 1  V   2.07 cm³  OK
+  F3  plate 1  solids 1  V   2.07 cm³  OK
+  T   plate 2  solids 1  V  11.03 cm³  OK
+  N1  plate 2  solids 1  V   2.99 cm³  OK
+  N2  plate 2  solids 1  V   2.95 cm³  OK
+  N3  plate 2  solids 1  V   2.91 cm³  OK
+  P   plate 2  solids 1  V  14.22 cm³  OK
+  R   plate 2  solids 1  V  10.68 cm³  OK
+  E1  plate 2  solids 1  V   8.52 cm³  OK
+  E2  plate 2  solids 1  V   8.52 cm³  OK
+  E3  plate 2  solids 1  V   8.52 cm³  OK
+  G1  plate 2  solids 1  V   2.32 cm³  OK
+  G2  plate 2  solids 1  V   2.31 cm³  OK
+  G3  plate 2  solids 1  V   2.30 cm³  OK
+  S1  plate 2  solids 1  V   5.99 cm³  OK
+  S2  plate 2  solids 1  V  10.77 cm³  OK
+  I   plate 2  solids 1  V  17.85 cm³  OK
+  M   plate 2  solids 1  V  15.94 cm³  OK
+[2] Measured back from the solids: bores, bands, rib tips, gaps between ribs, thread crest, nut minor
+  A1  bore : Ø46.930 vs CAD Ø46.930  OK
+  A1  in   : Ø47.600 vs CAD Ø47.600  OK
+  A2  bore : Ø46.930 vs CAD Ø46.930  OK
+  A2  in   : Ø47.600 vs CAD Ø47.600  OK
+  A3  bore : Ø46.930 vs CAD Ø46.930  OK
+  A3  in   : Ø47.600 vs CAD Ø47.600  OK
+  B1  bore : Ø47.000 vs CAD Ø47.000  OK
+  B2  bore : Ø47.000 vs CAD Ø47.000  OK
+  B3  bore : Ø47.000 vs CAD Ø47.000  OK
+  C1  boss : Ø35.130 vs CAD Ø35.130  OK
+  C2  boss : Ø35.130 vs CAD Ø35.130  OK
+  C3  boss : Ø35.130 vs CAD Ø35.130  OK
+  D1  boss : Ø34.470 vs CAD Ø34.470  OK
+  D1  out  : Ø34.960 vs CAD Ø34.960  OK
+  D2  boss : Ø34.470 vs CAD Ø34.470  OK
+  D2  out  : Ø34.960 vs CAD Ø34.960  OK
+  D3  boss : Ø34.470 vs CAD Ø34.470  OK
+  D3  out  : Ø34.960 vs CAD Ø34.960  OK
+  F1  bore : Ø21.930 vs CAD Ø21.930  OK
+  F1  in   : Ø22.600 vs CAD Ø22.600  OK
+  F2  bore : Ø21.930 vs CAD Ø21.930  OK
+  F2  in   : Ø22.600 vs CAD Ø22.600  OK
+  F3  bore : Ø21.930 vs CAD Ø21.930  OK
+  F3  in   : Ø22.600 vs CAD Ø22.600  OK
+  T   crest: Ø33.800 vs CAD Ø33.800  OK
+  N1  minor: Ø31.746 vs CAD Ø31.746  OK
+  N2  minor: Ø31.946 vs CAD Ø31.946  OK
+  N3  minor: Ø32.146 vs CAD Ø32.146  OK
+  P   in   : Ø34.600 vs CAD Ø34.600  OK
+  P   in   : Ø32.600 vs CAD Ø32.600  OK
+  E1  bore : Ø25.330 vs CAD Ø25.330  OK
+  E1  in   : Ø26.000 vs CAD Ø26.000  OK
+  E2  bore : Ø25.330 vs CAD Ø25.330  OK
+  E2  in   : Ø26.000 vs CAD Ø26.000  OK
+  E3  bore : Ø25.330 vs CAD Ø25.330  OK
+  E3  in   : Ø26.000 vs CAD Ø26.000  OK
+  G1  bore : Ø8.230 vs CAD Ø8.230  OK
+  G2  bore : Ø8.230 vs CAD Ø8.230  OK
+  G3  bore : Ø8.230 vs CAD Ø8.230  OK
+  S1  bore : Ø16.300 vs CAD Ø16.300  OK
+[3] Minimum walls (≥ 2.0 mm, from the parameters; ribs and thread teeth excluded)
+  A1  min wall  4.20 mm  OK   6 bond ribs, ×3 for scatter
+  A2  min wall  4.20 mm  OK   6 bond ribs, ×3 for scatter
+  A3  min wall  4.20 mm  OK   6 bond ribs, ×3 for scatter
+  B1  min wall  4.50 mm  OK   ×3 for scatter
+  B2  min wall  4.50 mm  OK   ×3 for scatter
+  B3  min wall  4.50 mm  OK   ×3 for scatter
+  C1  min wall  4.07 mm  OK   ×3 for scatter, hollow Ø27
+  C2  min wall  4.07 mm  OK   ×3 for scatter, hollow Ø27
+  C3  min wall  4.07 mm  OK   ×3 for scatter, hollow Ø27
+  D1  min wall  3.73 mm  OK   ×3 for scatter, hollow Ø27
+  D2  min wall  3.73 mm  OK   ×3 for scatter, hollow Ø27
+  D3  min wall  3.73 mm  OK   ×3 for scatter, hollow Ø27
+  F1  min wall  2.70 mm  OK   6 bond ribs, ×3 for scatter
+  F2  min wall  2.70 mm  OK   6 bond ribs, ×3 for scatter
+  F3  min wall  2.70 mm  OK   6 bond ribs, ×3 for scatter
+  T   min wall  5.67 mm  OK   printed upright like the rotor collar
+  N1  min wall  4.90 mm  OK   THREAD.c_nut = the smoothest of N1–N3 without 'a lot' of wobble (now 0.4)
+  N2  min wall  4.80 mm  OK   THREAD.c_nut = the smoothest of N1–N3 without 'a lot' of wobble (now 0.4)
+  N3  min wall  4.70 mm  OK   THREAD.c_nut = the smoothest of N1–N3 without 'a lot' of wobble (now 0.4)
+  P   min wall  2.20 mm  OK   pockets 3 deep (j1_v4.POCKET)
+  R   min wall  3.74 mm  OK   GT2_SCALE_new = GT2_SCALE × (CAD OD + CAD bore) / (measured OD + measured bore)
+  E1  min wall  5.50 mm  OK   ×3, 6 ribs
+  E2  min wall  5.50 mm  OK   ×3, 6 ribs
+  E3  min wall  5.50 mm  OK   ×3, 6 ribs
+  G1  min wall  4.27 mm  OK   engraved 1/2/3 on the top flange
+  G2  min wall  4.27 mm  OK   engraved 1/2/3 on the top flange
+  G3  min wall  4.27 mm  OK   engraved 1/2/3 on the top flange
+  S1  min wall  4.35 mm  OK   
+  S2  min wall  3.85 mm  OK   axis along X, apex up
+  I   min wall  4.45 mm  OK   7 holes, pitch 11.5; I1–I3 ×3 for scatter
+  M   min wall 18.63 mm  OK   a build tool, not a specimen
+[4] Specimen spacing on each plate (≥ 3.0 mm) and bed fit (240 × 240, centred)
+  plate 1: 15 specimens, min gap 4.5 mm (C2–F1), extent X -118..117, Y -118..110, Z 10  OK; solid 67 cm³ → ≈ 73 g, ≈ 2.4 h
+  plate 2: 16 specimens, min gap 3.0 mm (E1–E2), extent X -117..115, Y -113..118, Z 28  OK; solid 128 cm³ → ≈ 138 g, ≈ 4.6 h
+[5] Parameters used (hardware/lib/params/)
+  DELTA {'hole_L': 0.0, 'hole_S': 0.0, 'boss': 0.07, 'rib': -0.3, 'rib_boss': 0.02}; BOND_RIB {'tip_clear': 0.08, 'r': 1.0, 'n': 6, 'n_fit': {'bond_8': 4}, 'r_fit': {'bond_8': 0.6}, 'no_rib_delta': ('bond_8',), 'mate': {'bond_6807_od': 47.0, 'bond_35': 35.0, 'bond_25': 25.4, 'bond_8': 8.0, 'bond_6807_id': 35.0, 'bond_608_od': 22.0}}; GT2_GROW 0.05, GT2_SCALE 1.004; THREAD {'d': 34.0, 'p': 2.0, 'c_male': 0.2, 'c_nut': 0.4, 'source': 'printed ISO 60° M34 x 2 (J1 collar + nut, j1_v4): diametral clearances off nominal; c_nut chosen from coupon nuts N1-N3 (0.2 / 0.4 / 0.6)'}
+
+RESULT: ALL CHECKS PASS

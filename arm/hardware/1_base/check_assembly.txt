@@ -1,0 +1,65 @@
+Module 1 base: assembly with every fastener (build_assembly.py)
+[0] Heat-set inserts found from the insert holes vs the build's own count:
+  [OK] insert count per part: found {'P01': {'M4': 3, 'M3': 7}, 'P02': {'M4': 9}, 'P16': {'M3': 2, 'M4': 2}, 'P05b': {'M3': 2}, 'P07': {'M3': 2}}, build {'P01': {'M4': 3, 'M3': 7}, 'P02': {'M4': 9}, 'P16': {'M3': 2, 'M4': 2}, 'P05b': {'M3': 2}, 'P07': {'M3': 2}}
+[1] Fasteners vs parts (no overlap; screws in vendor threads and the M2 self-tap into P07 are intended):
+  [OK] no fastener overlaps a part or another fastener: largest 0.010 mm3 HW_lugR2_washer9021_in x P02_base_shell
+[2] Thread length per screw:
+  [OK] HW_rail_1_M3x8: 5.0 mm past the clamp into the M3 insert in P01 (window 3.0–6.5); lengths that work: 6, 8
+  [OK] HW_rail_2_M3x8: 5.0 mm past the clamp into the M3 insert in P01 (window 3.0–6.5); lengths that work: 6, 8
+  [OK] HW_rail_3_M3x8: 5.0 mm past the clamp into the M3 insert in P01 (window 3.0–6.5); lengths that work: 6, 8
+  [OK] HW_rail_4_M3x8: 5.0 mm past the clamp into the M3 insert in P01 (window 3.0–6.5); lengths that work: 6, 8
+  [OK] HW_rail_5_M3x8: 5.0 mm past the clamp into the M3 insert in P01 (window 3.0–6.5); lengths that work: 6, 8
+  [OK] HW_rail_6_M3x8: 5.0 mm past the clamp into the M3 insert in P01 (window 3.0–6.5); lengths that work: 6, 8
+  [OK] HW_rail_7_M3x8: 5.0 mm past the clamp into the M3 insert in P01 (window 3.0–6.5); lengths that work: 6, 8
+  [OK] HW_car_cage_1_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_car_cage_2_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_car_cage_3_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_car_cage_4_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_car_hanger_1_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_car_hanger_2_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_car_hanger_3_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_car_hanger_4_M3x5: 2.0 mm past the clamp into the carriage thread (3 mm deep) (window 2.0–2.5); lengths that work: 5
+  [OK] HW_motor_1_M3x6: 3.5 mm past the clamp into the motor thread (window 2.4–4.5); lengths that work: 5, 6
+  [OK] HW_motor_2_M3x6: 3.5 mm past the clamp into the motor thread (window 2.4–4.5); lengths that work: 5, 6
+  [OK] HW_motor_3_M3x6: 3.5 mm past the clamp into the motor thread (window 2.4–4.5); lengths that work: 5, 6
+  [OK] HW_motor_4_M3x6: 3.5 mm past the clamp into the motor thread (window 2.4–4.5); lengths that work: 5, 6
+  [OK] HW_foot_1_M3x10: 5.0 mm past the clamp into the M3 insert in P05b (window 3.0–6.5); lengths that work: 8, 10
+  [OK] HW_foot_2_M3x10: 5.0 mm past the clamp into the M3 insert in P05b (window 3.0–6.5); lengths that work: 8, 10
+  [OK] HW_housing_1_M4x12: 6.2 mm past the clamp into the M4 insert in P01 (window 3.0–6.5); lengths that work: 10, 12
+  [OK] HW_housing_2_M4x12: 6.2 mm past the clamp into the M4 insert in P01 (window 3.0–6.5); lengths that work: 10, 12
+  [OK] HW_housing_3_M4x12: 6.2 mm past the clamp into the M4 insert in P01 (window 3.0–6.5); lengths that work: 10, 12
+  [OK] HW_stopblock_1_M4x20: 4.2 mm past the clamp into the M4 insert in P16 (window 3.0–6.5); lengths that work: 20
+  [OK] HW_stopblock_2_M4x20: 4.2 mm past the clamp into the M4 insert in P16 (window 3.0–6.5); lengths that work: 20
+  [OK] HW_anchor_1_M3x8: 4.0 mm past the clamp into the M3 insert in P16 (window 3.0–6.5); lengths that work: 8, 10
+  [OK] HW_anchor_2_M3x8: 4.0 mm past the clamp into the M3 insert in P16 (window 3.0–6.5); lengths that work: 8, 10
+  [OK] HW_plate_1_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_2_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_3_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_4_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_5_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_6_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_7_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_8_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_plate_9_M4x20: 4.0 mm past the clamp into the M4 insert in P02 (window 3.0–9.8); lengths that work: 20, 25
+  [OK] HW_lugL1_M4x20: 9.0 mm past the clamp into the DIN 985 nylock nut (window 5.5–13.0); lengths that work: 20
+  [OK] HW_lugL2_M4x20: 9.0 mm past the clamp into the DIN 985 nylock nut (window 5.5–13.0); lengths that work: 20
+  [OK] HW_lugR1_M4x20: 9.0 mm past the clamp into the DIN 985 nylock nut (window 5.5–13.0); lengths that work: 20
+  [OK] HW_lugR2_M4x20: 9.0 mm past the clamp into the DIN 985 nylock nut (window 5.5–13.0); lengths that work: 20
+  [OK] HW_swbracket_1_M3x20: 5.0 mm past the clamp into the M3 insert in P07 (window 3.0–7.8); lengths that work: 20
+  [OK] HW_swbracket_2_M3x20: 5.0 mm past the clamp into the M3 insert in P07 (window 3.0–7.8); lengths that work: 20
+  [OK] HW_switch_1_M2x12: 4.0 mm past the clamp into the P07 (cuts its own thread in the Ø1.8 hole) (window 3.0–8.0); lengths that work: 12, 14, 16
+  [OK] HW_switch_2_M2x12: 4.0 mm past the clamp into the P07 (cuts its own thread in the Ø1.8 hole) (window 3.0–8.0); lengths that work: 12, 14, 16
+[3] Deck before the rotor? (the rotor goes up into plate and housing from below, 80 mm, with the deck already on):
+  [INFO] stop block: rotor path free, lowest point +29.0 mm vs the rotor bottom (the table, plate on the legs) -> before the rotor
+  [INFO] bundle anchor: rotor path blocked, lowest point -5.5 mm vs the rotor bottom (the table, plate on the legs) -> after the rotor
+  [INFO] home switch: rotor path free, lowest point -2.0 mm vs the rotor bottom (the table, plate on the legs) -> after the rotor
+  [INFO] rail + carriages: rotor path free, lowest point +29.5 mm vs the rotor bottom (the table, plate on the legs) -> before the rotor
+  [INFO] motor hanger: rotor path free, lowest point +2.7 mm vs the rotor bottom (the table, plate on the legs) -> before the rotor
+  [INFO] motor: rotor path free, lowest point -16.3 mm vs the rotor bottom (the table, plate on the legs) -> after the rotor
+  [INFO] cage: rotor path free, lowest point -19.5 mm vs the rotor bottom (the table, plate on the legs) -> after the rotor
+  [INFO] knobs and rods: rotor path free, lowest point +57.5 mm vs the rotor bottom (the table, plate on the legs) -> before the rotor
+  [INFO] rotor path vs rail, cage, hanger and motor: free (insertion path only; the lines below also check what hangs below the rotor while the plate sits on the legs)
+[4] J1 rotor turning past the fixed screw heads (rotor parts at -50..+160 deg in 5 deg steps):
+  [OK] rotor sweep vs screw heads, washers, nuts: closest 5.63 mm (P03_J1_rotor_120T_GT2_15 vs HW_switch_1_M2x12 at J1 -50)
+
+RESULT: ALL CHECKS PASS

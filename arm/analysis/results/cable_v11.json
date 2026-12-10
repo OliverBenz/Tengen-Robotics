@@ -1,0 +1,152 @@
+{
+ "checks": {
+  "Greenhill J1": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "Greenhill J2": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "bend 24AWG wire": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "bend hose, anchor → floor (J1)": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "clearance anchor ring P18 (Ø13)": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "clearance tube bore": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "current J2 home switch 28AWG": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "current J2 motor 24AWG": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "current Z motor 26AWG": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "current opto 5V/GND/out 28AWG": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "slack and bow": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "twist J1": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "twist J2": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  }
+ },
+ "script": "cable_v11",
+ "values": {
+  "J1_free_length": {
+   "ref": "",
+   "unit": "mm",
+   "value": 108.0
+  },
+  "J1_hose_shear": {
+   "ref": "",
+   "unit": "-",
+   "value": 0.055753573
+  },
+  "J1_shortening": {
+   "ref": "",
+   "unit": "mm",
+   "value": 0.268982096
+  },
+  "J1_twist_range": {
+   "ref": "",
+   "unit": "deg",
+   "value": 115.0
+  },
+  "J2_free_length": {
+   "ref": "",
+   "unit": "mm",
+   "value": 50.0
+  },
+  "J2_hose_shear": {
+   "ref": "",
+   "unit": "-",
+   "value": 0.077492619
+  },
+  "J2_shortening": {
+   "ref": "",
+   "unit": "mm",
+   "value": 0.227841717
+  },
+  "J2_twist_range": {
+   "ref": "",
+   "unit": "deg",
+   "value": 74.0
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

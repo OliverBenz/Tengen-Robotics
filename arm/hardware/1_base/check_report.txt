@@ -1,0 +1,293 @@
+==============================================================================
+Module 1 (base + J1), design v4.2 checks (D56)
+Drivetrain: stage 1 20T->90T belt 240 mm C 60.9; stage 2 30T->120T GT2-15 belt 310 mm C 74.4; ratio 18.0:1
+J1: Al tube Ø25.0 × 2.0 Z 32.5..139.0 (106.5 mm), 6807 at (62.0, 69.0) / (97.0, 104.0), rotor 32.5..120.0, 10 springs at r 25.5, housing 61..104
+
+[1] Static interference (93 bodies): NONE
+[2] J1 sweep -59, -50..160 (5 deg), 169 deg (45 poses): NO COLLISION
+[3] Home cam presses the lever for J1 in [-58.0 .. -43.0] deg -> OK
+[4] Minimum gaps (J1 = 0); rotating-to-stationary >= 1.5 (review Y13d, G4):
+    P03_J1_rotor_120T_GT2_15       <-> P10_J1_housing_v4              3.50 mm  (need >= 1.5) OK
+    P03_J1_rotor_120T_GT2_15       <-> P16_stop_block                 4.00 mm  (need >= 1.5) OK
+    X_Q01_interface_stub           <-> P10_J1_housing_v4             17.77 mm  (need >= 1.5) OK
+    X_Q01_interface_stub           <-> V_screw_housing_M4x12_25      29.00 mm  (need >= 1.5) OK
+    V_Al_tube_25x2x106_5           <-> P10_J1_housing_v4              9.80 mm  (need >= 0.5) OK
+    P17_pusher_ring                <-> P10_J1_housing_v4              2.00 mm  (need >= 1.5) OK
+    P19_spring_plate               <-> P10_J1_housing_v4              9.50 mm  (need >= 1.5) OK
+    P20_collar_nut_M34             <-> X_Q01_interface_stub           1.00 mm  (need >= 0.9) OK
+    P19_spring_plate               <-> X_Q01_interface_stub           1.00 mm  (need >= 0.9) OK
+    V_spring_0                     <-> P03_J1_rotor_120T_GT2_15       6.00 mm  (need >= 1.0) OK
+    P03_J1_rotor_120T_GT2_15       <-> P01_top_plate                  1.50 mm  (need >= 1.5) OK
+    P03_J1_rotor_120T_GT2_15       <-> P07_home_switch_bracket        9.00 mm  (need >= 1.0) OK
+    P03_J1_rotor_120T_GT2_15       <-> P02_base_shell                 3.80 mm  (need >= 2.0) OK
+    V_belt_stage2_GT2_15           <-> P07_home_switch_bracket       12.36 mm  (need >= 2.0) OK
+    V_belt_stage2_GT2_15           <-> P10_J1_housing_v4             10.72 mm  (need >= 2.0) OK
+    V_belt_stage2_GT2_15           <-> P16_stop_block                 6.00 mm  (need >= 2.0) OK
+    V_belt_stage2_GT2_15           <-> P01_top_plate                 16.50 mm  (need >= 2.0) OK
+    P05_intermediate_pulley_pair   <-> P05b_cage                      2.79 mm  (need >= 1.0) OK
+    P05_intermediate_pulley_pair   <-> P05c_foot                      2.70 mm  (need >= 1.0) OK
+    P05_intermediate_pulley_pair   <-> P06_motor_hanger               6.32 mm  (need >= 1.0) OK
+    P05_intermediate_pulley_pair   <-> P01_top_plate                 14.40 mm  (need >= 1.0) OK
+    P05_intermediate_pulley_pair   <-> P02_base_shell                 9.94 mm  (need >= 2.0) OK
+    V_belt_stage1                  <-> P05b_cage                      3.85 mm  (need >= 2.0) OK
+    V_belt_stage2_GT2_15           <-> P05b_cage                      2.10 mm  (need >= 2.0) OK
+    V_belt_stage1                  <-> P05c_foot                      4.70 mm  (need >= 1.0) OK
+    V_belt_stage1                  <-> P06_motor_hanger               7.00 mm  (need >= 1.0) OK
+    V_M1_NEMA17                    <-> P02_base_shell                11.71 mm  (need >= 1.0) OK
+    V_shaft_8g6x60                 <-> P02_base_shell                 2.28 mm  (need >= 0.5) OK
+    P05b_cage                      <-> P02_base_shell                 9.00 mm  (need >= 1.0) OK
+    P05c_foot                      <-> P02_base_shell                 1.00 mm  (need >= 0.5) OK
+    P06_motor_hanger               <-> P02_base_shell                 5.20 mm  (need >= 1.0) OK
+    P05b_cage                      <-> P01_top_plate                  0.50 mm  (need >= 0.4) OK
+    P06_motor_hanger               <-> P01_top_plate                  0.50 mm  (need >= 0.4) OK
+    P05b_cage                      <-> P06_motor_hanger              16.37 mm  (need >= 2.0) OK
+    V_MGN9H_cage                   <-> V_MGN9H_hanger                20.97 mm  (need >= 8.5) OK
+    V_MGN9_rail_150                <-> P02_base_shell                 6.88 mm  (need >= 1.0) OK
+    V_MGN9_rail_150                <-> P16_stop_block                 7.18 mm  (need >= 1.0) OK
+    V_MGN9_rail_150                <-> P10_J1_housing_v4             16.63 mm  (need >= 2.0) OK
+    V_M1_connector                 <-> P01_top_plate                  7.75 mm  (need >= 1.0) OK
+    V_M1_connector                 <-> P06_motor_hanger               1.50 mm  (need >= 1.0) OK
+    P23_knob_hanger                <-> V_M1_NEMA17                   11.80 mm  (need >= 1.5) OK
+    P23_knob_cage                  <-> P01_top_plate                  3.00 mm  (need >= 1.5) OK
+    P23_knob_hanger                <-> P01_top_plate                 17.76 mm  (need >= 1.5) OK
+    P23_knob_cage                  <-> P23_knob_hanger               18.25 mm  (need >= 12.5) OK
+    P05b_cage                      <-> P10_J1_housing_v4             15.91 mm  (need >= 2.0) OK
+    P05b_cage                      <-> P16_stop_block                 3.15 mm  (need >= 2.0) OK
+    P10_J1_housing_v4              <-> P16_stop_block                 2.47 mm  (need >= 2.0) OK
+    P03_J1_rotor_120T_GT2_15       <-> P18_bundle_anchor              1.50 mm  (need >= 1.5) OK
+    V_belt_stage2_GT2_15           <-> P18_bundle_anchor              5.80 mm  (need >= 2.0) OK
+    P05_intermediate_pulley_pair   <-> P18_bundle_anchor             33.91 mm  (need >= 2.0) OK
+    V_bundle_hose_wires            <-> P18_bundle_anchor              1.90 mm  (need >= 0.5) OK
+    V_Al_tube_25x2x106_5           <-> V_bundle_hose_wires            5.90 mm  (need >= 2.0) OK
+    V_bundle_hose_wires            <-> P02_base_shell                 0.10 mm  (need >= 0.05) OK
+    V_bundle_hose_wires            <-> P07_home_switch_bracket       17.20 mm  (need >= 3.0) OK
+    V_bundle_hose_wires            <-> P05c_foot                     56.48 mm  (need >= 3.0) OK
+    V_bundle_hose_wires            <-> P05b_cage                     55.95 mm  (need >= 3.0) OK
+    V_bundle_hose_wires            <-> P05_intermediate_pulley_pair  39.31 mm  (need >= 3.0) OK
+    load-path contacts (gap <= 0.05, E24):
+    V_6807_lower                   <-> P03_J1_rotor_120T_GT2_15      0.000 mm, overlap  0.00 mm³  CONTACT
+    V_6807_upper                   <-> P17_pusher_ring               0.000 mm, overlap  0.00 mm³  CONTACT
+    V_6807_lower                   <-> P10_J1_housing_v4             0.000 mm, overlap  0.51 mm³  CONTACT
+    V_6807_upper                   <-> P10_J1_housing_v4             0.000 mm, overlap  0.44 mm³  CONTACT
+    P20_collar_nut_M34             <-> P19_spring_plate              0.000 mm, overlap  0.00 mm³  CONTACT
+    V_spring_0                     <-> P17_pusher_ring               0.000 mm, overlap  0.00 mm³  CONTACT
+    V_spring_0                     <-> P19_spring_plate              0.000 mm, overlap  0.00 mm³  CONTACT
+    P10_J1_housing_v4              <-> P01_top_plate                 0.000 mm, overlap  0.00 mm³  CONTACT
+    V_608_deck_upper               <-> P05b_cage                     0.000 mm, overlap  0.45 mm³  CONTACT
+    V_608_deck_lower               <-> P05c_foot                     0.000 mm, overlap  0.45 mm³  CONTACT
+    P05c_foot                      <-> P05b_cage                     0.000 mm, overlap  0.00 mm³  CONTACT
+    V_608_deck_upper               <-> P05_intermediate_pulley_pair  0.000 mm, overlap  0.00 mm³  CONTACT
+    V_washer8_lower                <-> V_608_deck_lower              0.000 mm, overlap  0.00 mm³  CONTACT
+    V_MGN9H_cage                   <-> P05b_cage                     0.000 mm, overlap  0.00 mm³  CONTACT
+    V_MGN9H_hanger                 <-> P06_motor_hanger              0.000 mm, overlap  0.00 mm³  CONTACT
+    V_MGN9_rail_150                <-> P01_top_plate                 0.000 mm, overlap  0.00 mm³  CONTACT
+    V_MGN9H_cage                   <-> V_MGN9_rail_150               0.000 mm, overlap  0.00 mm³  CONTACT
+    V_M1_NEMA17                    <-> P06_motor_hanger              0.000 mm, overlap  0.00 mm³  CONTACT
+    V_spring_tension_cage          <-> P01_top_plate                 0.000 mm, overlap  0.00 mm³  CONTACT
+    V_spring_tension_cage          <-> V_washer9021_M4_cage          0.000 mm, overlap  0.00 mm³  CONTACT
+    V_washer9021_M4_cage           <-> P23_knob_cage                 0.000 mm, overlap  0.00 mm³  CONTACT
+    V_spring_tension_hanger        <-> P06_motor_hanger              0.000 mm, overlap  0.00 mm³  CONTACT
+    V_spring_tension_hanger        <-> V_washer9021_M4_hanger        0.000 mm, overlap  0.00 mm³  CONTACT
+    V_washer9021_M4_hanger         <-> P23_knob_hanger               0.000 mm, overlap  0.00 mm³  CONTACT
+    hex-key paths (housing/stop-block screws: 2.5 mm key straight down, before Q01 is glued; deck pulls are turned by hand on P23 knobs):
+      deck_rail_0 : free
+      deck_rail_1 : free
+      deck_rail_2 : free
+      deck_rail_3 : free
+      deck_rail_4 : free
+      deck_rail_5 : free
+      deck_rail_6 : free
+      deck_car_cage_7: free
+      deck_car_cage_8: free
+      deck_car_cage_9: free
+      deck_car_cage_10: free
+      deck_car_hanger_11: free
+      deck_car_hanger_12: free
+      deck_car_hanger_13: free
+      deck_car_hanger_14: free
+      deck_motor_15: free
+      deck_motor_16: free
+      deck_motor_17: free
+      deck_motor_18: free
+      deck_foot_19: free
+      deck_foot_20: free
+      anchor_1    : free
+      anchor_18   : free
+      screw_25    : free
+      screw_145   : free
+      screw_250   : free
+      screw_185   : free
+      screw_230   : free
+[5] Assembly insertion paths:
+    P03_J1_rotor_120T_GT2_15     out of P01_top_plate                along -Z: free
+    V_M1_connector               out of P01_top_plate                along (+0.94, -0.34, -0.00): free
+    V_M1_connector               out of P06_motor_hanger             along (+0.94, -0.34, -0.00): free
+    V_6807_lower                 out of P10_J1_housing_v4            along -Z: free
+    V_6807_upper                 out of P10_J1_housing_v4            along +Z: free
+    P10_J1_housing_v4            out of P01_top_plate                along +Z: free
+    P16_stop_block               out of P01_top_plate                along -Z: free
+    V_Al_tube_25x2x106_5         out of P03_J1_rotor_120T_GT2_15     along -Z: free
+    P03_J1_rotor_120T_GT2_15     out of P10_J1_housing_v4            along -Z: free
+    P03_J1_rotor_120T_GT2_15     out of V_6807_lower                 along -Z: free
+    P03_J1_rotor_120T_GT2_15     out of V_6807_upper                 along -Z: free
+    P17_pusher_ring              out of P03_J1_rotor_120T_GT2_15     along +Z: free
+    P19_spring_plate             out of P03_J1_rotor_120T_GT2_15     along +Z: free
+    P03_J1_rotor_120T_GT2_15     out of P16_stop_block               along -Z: free
+    V_608_deck_upper             out of P05b_cage                    along -Z: free
+    V_608_deck_lower             out of P05c_foot                    along +Z: free
+    P05c_foot                    out of P05b_cage                    along -Z: free
+    P05_intermediate_pulley_pair out of P05b_cage                    along -Z: free
+    V_shaft_8g6x60               out of P05b_cage                    along -Z: free
+    P05b_cage                    out of P01_top_plate                along -Z: free
+    P06_motor_hanger             out of P01_top_plate                along -Z: free
+    P18_bundle_anchor            out of P16_stop_block               along -Z: free
+    P18_bundle_anchor            out of P03_J1_rotor_120T_GT2_15     along -Z: free
+    V_M1_NEMA17                  out of P06_motor_hanger             along +Z: free
+    V_belt_stage2_GT2_15         out of P10_J1_housing_v4            along -Z: free
+    V_belt_stage2_GT2_15         out of P01_top_plate                along -Z: free
+    deck order (j1cad G2; glue session before: 608 outer rings into cage and foot, pulley pair on the shaft in its setting cup): 1 rail on the plate underside, 7 × M3x8 (slide the carriages clear); 2 cage and hanger on their carriages, 8 × M3x5, motor into the hanger 4 × M3x6; 3 shaft + pair up into the upper 608 (top 3 mm of the shaft glued), belts looped; 4 foot onto the shaft end, 2 × M3x10 into the wall inserts; 5 rods, springs, washers, knobs above the plate
+    order (j1_v4 sec. 3, review m1final K1/K3): housing into the plate first (3 × M4); outer rings glued into the housing with the plate upright (upper) and upside down (lower); tube glued into the rotor; 310 loop on the 120T; rotor hub-down on the table, lower band glued, plate + housing lowered over it onto the P28 legs; cassette over the collar, nut on to contact, cassette screws and clips out, nut 1/4 turn to flush; stop block from below; Q01 glued onto the tube top on the jig pads (module 2)
+[6] Printed parts vs A1 bed (240 x 240 x 240):
+    P01_top_plate                   230.0 x  240.0 x  30.5   vol  720.6 cm3  ~ 503 g  OK  solids=1 valid=True
+    P02_base_shell                  230.0 x  240.0 x  72.0   vol  503.0 cm3  ~ 351 g  OK  solids=1 valid=True
+    P10_J1_housing_v4                90.0 x   90.0 x  43.0   vol   61.0 cm3  ~  43 g  OK  solids=1 valid=True
+    P16_stop_block                   48.2 x   69.5 x  10.5   vol   11.7 cm3  ~   8 g  OK  solids=1 valid=True
+    P03_J1_rotor_120T_GT2_15         82.0 x   86.4 x  90.4   vol  127.2 cm3  ~  89 g  OK  solids=1 valid=True
+    P17_pusher_ring                  63.0 x   63.0 x   8.0   vol   11.7 cm3  ~   8 g  OK  solids=1 valid=True
+    P19_spring_plate                 63.0 x   63.0 x   9.5   vol   14.7 cm3  ~  10 g  OK  solids=1 valid=True
+    P20_collar_nut_M34               43.5 x   43.5 x   7.5   vol    1.4 cm3  ~   1 g  OK  solids=1 valid=True
+    P05_intermediate_pulley_pair     61.0 x   61.0 x  41.9   vol   42.1 cm3  ~  29 g  OK  solids=1 valid=True
+    P05b_cage                        67.6 x   47.9 x  89.5   vol   51.2 cm3  ~  36 g  OK  solids=1 valid=True
+    P05c_foot                        67.6 x   47.9 x   8.0   vol   11.3 cm3  ~   8 g  OK  solids=1 valid=True
+    P06_motor_hanger                 85.9 x   71.5 x  67.3   vol   48.6 cm3  ~  34 g  OK  solids=1 valid=True
+    P07_home_switch_bracket          26.4 x   29.7 x  41.5   vol    9.8 cm3  ~   7 g  OK  solids=1 valid=True
+    P08_clamp_lug_L                  40.0 x   25.0 x  30.0   vol   14.7 cm3  ~  10 g  OK  solids=1 valid=True
+    P08_clamp_lug_R                  40.0 x   25.0 x  30.0   vol   14.7 cm3  ~  10 g  OK  solids=1 valid=True
+    P18_bundle_anchor                66.5 x   34.2 x  34.5   vol    6.0 cm3  ~   4 g  OK  solids=1 valid=True
+    P23_knob_cage                    15.2 x   10.4 x  14.0   vol    0.7 cm3  ~   1 g  OK  solids=1 valid=True
+    P23_knob_hanger                  15.2 x   10.4 x  14.0   vol    0.7 cm3  ~   1 g  OK  solids=1 valid=True
+    P21_tool_nut_spanner            104.6 x   47.4 x   5.3   vol    6.6 cm3  ~   5 g  OK  solids=1 valid=True
+    P22_tool_split_clip_0             7.0 x    6.9 x   2.0   vol    0.1 cm3  ~   0 g  OK  solids=1 valid=True
+    P22_tool_split_clip_1             7.0 x    6.9 x   2.0   vol    0.1 cm3  ~   0 g  OK  solids=1 valid=True
+    P22_tool_split_clip_2             7.0 x    6.9 x   2.0   vol    0.1 cm3  ~   0 g  OK  solids=1 valid=True
+    P24_tool_shaft_setting_cup       20.0 x   20.0 x  13.6   vol    3.4 cm3  ~   2 g  OK  solids=1 valid=True
+    P25_tool_feeler_fork_stage1_0   130.0 x   26.0 x  17.4   vol   18.8 cm3  ~  13 g  OK  solids=1 valid=True
+    P25_tool_feeler_fork_stage1_1   130.0 x   26.0 x  18.6   vol   19.8 cm3  ~  14 g  OK  solids=1 valid=True
+    P25_tool_feeler_fork_stage1_2   110.0 x   26.0 x  19.6   vol   17.3 cm3  ~  12 g  OK  solids=1 valid=True
+    P25_tool_feeler_fork_stage2_0   130.0 x   26.0 x  17.5   vol   18.8 cm3  ~  13 g  OK  solids=1 valid=True
+    P25_tool_feeler_fork_stage2_1   130.0 x   26.0 x  18.7   vol   19.8 cm3  ~  14 g  OK  solids=1 valid=True
+    P25_tool_feeler_fork_stage2_2   110.0 x   26.0 x  19.7   vol   17.3 cm3  ~  12 g  OK  solids=1 valid=True
+    P29_tool_weigh_bracket          150.0 x   50.0 x  12.0   vol   75.1 cm3  ~  52 g  OK  solids=1 valid=True
+    P29b_tool_weigh_hook             31.0 x   12.0 x  52.0   vol    8.8 cm3  ~   6 g  OK  solids=1 valid=True
+    P26_tool_spring_gauge            26.0 x   38.0 x  12.0   vol    3.5 cm3  ~   2 g  OK  solids=1 valid=True
+    P28_tool_plate_leg_0             20.0 x   20.0 x  38.5   vol   12.1 cm3  ~   8 g  OK  solids=1 valid=True
+    P28_tool_plate_leg_1             20.0 x   20.0 x  38.5   vol   12.1 cm3  ~   8 g  OK  solids=1 valid=True
+    P28_tool_plate_leg_2             20.0 x   20.0 x  38.5   vol   12.1 cm3  ~   8 g  OK  solids=1 valid=True
+    P27_tool_jig_pad_0                4.7 x   10.6 x   1.0   vol    0.0 cm3  ~   0 g  OK  solids=1 valid=True
+    P27_tool_jig_pad_1                9.7 x    8.8 x   1.0   vol    0.0 cm3  ~   0 g  OK  solids=1 valid=True
+    P27_tool_jig_pad_2               10.6 x    6.3 x   1.0   vol    0.0 cm3  ~   0 g  OK  solids=1 valid=True
+    PETG total (55 % effective density): ~1325 g; printed parts: 38
+    overhang_scan self-test: cantilever 9 x 100: 675 mm² (overhang expected)  OK
+    overhang_scan self-test: cantilever 30 x 100: 2719 mm² (overhang expected)  OK
+    overhang_scan self-test: slope 30° from horizontal: 1750 mm² (overhang expected)  OK
+    overhang_scan self-test: slope 46° from horizontal: 0 mm² (prints expected)  OK
+    overhang_scan self-test: slope 50° from horizontal: 0 mm² (prints expected)  OK
+    overhang_scan self-test: bridge 8 mm: 0 mm² (prints expected)  OK
+    overhang_scan self-test: ledge 1 mm: 0 mm² (prints expected)  OK
+    overhang_scan self-test: box with hole: 0 mm² (prints expected)  OK
+    print orientation and overhangs (down-facing > 44°, off a wall > 1.5 mm, not a bridge ≤ 30 mm; largest face outside the support band <= 60 mm²):
+    P01_top_plate                  as modelled, underside on the bed: largest   35.3 mm² (at  27.1 above the bed), total   61.9 mm²  OK
+    P02_base_shell                 upright, floor on the bed: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P10_J1_housing_v4              inverted: the seating face prints as a top face (flat, B14); supports under the flange top only (washers bear on the brass sleeves): largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm² outside the support band Z 10–14  OK
+    P16_stop_block                 as modelled: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P03_J1_rotor_120T_GT2_15       upright, hub down: largest   20.3 mm² (at  24.5 above the bed), total   20.3 mm²  OK
+    P17_pusher_ring                inverted: body on the bed, foot up: largest    3.3 mm² (at   3.0 above the bed), total   10.0 mm²  OK
+    P19_spring_plate               as modelled: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P20_collar_nut_M34             flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P05_intermediate_pulley_pair   upright, 90T bottom flange on the bed: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P05b_cage                      upright, wall bottom on the bed; tree supports from the bed under the arm only (not a functional face): largest   20.3 mm² (at  86.1 above the bed), total   40.6 mm² outside the support band Z 42–47  OK
+    P05c_foot                      upright, underside on the bed: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P06_motor_hanger               upright, floor on the bed: largest   49.5 mm² (at  63.9 above the bed), total   88.6 mm²  OK
+    P07_home_switch_bracket        as modelled: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P08_clamp_lug_L                as modelled: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P08_clamp_lug_R                as modelled: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P18_bundle_anchor              as modelled: largest    1.4 mm² (at   3.0 above the bed), total    2.8 mm²  OK
+    P23_knob_cage                  standing on an end face (either way: the nut pocket and bore are vertical): largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P23_knob_hanger                standing on an end face (either way: the nut pocket and bore are vertical): largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P21_tool_nut_spanner           flat, key teeth up: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P22_tool_split_clip_0          flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P22_tool_split_clip_1          flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P22_tool_split_clip_2          flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P24_tool_shaft_setting_cup     upright: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P25_tool_feeler_fork_stage1_0  flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P25_tool_feeler_fork_stage1_1  flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P25_tool_feeler_fork_stage1_2  flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P25_tool_feeler_fork_stage2_0  flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P25_tool_feeler_fork_stage2_1  flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P25_tool_feeler_fork_stage2_2  flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P29_tool_weigh_bracket         flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P29b_tool_weigh_hook           on its side (12 mm face on the bed): layers along the hook, not across it: largest   36.5 mm² (at   8.4 above the bed), total   41.2 mm²  OK
+    P26_tool_spring_gauge          flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P28_tool_plate_leg_0           upright: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P28_tool_plate_leg_1           upright: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P28_tool_plate_leg_2           upright: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P27_tool_jig_pad_0             flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P27_tool_jig_pad_1             flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+    P27_tool_jig_pad_2             flat: largest    0.0 mm² (at   0.0 above the bed), total    0.0 mm²  OK
+[7] Hard stops (dog vs pads and block):
+    J1  -59.5: dog clear of V_pad_lo (gap 0.29 mm) -> OK
+    J1  -61.0: dog compresses V_pad_lo (gap 0.00 mm) -> OK
+    J1 +169.5: dog clear of V_pad_hi (gap 0.29 mm) -> OK
+    J1 +171.0: dog compresses V_pad_hi (gap 0.00 mm) -> OK
+    J1  -68.9 (worst pad deflection 5.2 mm): dog to block face 1.52 mm -> OK
+    J1 +178.9 (worst pad deflection 5.2 mm): dog to block face 4.35 mm -> OK
+    whole rotor at the stall overtravel J1 -68.9 / +178.9 (j1_v4 8.2°, pad deflection 8.9°): no collision -> OK
+    dog Z 57.50..70.50 covers pad Z 62.80..70.30 -> OK
+[8] Single source, stack and details:
+    rail holes from GEO: 7 at pitch 20, first/last 15.0 / 15.0 mm from the rail ends (assumed; the builder measures the real rail before P01, j1cad2 H6)
+    M4 housing screw at 25 deg: 6.2 mm of thread in the insert hole, tip 0.5 mm above its bottom (>= 3, >= 0.2; m1final K2): OK
+    M4 housing screw at 145 deg: 6.2 mm of thread in the insert hole, tip 0.5 mm above its bottom (>= 3, >= 0.2; m1final K2): OK
+    M4 housing screw at 250 deg: 6.2 mm of thread in the insert hole, tip 0.5 mm above its bottom (>= 3, >= 0.2; m1final K2): OK
+    M4 stopblock screw at 185 deg: 4.2 mm of thread in the insert hole, tip 2.5 mm above its bottom (>= 3, >= 0.2; m1final K2): OK
+    M4 stopblock screw at 230 deg: 4.2 mm of thread in the insert hole, tip 2.5 mm above its bottom (>= 3, >= 0.2; m1final K2): OK
+    motor plug and cable vs fixed parts at both slide stops: worst 2.00 mm (P02_base_shell at -3.75) >= 1.0 (D3): OK
+    rotor hub top = lower inner ring bottom (rotor position by contact): OK
+    pusher foot = upper inner ring top: OK
+    tube bond = pulley band (j1_v4 tube_bond): OK
+    Q01 socket blind SOCKET_RELIEF above the tube top: OK
+    collar nut top = collar top (flush): OK
+    hub OD < 6807 inner land (clear of the seal): OK
+    pusher foot on the inner ring only (foot OD < inner land): OK
+    rotor above the lower band passes the 6807 bore (thread, mid, lower rib tips): OK
+    upper band printed oversize (material to sand): OK
+    collar flats above the thread root (keys bite on full material): OK
+    cassette screws between pockets (18 deg off): OK
+    cassette screws not 3-fold symmetric (E13): OK
+    M4 insert in the plate (5.7) <= 15 − 1: OK
+    M4 insert in the stop block <= block height − 1: OK
+    housing bolt pattern not rotationally symmetric (E13): OK
+    608 inner-ring faces clear of the cage and foot (D15 section): 1.95 mm >= 0.5: OK
+    deck from j1deck_v1.GEO: stage-1 band, 30T band = 120T band, motor face: OK
+    deck belt line and rail side from GEO (ANG_U, y_dir = ANG_U - 90): OK
+    cage post root: full post section at the relief ceiling Z 67.1: 196 of 196 mm² (j1cad2 H2): OK
+    deck shaft vs the shell floor pocket at both hard stops, worst set: 1.70 mm >= ROT_GAP 1.5 (j1cad2 H5): OK
+    stage-1 misalignment: shaft tilt 1.82 + hanger tilt 0.15 mrad <= 1/4 deg (j1deck D12): OK
+    M3 insert in P01_top_plate at (-55, -39): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P01_top_plate at (-61, -57): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P01_top_plate at (-68, -76): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P01_top_plate at (-75, -95): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P01_top_plate at (-82, -114): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P01_top_plate at (-89, -133): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P01_top_plate at (-96, -151): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P05b_cage at (-58, -44): 2 mm ring in material 100 % (E15): OK
+    M3 insert in P05b_cage at (-68, -69): 2 mm ring in material 100 % (E15): OK
+    hole at 25 deg r 38: 2 mm ring in plate material (E15): OK
+    hole at 145 deg r 38: 2 mm ring in plate material (E15): OK
+    hole at 250 deg r 38: 2 mm ring in plate material (E15): OK
+    hole at 185 deg r 52: 2 mm ring in plate material (E15): OK
+    hole at 230 deg r 52: 2 mm ring in plate material (E15): OK
+    glue alignment arrow at 240 deg from +X (L1 at 90 - J1 -60 = 150, + Q01 mark 90), r 48..63: 0.8 deep in material (36.8 of 36.8 mm³), seen from above free: OK
+
+RESULT: ALL CHECKS PASS
+    pull rods (info, not a check: lengths come from j1deck_v1.screw(), D17): cage 55 mm, hanger 55 mm
+j1_fixed_envelope.brep sha256 79d6862ee649329f094a322652e7d2947739f162ccdcbc23a04cacbb5e3ad135

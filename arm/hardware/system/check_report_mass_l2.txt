@@ -1,0 +1,9 @@
+L2 side (J2 rotating group + spars + head, every screw) vs the cycle model
+  CAD: 592 g, CG 196 mm from J2, Izz(J2) 0.0304 kg*m2
+  cycle_v11 (NEMA 17 pancake 20 mm + GT2 belt on the head, v1.0 +15 % + Δm): 749 g, first moment 0.1235 kg*m, Izz 0.0331 kg*m2
+  heaviest: V_NEMA17_pancake 140 g, H01_head_frame 101 g, Q05_J2_rotor_100T_L2_root 69 g, Q07_J2_cap 44 g, V_MGN7_rail_150 33 g, H02_slider_cage 31 g, V_L2_spar_R 30 g, V_L2_spar_L 30 g
+  by volume x 1.2 g/cm3 (small, unknown material): V_bumper_pads 0.1 g, V_belt_GT2_6_open 3.3 g, V_fitting_PC6_M5 1.8 g, V_hose_PU_4_6 1.5 g, V_opto_LM393 1.5 g
+  [OK] mass: 0.5924 vs 0.7491 (-21 %)
+  [OK] first moment: 0.1162 vs 0.1235 (-6 %)
+  [OK] Izz(J2): 0.0304 vs 0.0331 (-8 %)
+RESULT: ALL CHECKS PASS

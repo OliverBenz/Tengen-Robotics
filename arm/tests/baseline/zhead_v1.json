@@ -1,0 +1,193 @@
+{
+ "checks": {
+  "belt beside carriage": {
+   "limit": 1.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 10.5
+  },
+  "cage root bending": {
+   "limit": 20.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "PETG short-term, B1",
+   "unit": "MPa",
+   "value": 5.771613557
+  },
+  "carriage on rail": {
+   "limit": 0.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 16.2
+  },
+  "cup reach": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "fin clear of the fork bottom": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "D62",
+   "unit": "mm",
+   "value": 5.0
+  },
+  "fin through the beam": {
+   "limit": 1.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "D62",
+   "unit": "mm",
+   "value": 2.0
+  },
+  "fitting thread engaged": {
+   "limit": 3.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "D62",
+   "unit": "threads",
+   "value": 3.75
+  },
+  "head over stones": {
+   "limit": 15.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "D44",
+   "unit": "mm",
+   "value": 20.0
+  },
+  "hose bend room": {
+   "limit": 10.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "D62",
+   "unit": "mm",
+   "value": 14.0
+  },
+  "idler travel": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 4.0
+  },
+  "motor heads clear": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2-1, E14",
+   "unit": "mm",
+   "value": 1.25
+  },
+  "motor holes in plate": {
+   "limit": 2.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2-1, E15",
+   "unit": "mm",
+   "value": 5.95
+  },
+  "motor over the spar block": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 27.85
+  },
+  "plate bending": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1",
+   "unit": "MPa",
+   "value": 0.9609375
+  },
+  "plunger nuts on thread": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "D62",
+   "unit": "mm",
+   "value": 8.0
+  },
+  "plunger over-travel after trigger": {
+   "limit": 2.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "D44, j2_v4 z stop",
+   "unit": "mm",
+   "value": 3.15
+  },
+  "shaft reach": {
+   "limit": 20.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "S2-2; user to measure",
+   "unit": "mm",
+   "value": 18.5
+  },
+  "z belt clamp teeth": {
+   "limit": 4.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "C6: practice, assumption",
+   "unit": "teeth",
+   "value": 4.75
+  },
+  "z belt tension": {
+   "limit": 26.220472441,
+   "ok": true,
+   "op": "<=",
+   "ref": "C2",
+   "unit": "N",
+   "value": 6.217077778
+  },
+  "z torque": {
+   "limit": 0.065,
+   "ok": true,
+   "op": "<=",
+   "ref": "D46, SF 1.5 vs half holding",
+   "unit": "N*m",
+   "value": 0.021919169
+  }
+ },
+ "script": "zhead_v1",
+ "values": {
+  "belt_len": {
+   "ref": "",
+   "unit": "mm",
+   "value": 329.0
+  },
+  "idler_z": {
+   "ref": "",
+   "unit": "mm",
+   "value": 110.0
+  },
+  "m_z": {
+   "ref": "",
+   "unit": "g",
+   "value": 77.0
+  },
+  "plate_bottom": {
+   "ref": "",
+   "unit": "mm",
+   "value": 94.0
+  },
+  "pulley_z": {
+   "ref": "",
+   "unit": "mm",
+   "value": 255.0
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

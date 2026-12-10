@@ -1,0 +1,55 @@
+{
+ "checks": {
+  "cup seals on the dome": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "hold at threshold": {
+   "limit": 1.016892947,
+   "ok": true,
+   "op": ">=",
+   "ref": "R2",
+   "unit": "N",
+   "value": 1.055575132
+  },
+  "release time": {
+   "limit": 0.08,
+   "ok": true,
+   "op": "<=",
+   "ref": "cycle_v11 VAC",
+   "unit": "s",
+   "value": 0.061644358
+  },
+  "steady hold margin": {
+   "limit": 1.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "R2",
+   "unit": "",
+   "value": 1.977218256
+  }
+ },
+ "script": "vacuum_v1",
+ "values": {
+  "F_req_N": {
+   "ref": "",
+   "unit": "N",
+   "value": 1.016892947
+  },
+  "a_xy_max": {
+   "ref": "",
+   "unit": "m/s2",
+   "value": 21.972431552
+  },
+  "t_release_ms": {
+   "ref": "",
+   "unit": "ms",
+   "value": 61.644357552
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

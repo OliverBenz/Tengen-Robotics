@@ -1,0 +1,67 @@
+{
+ "checks": {
+  "J1 belt tight side": {
+   "limit": 65.551181102,
+   "ok": true,
+   "op": "<=",
+   "ref": "D54/P11",
+   "unit": "N",
+   "value": 65.278756245
+  },
+  "J2 belt tight side": {
+   "limit": 43.700787402,
+   "ok": true,
+   "op": "<=",
+   "ref": "D54/P11",
+   "unit": "N",
+   "value": 38.92428454
+  },
+  "speed target": {
+   "limit": 2.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "D48/D55",
+   "unit": "s",
+   "value": 1.913113566
+  }
+ },
+ "script": "cycle_v11",
+ "values": {
+  "J1_belt_pull": {
+   "ref": "",
+   "unit": "N",
+   "value": 51.050880621
+  },
+  "J1_cap": {
+   "ref": "",
+   "unit": "N*m",
+   "value": 1.8
+  },
+  "J2_belt_pull": {
+   "ref": "",
+   "unit": "N",
+   "value": 27.331856086
+  },
+  "J2_cap": {
+   "ref": "",
+   "unit": "N*m",
+   "value": 0.72
+  },
+  "mean_per_stone": {
+   "ref": "",
+   "unit": "s",
+   "value": 1.913113566
+  },
+  "upgrade_36V_mean": {
+   "ref": "",
+   "unit": "s",
+   "value": 1.654121205
+  },
+  "worst_per_stone": {
+   "ref": "",
+   "unit": "s",
+   "value": 2.817406198
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

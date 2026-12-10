@@ -1,0 +1,60 @@
+sub-assembly,item,spec,qty,unit_eur,total_eur
+A J1 joint,Aluminium round tube,"Ø25 × 2 (or × 1.5), any alloy, cut 106.5 ± 0.5",1,1.50,1.50
+A J1 joint,Ball bearing,"6807-2RS (61807), 35 × 47 × 7",2,4.00,8.00
+A J1 joint,"Button head screw, flanged",ISO 7380-2 M4 × 12 + DIN 125 M4,3,0.12,0.36
+A J1 joint,Compression sleeve,"brass tube 6 × 0.5, cut 4.85 (flange − 0.15) (from 1 m)",3,0.05,0.15
+A J1 joint,Compression spring,"wire 0.8, OD 7.0, free length 20",10,0.30,3.00
+A J1 joint,Socket head screw,"ISO 4762 M3 × 16 (spring cassette, temporary, reused for J2)",3,0.05,0.15
+A J1 joint,Square nut,"DIN 562 M3 (spring cassette, stay in the pusher)",3,0.05,0.15
+B Stops + home,Button head screw,ISO 7380 M4 × 20 + DIN 125 M4,2,0.10,0.20
+B Stops + home,Cylindrical pin,"Ø2 × 12, steel (pad core)",2,0.10,0.20
+B Stops + home,Roller-lever micro switch,"KW11 class, SPDT",1,0.20,0.20
+B Stops + home,Rubber stop pad,"Shore A 70, 15 mm sheet, cut 9 × 7.5 × 15",2,0.30,0.60
+B Stops + home,Screw + nut,M2 × 12 + M2 nut (micro switch),2,0.05,0.10
+B Stops + home,Socket head screw,"ISO 4762 M3 × 20 (switch bracket, through the plate)",2,0.05,0.10
+B Stops + home,Socket head screw,ISO 4762 M3 × 8 (cable anchor),2,0.05,0.10
+C Drive deck,Ball bearing,"608-2RS, 8 × 22 × 7",2,0.30,0.60
+C Drive deck,Closed timing belt,"GT2, 240 mm, 9 or 10 mm wide",1,4.00,4.00
+C Drive deck,Closed timing belt,"GT2, 310 mm, 15 mm wide",1,6.00,6.00
+C Drive deck,Compression spring,"music wire 1.0 × Ø8 × 25, ends closed and ground",2,0.50,1.00
+C Drive deck,"GT2 pulley, aluminium","20T, 5 mm bore, for 9/10 mm belt",1,3.00,3.00
+C Drive deck,Hex nut,ISO 4032 M4 (P29 weighing stand: top nut + hook nut),2,0.03,0.06
+C Drive deck,Hex nut,ISO 4032 M4 (glued into the knob),2,0.03,0.06
+C Drive deck,Linear rail,"MGN9, 150 mm, with 2 × MGN9H pre-mounted (one item)",1,15.00,15.00
+C Drive deck,Linear shaft,"Ø8 g6 hardened, seller-cut 60, chamfered",1,2.00,2.00
+C Drive deck,Socket head screw,ISO 4762 M3 × 10 (foot to cage wall),2,0.05,0.10
+C Drive deck,Socket head screw,ISO 4762 M3 × 5 (cage carriage),4,0.05,0.20
+C Drive deck,Socket head screw,ISO 4762 M3 × 5 (hanger carriage),4,0.05,0.20
+C Drive deck,Socket head screw,ISO 4762 M3 × 6 (motor to hanger),4,0.05,0.20
+C Drive deck,Socket head screw,ISO 4762 M3 × 8 (rail to plate),7,0.05,0.35
+C Drive deck,Square nut,"DIN 562 M4, 7 × 2.2 (not DIN 557)",2,0.05,0.10
+C Drive deck,Stepper motor,"NEMA 17, 38 mm (one of your three, D44)",1,0.00,0.00
+C Drive deck,Threaded rod,"DIN 976 M4, cut 55 (all M4 rod pieces from one 1 m rod)",2,0.20,0.40
+C Drive deck,Threaded rod,"DIN 976 M4, cut 80 (P29 weighing stand; same 1 m rod)",1,0.00,0.00
+C Drive deck,Washer,DIN 125 M8 (8.4 × 16 × 1.6),1,0.05,0.05
+C Drive deck,"Washer, wide",DIN 9021 M4 (Ø12),2,0.05,0.10
+C Drive deck,"Washer, wide",DIN 9021 M4 (Ø12) (P29 weighing stand),1,0.05,0.05
+D Consumables,2-part structural epoxy,"60 min pot life or slower (the only adhesive, D56)",1,6.00,6.00
+D Consumables,Bearing grease,"small tube, lithium/PTFE",1,2.00,2.00
+D Consumables,Isopropanol,"small bottle + lint-free cloth (degrease, wipe the seals)",1,3.00,3.00
+D Consumables,Packing tape,"a short piece (setting-cup release, j1cad2 H3)",1,0.00,0.00
+D Consumables,Paint pen,any colour (witness mark nut / collar),1,1.50,1.50
+D Consumables,Sandpaper,"400 grit, 1 sheet (the one sand-to-fit band)",1,1.00,1.00
+D Consumables,Thread locker,"medium strength (blue), small bottle (20T set screw)",1,3.00,3.00
+E Base,Ballast,≈ 1 kg steel offcuts or the spare Ø10 rods,1,0.00,0.00
+E Base,C-clamp / F-clamp,opening ≥ 80 mm (D27/D44),2,4.00,8.00
+E Base,Compression sleeve,"brass tube 6 × 0.5, cut 14.85 (plate − 0.15) (plate holes)",9,0.05,0.45
+E Base,Compression sleeve,"brass tube 6 × 0.5, cut 3.05 (wall − 0.15) (shell wall)",4,0.05,0.20
+E Base,Lock nut,DIN 985 M4 (nylock),4,0.05,0.20
+E Base,Socket head screw,ISO 4762 M4 × 20 (clamp lugs through the shell wall),4,0.06,0.24
+E Base,Socket head screw,"ISO 4762 M4 × 20 (plate to shell, into the shell inserts)",9,0.06,0.54
+E Base,Washer,DIN 125 M4 (under the head: the lug ribs leave no room for a wide one),4,0.02,0.08
+E Base,"Washer, wide",DIN 9021 M4 (Ø12),9,0.05,0.45
+E Base,"Washer, wide",DIN 9021 M4 (Ø12) (inside the shell),4,0.05,0.20
+F Inserts,Heat-set insert,"M3, standard (5.7 long): anchor",2,0.10,0.20
+F Inserts,Heat-set insert,"M3, standard (5.7 long): foot",2,0.10,0.20
+F Inserts,Heat-set insert,"M3, standard (5.7 long): rail",7,0.10,0.70
+F Inserts,Heat-set insert,"M3, standard (5.7 long): switch bracket",2,0.10,0.20
+F Inserts,Heat-set insert,"M4, standard (5.7 long): housing",3,0.10,0.30
+F Inserts,Heat-set insert,"M4, standard (5.7 long): shell",9,0.10,0.90
+F Inserts,Heat-set insert,"M4, standard (5.7 long): stop block",2,0.10,0.20

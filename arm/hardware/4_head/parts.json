@@ -1,0 +1,46 @@
+{
+ "source": "hardware/4_head/build_parts.py",
+ "spar_L": 239.0,
+ "printed": [
+  {
+   "name": "H01_head_frame",
+   "g": 101,
+   "orient": "rail face on the bed: sockets, pocket and ledge rise from the back; insert holes from the bed"
+  },
+  {
+   "name": "H02_slider_cage",
+   "g": 31,
+   "orient": "INVERTED: slider top on the bed, cage up; the floor bridges the U; horizontal holes as teardrops (apex up in print)"
+  },
+  {
+   "name": "H03_belt_clamp_plate",
+   "g": 1,
+   "orient": "outer face on the bed, grooves up"
+  },
+  {
+   "name": "H04_idler_sled",
+   "g": 1,
+   "orient": "plate-side face on the bed"
+  },
+  {
+   "name": "H05_fin_collar",
+   "g": 0,
+   "orient": "inverted: collar top and fin top on the bed, skirt up"
+  },
+  {
+   "name": "H06_rail_end_stop",
+   "g": 1,
+   "orient": "plate face on the bed"
+  },
+  {
+   "name": "H07_cage_front_plate",
+   "g": 3,
+   "orient": "cage face on the bed, standoff and rib up"
+  },
+  {
+   "name": "H08_glue_stand",
+   "g": 32,
+   "orient": "top face on the bed, walls up"
+  }
+ ]
+}

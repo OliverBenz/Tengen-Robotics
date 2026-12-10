@@ -1,0 +1,21 @@
+Head (module 4) with kit parts: every listed size combination
+motor (body, shaft) [(34.0, 20.0), (34.0, 24.0), (40.0, 24.0), (48.0, 24.0)]; pulley (L, hub, flange) [(16.0, 7.0, 16.0), (17.5, 8.5, 18.0)]; idler (W, flange) [(8.5, 18.0), (11.0, 19.0)]; M5 washers [1]
+
+  [OK] motor 34/20, pulley 16.0/7.0/Ø16, idler 8.5/Ø18, 1 washer: M5 10.0 mm in the sled, shaft +4.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 34/20, pulley 16.0/7.0/Ø16, idler 11.0/Ø19, 1 washer: M5 9.5 mm in the sled, shaft +4.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 34/20, pulley 17.5/8.5/Ø18, idler 8.5/Ø18, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 10.0 mm in the sled, shaft +3.2 mm past the set screws, sweep closest 0.4 mm
+  [OK] motor 34/20, pulley 17.5/8.5/Ø18, idler 11.0/Ø19, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 9.5 mm in the sled, shaft +3.2 mm past the set screws, sweep closest 0.4 mm
+  [OK] motor 34/24, pulley 16.0/7.0/Ø16, idler 8.5/Ø18, 1 washer: M5 10.0 mm in the sled, shaft +8.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 34/24, pulley 16.0/7.0/Ø16, idler 11.0/Ø19, 1 washer: M5 9.5 mm in the sled, shaft +8.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 34/24, pulley 17.5/8.5/Ø18, idler 8.5/Ø18, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 10.0 mm in the sled, shaft +7.2 mm past the set screws, sweep closest 0.4 mm
+  [OK] motor 34/24, pulley 17.5/8.5/Ø18, idler 11.0/Ø19, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 9.5 mm in the sled, shaft +7.2 mm past the set screws, sweep closest 0.4 mm
+  [OK] motor 40/24, pulley 16.0/7.0/Ø16, idler 8.5/Ø18, 1 washer: M5 10.0 mm in the sled, shaft +8.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 40/24, pulley 16.0/7.0/Ø16, idler 11.0/Ø19, 1 washer: M5 9.5 mm in the sled, shaft +8.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 40/24, pulley 17.5/8.5/Ø18, idler 8.5/Ø18, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 10.0 mm in the sled, shaft +7.2 mm past the set screws, sweep closest 0.4 mm
+  [OK] motor 40/24, pulley 17.5/8.5/Ø18, idler 11.0/Ø19, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 9.5 mm in the sled, shaft +7.2 mm past the set screws, sweep closest 0.4 mm
+  [OK] motor 48/24, pulley 16.0/7.0/Ø16, idler 8.5/Ø18, 1 washer: M5 10.0 mm in the sled, shaft +8.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 48/24, pulley 16.0/7.0/Ø16, idler 11.0/Ø19, 1 washer: M5 9.5 mm in the sled, shaft +8.0 mm past the set screws, sweep closest 1.4 mm
+  [OK] motor 48/24, pulley 17.5/8.5/Ø18, idler 8.5/Ø18, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 10.0 mm in the sled, shaft +7.2 mm past the set screws, sweep closest 0.4 mm
+  [OK] motor 48/24, pulley 17.5/8.5/Ø18, idler 11.0/Ø19, 1 washer: top of the stroke 0.4 mm from the pulley: firmware stops 1 mm short; M5 9.5 mm in the sled, shaft +7.2 mm past the set screws, sweep closest 0.4 mm
+
+RESULT: ALL CHECKS PASS (16 of 16 combinations fit)

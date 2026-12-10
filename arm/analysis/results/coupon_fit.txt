@@ -1,0 +1,20 @@
+Fit coupon plate 1: measured compensation per feature (DELTA = measured comp - assumed comp)
+A bond bore, between ribs    CAD  47.600  printed  47.578 (min 47.53 max 47.63)  comp +0.022  assumed +0.150  full DELTA -0.128
+B plain bore (sand seat)     CAD  47.000  printed  46.883 (min 46.83 max 46.95)  comp +0.117  assumed +0.150  full DELTA -0.033
+C plain band (sand band)     CAD  35.060  printed  35.040 (min 34.93 max 35.18)  comp +0.020  assumed -0.050  full DELTA +0.070
+D glue band, between ribs    CAD  34.400  printed  34.442 (min 34.40 max 34.48)  comp -0.042  assumed -0.050  full DELTA +0.008
+A rib tips (bore)            CAD  47.230  printed  47.435 (min 47.32 max 47.59)  comp -0.205  assumed +0.150  full DELTA -0.355
+D rib tips (band)            CAD  34.870  printed  34.738 (min 34.54 max 35.05)  comp +0.132  assumed -0.050  full DELTA +0.182
+small holes (H10)            mean comp +0.150  assumed +0.150  full DELTA +0.000
+rib height lost per side: bore +0.113, band +0.087
+
+chosen DELTA {'hole_L': 0.0, 'hole_S': 0.0, 'boss': 0.07, 'rib': -0.3, 'rib_boss': 0.02} (params/printer.py; rib and rib_boss deliberately short of the full value, D66)
+prediction for the next print:
+  PASS 6807 glue bore rib tips over the ring (47.00): 0.00..0.25: +0.135
+  PASS 6807 glue band rib tips under the ring (35.00), mean: 0.00..0.25: +0.172
+  PASS   worst tip (35.05 reading): press <= 0.15 (sand a rib): +0.140
+  PASS sand band over 35.00, mean: 0.03..0.25: +0.110
+  PASS   smallest reading still over 35.00 - 0.02: +0.000
+  PASS sand bore under 47.00, mean: 0.03..0.25: +0.117
+  PASS   largest reading still under 47.00: +0.050
+VERDICT PASS

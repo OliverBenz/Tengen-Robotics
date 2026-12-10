@@ -1,0 +1,338 @@
+{
+ "checks": {
+  "J1 stop": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "bearings": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "belts": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "bonds": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "cassette nuts": {
+   "limit": 20.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1/R2",
+   "unit": "MPa",
+   "value": 10.937321274
+  },
+  "cassette screw tip": {
+   "limit": 0.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "R2",
+   "unit": "mm",
+   "value": 3.5
+  },
+  "fork range": {
+   "limit": 9.041,
+   "ok": true,
+   "op": ">=",
+   "ref": "m1final K4",
+   "unit": "mm",
+   "value": 16.420223281
+  },
+  "homing current": {
+   "limit": 65.551181102,
+   "ok": true,
+   "op": "<=",
+   "ref": "P11",
+   "unit": "N",
+   "value": 59.941190327
+  },
+  "nut start": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "S1/R3",
+   "unit": "turns",
+   "value": 1.2
+  },
+  "nut torque": {
+   "limit": 4.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B-4",
+   "unit": "N*m",
+   "value": 1.775096063
+  },
+  "plate gap": {
+   "limit": 0.3,
+   "ok": true,
+   "op": ">=",
+   "ref": "P9",
+   "unit": "mm",
+   "value": 0.55
+  },
+  "plate rim": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1/B20/S7",
+   "unit": "MPa",
+   "value": 2.799988011
+  },
+  "preload": {
+   "limit": 20.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "B18/P3",
+   "unit": "N",
+   "value": 57.294844503
+  },
+  "preload substitute": {
+   "limit": 20.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "B-7/B10",
+   "unit": "N",
+   "value": 26.547993824
+  },
+  "pusher gap": {
+   "limit": 1.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "P9/Z13",
+   "unit": "mm",
+   "value": 1.57
+  },
+  "pusher ring": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "pusher walls": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "E2",
+   "unit": "mm",
+   "value": 1.129933357
+  },
+  "rib interference": {
+   "limit": 0.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "E20/S13",
+   "unit": "mm",
+   "value": 0.0
+  },
+  "sand band": {
+   "limit": 0.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "E11/S13",
+   "unit": "mm",
+   "value": 0.03
+  },
+  "seat pressure": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1/P12/B-8",
+   "unit": "MPa",
+   "value": 0.705595338
+  },
+  "spring acceptance": {
+   "limit": 16.275052539,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2/R4",
+   "unit": "N",
+   "value": 19.034396774
+  },
+  "tension setting": {
+   "limit": 0.1,
+   "ok": true,
+   "op": "<=",
+   "ref": "B-6/C8",
+   "unit": "-",
+   "value": 0.095630684
+  },
+  "thread": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1/S7",
+   "unit": "MPa",
+   "value": 1.454433208
+  },
+  "tube gap": {
+   "limit": 1.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B-1",
+   "unit": "mm",
+   "value": 0.7
+  },
+  "tube stress": {
+   "limit": 50.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "R7, 6060-T6 yield ≈ 150 / 3",
+   "unit": "MPa",
+   "value": 26.593990052
+  }
+ },
+ "script": "j1_v4",
+ "values": {
+  "bond_margin_min": {
+   "ref": "",
+   "unit": "x stall",
+   "value": 6.874983923
+  },
+  "fork_steps": {
+   "ref": "",
+   "unit": "-",
+   "value": 17.0
+  },
+  "gravity_moment": {
+   "ref": "",
+   "unit": "N*m",
+   "value": 4.330295614
+  },
+  "nut_torque": {
+   "ref": "",
+   "unit": "N*m",
+   "value": 1.775096063
+  },
+  "preload_F_max": {
+   "ref": "",
+   "unit": "N",
+   "value": 268.945271103
+  },
+  "preload_F_min": {
+   "ref": "",
+   "unit": "N",
+   "value": 129.901628968
+  },
+  "preload_left_sub": {
+   "ref": "",
+   "unit": "N",
+   "value": 26.547993824
+  },
+  "preload_left_worst": {
+   "ref": "",
+   "unit": "N",
+   "value": 57.294844503
+  },
+  "preload_nominal": {
+   "ref": "",
+   "unit": "N",
+   "value": 200.098783429
+  },
+  "preload_sub_F_min": {
+   "ref": "",
+   "unit": "N",
+   "value": 99.154778289
+  },
+  "pusher_sigma_max": {
+   "ref": "",
+   "unit": "MPa",
+   "value": 3.461199176
+  },
+  "seat_pressure_sustained": {
+   "ref": "",
+   "unit": "MPa",
+   "value": 0.705595338
+  },
+  "spring_tau_max": {
+   "ref": "",
+   "unit": "MPa",
+   "value": 977.420995793
+  },
+  "st1_T0": {
+   "ref": "",
+   "unit": "N",
+   "value": 18.031936023
+  },
+  "st1_pluck": {
+   "ref": "",
+   "unit": "Hz",
+   "value": 348.737087209
+  },
+  "st1_tight": {
+   "ref": "",
+   "unit": "N",
+   "value": 29.063872047
+  },
+  "st2_T0": {
+   "ref": "",
+   "unit": "N",
+   "value": 36.139378123
+  },
+  "st2_pluck": {
+   "ref": "",
+   "unit": "Hz",
+   "value": 315.444034956
+  },
+  "st2_spring_force": {
+   "ref": "",
+   "unit": "N",
+   "value": 33.146693854
+  },
+  "st2_tight": {
+   "ref": "",
+   "unit": "N",
+   "value": 65.278756245
+  },
+  "static_safety_min": {
+   "ref": "",
+   "unit": "-",
+   "value": 5.82610713
+  },
+  "stop_overtravel": {
+   "ref": "",
+   "unit": "deg",
+   "value": 8.223499826
+  },
+  "tension_set_err_st1": {
+   "ref": "",
+   "unit": "%",
+   "value": 9.522537766
+  },
+  "tension_set_err_st2": {
+   "ref": "",
+   "unit": "%",
+   "value": 9.563068397
+  },
+  "tilt_total": {
+   "ref": "",
+   "unit": "mrad",
+   "value": 7.055484792
+  },
+  "tube_length": {
+   "ref": "",
+   "unit": "mm",
+   "value": 106.5
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

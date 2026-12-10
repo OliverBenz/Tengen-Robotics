@@ -1,0 +1,22 @@
+# FreeCAD backups / caches
+*.FCBak
+*.FCStd1
+*.FCStd.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Local scratch
+scratch/
+tmp/
+arm/tools/.logs/
+arm/tests/.current/

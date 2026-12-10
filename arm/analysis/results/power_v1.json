@@ -1,0 +1,87 @@
+{
+ "checks": {
+  "12 V buck load": {
+   "limit": 2.1,
+   "ok": true,
+   "op": "<=",
+   "ref": "",
+   "unit": "A",
+   "value": 0.6
+  },
+  "5 V buck load": {
+   "limit": 2.1,
+   "ok": true,
+   "op": "<=",
+   "ref": "",
+   "unit": "A",
+   "value": 0.58
+  },
+  "brick load": {
+   "limit": 4.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "R5",
+   "unit": "A",
+   "value": 2.791484916
+  },
+  "buck input range": {
+   "limit": 40.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "",
+   "unit": "V",
+   "value": 25.2
+  },
+  "capacitor rating": {
+   "limit": 35.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "",
+   "unit": "V",
+   "value": 25.2
+  },
+  "driver supply": {
+   "limit": 28.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "TMC2209 VS",
+   "unit": "V",
+   "value": 25.2
+  },
+  "pump voltage": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "valve voltage": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  }
+ },
+ "script": "power_v1",
+ "values": {
+  "i24_peak_a": {
+   "ref": "",
+   "unit": "A",
+   "value": 2.791484916
+  },
+  "p24_peak_w": {
+   "ref": "",
+   "unit": "W",
+   "value": 66.995637988
+  },
+  "v_driver_max": {
+   "ref": "",
+   "unit": "V",
+   "value": 25.2
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

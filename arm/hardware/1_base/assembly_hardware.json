@@ -1,0 +1,884 @@
+{
+ "source": "hardware/1_base/build_assembly.py",
+ "screws": [
+  {
+   "name": "HW_rail_1_M3x8",
+   "grp": "rail",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "MGN9 rail to the plate underside, head in the rail counterbore",
+   "target": "M3 insert in P01",
+   "washers": "",
+   "key": 2.0,
+   "grip": 3.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_2_M3x8",
+   "grp": "rail",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "MGN9 rail to the plate underside, head in the rail counterbore",
+   "target": "M3 insert in P01",
+   "washers": "",
+   "key": 2.0,
+   "grip": 3.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_3_M3x8",
+   "grp": "rail",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "MGN9 rail to the plate underside, head in the rail counterbore",
+   "target": "M3 insert in P01",
+   "washers": "",
+   "key": 2.0,
+   "grip": 3.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_4_M3x8",
+   "grp": "rail",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "MGN9 rail to the plate underside, head in the rail counterbore",
+   "target": "M3 insert in P01",
+   "washers": "",
+   "key": 2.0,
+   "grip": 3.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_5_M3x8",
+   "grp": "rail",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "MGN9 rail to the plate underside, head in the rail counterbore",
+   "target": "M3 insert in P01",
+   "washers": "",
+   "key": 2.0,
+   "grip": 3.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_6_M3x8",
+   "grp": "rail",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "MGN9 rail to the plate underside, head in the rail counterbore",
+   "target": "M3 insert in P01",
+   "washers": "",
+   "key": 2.0,
+   "grip": 3.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_rail_7_M3x8",
+   "grp": "rail",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 10,
+   "where": "MGN9 rail to the plate underside, head in the rail counterbore",
+   "target": "M3 insert in P01",
+   "washers": "",
+   "key": 2.0,
+   "grip": 3.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    6,
+    8
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_car_cage_1_M3x5",
+   "grp": "car_cage",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 15,
+   "where": "cage P05b to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_cage_2_M3x5",
+   "grp": "car_cage",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 15,
+   "where": "cage P05b to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_cage_3_M3x5",
+   "grp": "car_cage",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 15,
+   "where": "cage P05b to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_cage_4_M3x5",
+   "grp": "car_cage",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 15,
+   "where": "cage P05b to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_hanger_1_M3x5",
+   "grp": "car_hanger",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "motor hanger P06 to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_hanger_2_M3x5",
+   "grp": "car_hanger",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "motor hanger P06 to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_hanger_3_M3x5",
+   "grp": "car_hanger",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "motor hanger P06 to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_car_hanger_4_M3x5",
+   "grp": "car_hanger",
+   "kind": "socket",
+   "m": 3,
+   "L": 5.0,
+   "step": 10,
+   "where": "motor hanger P06 to its MGN9H carriage",
+   "target": "carriage thread (3 mm deep)",
+   "washers": "",
+   "key": 2.5,
+   "grip": 3.0,
+   "eng": 2.0,
+   "ok_lengths": [
+    5
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_1_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 15,
+   "where": "motor to the hanger P06",
+   "target": "motor thread",
+   "washers": "",
+   "key": 2.5,
+   "grip": 2.5,
+   "eng": 3.5,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_2_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 15,
+   "where": "motor to the hanger P06",
+   "target": "motor thread",
+   "washers": "",
+   "key": 2.5,
+   "grip": 2.5,
+   "eng": 3.5,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_3_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 15,
+   "where": "motor to the hanger P06",
+   "target": "motor thread",
+   "washers": "",
+   "key": 2.5,
+   "grip": 2.5,
+   "eng": 3.5,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_motor_4_M3x6",
+   "grp": "motor",
+   "kind": "socket",
+   "m": 3,
+   "L": 6.0,
+   "step": 15,
+   "where": "motor to the hanger P06",
+   "target": "motor thread",
+   "washers": "",
+   "key": 2.5,
+   "grip": 2.5,
+   "eng": 3.5,
+   "ok_lengths": [
+    5,
+    6
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_foot_1_M3x10",
+   "grp": "foot",
+   "kind": "button",
+   "m": 3,
+   "L": 10.0,
+   "step": 16,
+   "where": "foot P05c to the cage wall",
+   "target": "M3 insert in P05b",
+   "washers": "",
+   "key": 2.0,
+   "grip": 5.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_foot_2_M3x10",
+   "grp": "foot",
+   "kind": "button",
+   "m": 3,
+   "L": 10.0,
+   "step": 16,
+   "where": "foot P05c to the cage wall",
+   "target": "M3 insert in P05b",
+   "washers": "",
+   "key": 2.0,
+   "grip": 5.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_housing_1_M4x12",
+   "grp": "housing",
+   "kind": "flanged",
+   "m": 4,
+   "L": 12.0,
+   "step": 2,
+   "where": "housing P10 to the plate, through the brass sleeves in its flange",
+   "target": "M4 insert in P01",
+   "washers": "DIN 125",
+   "key": 2.5,
+   "grip": 5.8,
+   "eng": 6.2,
+   "ok_lengths": [
+    10,
+    12
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_housing_2_M4x12",
+   "grp": "housing",
+   "kind": "flanged",
+   "m": 4,
+   "L": 12.0,
+   "step": 2,
+   "where": "housing P10 to the plate, through the brass sleeves in its flange",
+   "target": "M4 insert in P01",
+   "washers": "DIN 125",
+   "key": 2.5,
+   "grip": 5.8,
+   "eng": 6.2,
+   "ok_lengths": [
+    10,
+    12
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_housing_3_M4x12",
+   "grp": "housing",
+   "kind": "flanged",
+   "m": 4,
+   "L": 12.0,
+   "step": 2,
+   "where": "housing P10 to the plate, through the brass sleeves in its flange",
+   "target": "M4 insert in P01",
+   "washers": "DIN 125",
+   "key": 2.5,
+   "grip": 5.8,
+   "eng": 6.2,
+   "ok_lengths": [
+    10,
+    12
+   ],
+   "kit": false
+  },
+  {
+   "name": "HW_stopblock_1_M4x20",
+   "grp": "stopblock",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 9,
+   "where": "stop block P16 under the plate, from the plate top",
+   "target": "M4 insert in P16",
+   "washers": "DIN 125",
+   "key": 2.5,
+   "grip": 15.8,
+   "eng": 4.2,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_stopblock_2_M4x20",
+   "grp": "stopblock",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 9,
+   "where": "stop block P16 under the plate, from the plate top",
+   "target": "M4 insert in P16",
+   "washers": "DIN 125",
+   "key": 2.5,
+   "grip": 15.8,
+   "eng": 4.2,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_anchor_1_M3x8",
+   "grp": "anchor",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 14,
+   "where": "bundle anchor P18 onto the stop block, from below",
+   "target": "M3 insert in P16",
+   "washers": "",
+   "key": 2.0,
+   "grip": 4.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_anchor_2_M3x8",
+   "grp": "anchor",
+   "kind": "button",
+   "m": 3,
+   "L": 8.0,
+   "step": 14,
+   "where": "bundle anchor P18 onto the stop block, from below",
+   "target": "M3 insert in P16",
+   "washers": "",
+   "key": 2.0,
+   "grip": 4.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    8,
+    10
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_1_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_2_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_3_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_4_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_5_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_6_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_7_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_8_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_plate_9_M4x20",
+   "grp": "plate",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 18,
+   "where": "plate onto the shell, through the 15 mm brass sleeves",
+   "target": "M4 insert in P02",
+   "washers": "DIN 9021",
+   "key": 2.5,
+   "grip": 16.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    20,
+    25
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_lugL1_M4x20",
+   "grp": "lug",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 11,
+   "where": "clamp lug P08 through the shell wall, nylock inside",
+   "target": "DIN 985 nylock nut",
+   "washers": "DIN 125 under the head, DIN 9021 inside",
+   "key": 2.5,
+   "grip": 11.0,
+   "eng": 9.0,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_lugL2_M4x20",
+   "grp": "lug",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 11,
+   "where": "clamp lug P08 through the shell wall, nylock inside",
+   "target": "DIN 985 nylock nut",
+   "washers": "DIN 125 under the head, DIN 9021 inside",
+   "key": 2.5,
+   "grip": 11.0,
+   "eng": 9.0,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_lugR1_M4x20",
+   "grp": "lug",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 11,
+   "where": "clamp lug P08 through the shell wall, nylock inside",
+   "target": "DIN 985 nylock nut",
+   "washers": "DIN 125 under the head, DIN 9021 inside",
+   "key": 2.5,
+   "grip": 11.0,
+   "eng": 9.0,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_lugR2_M4x20",
+   "grp": "lug",
+   "kind": "button",
+   "m": 4,
+   "L": 20.0,
+   "step": 11,
+   "where": "clamp lug P08 through the shell wall, nylock inside",
+   "target": "DIN 985 nylock nut",
+   "washers": "DIN 125 under the head, DIN 9021 inside",
+   "key": 2.5,
+   "grip": 11.0,
+   "eng": 9.0,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_swbracket_1_M3x20",
+   "grp": "swbracket",
+   "kind": "button",
+   "m": 3,
+   "L": 20.0,
+   "step": 14,
+   "where": "home-switch bracket P07 under the plate, from the plate top",
+   "target": "M3 insert in P07",
+   "washers": "",
+   "key": 2.0,
+   "grip": 15.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_swbracket_2_M3x20",
+   "grp": "swbracket",
+   "kind": "button",
+   "m": 3,
+   "L": 20.0,
+   "step": 14,
+   "where": "home-switch bracket P07 under the plate, from the plate top",
+   "target": "M3 insert in P07",
+   "washers": "",
+   "key": 2.0,
+   "grip": 15.0,
+   "eng": 5.0,
+   "ok_lengths": [
+    20
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_switch_1_M2x12",
+   "grp": "switch",
+   "kind": "button",
+   "m": 2,
+   "L": 12.0,
+   "step": 14,
+   "where": "micro switch onto its bracket P07",
+   "target": "P07 (cuts its own thread in the \u00d81.8 hole)",
+   "washers": "",
+   "key": 1.3,
+   "grip": 8.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    12,
+    14,
+    16
+   ],
+   "kit": true
+  },
+  {
+   "name": "HW_switch_2_M2x12",
+   "grp": "switch",
+   "kind": "button",
+   "m": 2,
+   "L": 12.0,
+   "step": 14,
+   "where": "micro switch onto its bracket P07",
+   "target": "P07 (cuts its own thread in the \u00d81.8 hole)",
+   "washers": "",
+   "key": 1.3,
+   "grip": 8.0,
+   "eng": 4.0,
+   "ok_lengths": [
+    12,
+    14,
+    16
+   ],
+   "kit": true
+  }
+ ],
+ "inserts": {
+  "P01": {
+   "M4": 3,
+   "M3": 7
+  },
+  "P02": {
+   "M4": 9
+  },
+  "P16": {
+   "M3": 2,
+   "M4": 2
+  },
+  "P05b": {
+   "M3": 2
+  },
+  "P07": {
+   "M3": 2
+  }
+ },
+ "deck_before_rotor": true,
+ "before_tube": [
+  "stop block",
+  "rail + carriages",
+  "motor hanger",
+  "knobs and rods"
+ ],
+ "plate_bolts": 9,
+ "sleeves": {
+  "housing": 3,
+  "plate": 9,
+  "lug": 4
+ },
+ "rod_L": {
+  "cage": 55.0,
+  "hanger": 55.0
+ },
+ "tube_L": 106.5,
+ "leg_h": 38.5
+}

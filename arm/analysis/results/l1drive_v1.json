@@ -1,0 +1,168 @@
+{
+ "checks": {
+  "608 seat pressure": {
+   "limit": 5.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "B1",
+   "unit": "MPa",
+   "value": 0.227525722
+  },
+  "608s straddle the belts": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "S2-5",
+   "unit": "",
+   "value": null
+  },
+  "L1 spars from one 1 m bar": {
+   "limit": 1000.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "L10",
+   "unit": "mm",
+   "value": 971.6
+  },
+  "M2 carriage yaw": {
+   "limit": 4.485,
+   "ok": true,
+   "op": "<=",
+   "ref": "SF 1.5",
+   "unit": "N*m",
+   "value": 1.203936485
+  },
+  "M2 rail clear": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2-7",
+   "unit": "mm",
+   "value": 2.0
+  },
+  "axle bending": {
+   "limit": 200.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "",
+   "unit": "MPa",
+   "value": 8.539205319
+  },
+  "axle length": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "",
+   "unit": "",
+   "value": null
+  },
+  "carriages on rails": {
+   "limit": 0.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 11.55
+  },
+  "jack screw tips": {
+   "limit": 1.5,
+   "ok": true,
+   "op": ">=",
+   "ref": "L6/E29",
+   "unit": "mm",
+   "value": 2.623009273
+  },
+  "nut bosses": {
+   "limit": 1.99,
+   "ok": true,
+   "op": ">=",
+   "ref": "S2-6, E2",
+   "unit": "mm",
+   "value": 2.0
+  },
+  "sled carriage screws clear the boss": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "L7",
+   "unit": "mm",
+   "value": 2.373032588
+  },
+  "sled travel room": {
+   "limit": 4.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 4.2
+  },
+  "spring seats": {
+   "limit": null,
+   "ok": true,
+   "op": null,
+   "ref": "system CAD load paths",
+   "unit": "",
+   "value": null
+  },
+  "stage-1 spring over boss": {
+   "limit": 1.0,
+   "ok": true,
+   "op": ">=",
+   "ref": "",
+   "unit": "mm",
+   "value": 2.25
+  },
+  "stage-2 pitch height": {
+   "limit": 25.0,
+   "ok": true,
+   "op": "<=",
+   "ref": "j2_v4 sec. 4",
+   "unit": "mm",
+   "value": 22.75
+  }
+ },
+ "script": "l1drive_v1",
+ "values": {
+  "R_lo608": {
+   "ref": "",
+   "unit": "N",
+   "value": 35.038961238
+  },
+  "R_up608": {
+   "ref": "",
+   "unit": "N",
+   "value": 1.991271287
+  },
+  "jack_st1_L": {
+   "ref": "",
+   "unit": "mm",
+   "value": 45.0
+  },
+  "jack_st2_L": {
+   "ref": "",
+   "unit": "mm",
+   "value": 40.0
+  },
+  "l1_spar_L": {
+   "ref": "",
+   "unit": "mm",
+   "value": 483.8
+  },
+  "pitch": {
+   "ref": "",
+   "unit": "mm",
+   "value": 22.75
+  },
+  "st1_Lw": {
+   "ref": "",
+   "unit": "mm",
+   "value": 19.388321477
+  },
+  "st2_Lw": {
+   "ref": "",
+   "unit": "mm",
+   "value": 15.738333352
+  }
+ },
+ "verdict": "ALL CHECKS OK"
+}

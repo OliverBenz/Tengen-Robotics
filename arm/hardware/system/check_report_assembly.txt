@@ -1,0 +1,45 @@
+GoArm linked assembly checks
+[1] links: 176 J1 parts (tools left out), module 2 from Elbow_assembly.FCStd, modules 3-4 placeholders and the environment from System.FCStd
+    every J1 part linked exactly once: OK
+    every link resolves to a valid shape: OK
+    every J1 link sits exactly where its part is in the J1 CAD (0 off: []): OK
+    rigid-body lists name only existing J1 parts: OK
+    every module-2 part linked exactly once (122, tools left out): OK
+    no module-2 placeholder of the system model is linked: OK
+    module-2 CAD at J1 = 0: J2 tube at (0.00, 300.00) vs (0, 300) (L1 along +Y): OK
+    glue line over the P01 arrow at J1 = -60°: line 240.0°, arrow 240.0° from +X (engraved floors found: 1 / 1, need 1 each; limit 2°): OK
+    real J2 rotor turned to the L2 placeholder's angle (root directions -157.5 vs -157.3 deg, limit 3): OK
+    environment linked on the base: 18 objects (board, stones, trays, bins, clamps, table): OK
+[1b] modules 3-5 linked, the L2 spars in both sockets, no clash across modules (every screw, washer, nut and insert drawn)
+    every module 4 head part linked exactly once (68): OK
+    every module 5 tray part linked exactly once (9): OK
+    every module 3 L2 spars part linked exactly once (2): OK
+    hardware linked: {'Base_assembly': 111, 'Elbow_assembly': 68, 'Head_assembly': 46} (screws, washers, nuts, sleeves, inserts)
+    V_L2_spar_L on its J2 root socket axis (0.000 mm, parallel 1.000000) and 28.7 mm in it (>= 25): OK
+    V_L2_spar_L clear of the rotor (0.000 mm3) and of the J2 cap screw heads (13.3 mm, >= 1): OK
+    V_L2_spar_R on its J2 root socket axis (0.000 mm, parallel 1.000000) and 28.7 mm in it (>= 25): OK
+    V_L2_spar_R clear of the rotor (0.000 mm3) and of the J2 cap screw heads (13.3 mm, >= 1): OK
+    no clash between modules in the display pose: 31 touching pairs checked, largest overlap 0.000 mm3 (none): OK
+[2] solve (return code 0)
+    solver converged: OK
+    base stays where its CAD put it (0.00e+00 mm, 0.00e+00 deg): OK
+    rotor stays where its CAD put it (0.00e+00 mm, 0.00e+00 deg): OK
+    slide_cage stays where its CAD put it (3.92e-14 mm, 0.00e+00 deg): OK
+    slide_hanger stays where its CAD put it (7.70e-14 mm, 0.00e+00 deg): OK
+    L2 stays where its CAD put it (0.00e+00 mm, 0.00e+00 deg): OK
+[3] joints move their bodies along their axes only
+    J1 revolute frame 1: on the axis (0.0e+00 mm), Z along it (|cos| 1.000000): OK
+    J1 revolute frame 2: on the axis (0.0e+00 mm), Z along it (|cos| 1.000000): OK
+    J1 limits = the hard stops [-60.0, 170.0] (P.J1, J1 clockwise) = [-170.0, 60.0] (FreeCAD, CCW): OK
+    slide_cage by 1.88 mm: body follows its joint (-0.64, -1.76, 0.00; 0.00 deg): OK
+    slide_cage back: body follows its joint (0.00, -0.00, 0.00; 0.00 deg): OK
+    slide_hanger by 1.88 mm: body follows its joint (-0.64, -1.76, 0.00; 0.00 deg): OK
+    slide_hanger back: body follows its joint (0.00, -0.00, 0.00; 0.00 deg): OK
+    J2 revolute frame 1: on the axis (0.0e+00 mm), Z along it (|cos| 1.000000): OK
+    J2 revolute frame 2: on the axis (0.0e+00 mm), Z along it (|cos| 1.000000): OK
+    slide_cage slider frame 1: on the axis (0.0e+00 mm), Z along it (|cos| 1.000000): OK
+    slide_cage slider frame 2: on the axis (3.6e-14 mm), Z along it (|cos| 1.000000): OK
+    slide_hanger slider frame 1: on the axis (0.0e+00 mm), Z along it (|cos| 1.000000): OK
+    slide_hanger slider frame 2: on the axis (5.8e-14 mm), Z along it (|cos| 1.000000): OK
+    saved pose: J1 0 deg (L1 along +Y), J2 112.7 deg (the system model's display elbow angle)
+RESULT: ALL CHECKS PASS

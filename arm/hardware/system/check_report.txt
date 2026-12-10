@@ -1,0 +1,28 @@
+GoArm system v1 (interface fidelity) - concept checks
+display pose t1 40.6 deg, t2 112.7 deg
+[OK] J1 envelope frame: J1 CAD envelope bbox x -115.0…115.0, y -190.0…50.0 = plate (-115.0, 115.0) × (-190.0, 50.0) (hash matches the J1 check report)
+[OK] arm vs base/env: min clearance 14.2 mm (L2+head vs M1_drive_deck_plate at near_row), limit 3.0
+[OK] Z stroke: cup tip 6…106 vs stone tops (74.0, 69.0) (+15 lift)
+[OK] belt over Q01: 3.5 mm
+[OK] L2 over J2 floor: 17.0 mm
+[OK] print size: all printed envelopes ≤ 240 mm
+[OK] bumper load path: carriage end face on the pads at the stroke bottom 0.00 mm, pads on the frame ledges 0.00 mm (≤ 0.05)
+[OK] Z stroke sweep: min 1.2 mm (Z_MGN7H_carriage vs Z_motor_screws_M3 at C0 211), limit 1.0
+[OK] carriages on rails: 11.5 mm to the nearest rail end at full travel (shapes)
+[OK] stage-2 pitch height: belt band 22.8 mm above the sled carriage face (shapes; j2_v4 sec. 4: ≤ 25)
+[OK] sled travel room: sled to Q01 (tail wall) 4.2 mm (shapes), travel 4.0
+[OK] L1 drive load paths: 20 contacts, worst gap 0.00 mm (M2_motor_J2 / M2_bracket), ≤ 0.05
+[OK] L1 drive clearances: all 32 L1 parts pairwise (intended contacts excepted): min 1.2 mm (Q01_L1_hub_tail vs J2_washer_st1_M2), limit 1.0
+[OK] spars seated: 8 ends, bonded length min 24.0 mm (L2_spar_L→Z), limit 20.0; max interference 0.0 mm³; L1_spar_L→Q01 77, L1_spar_L→Q02 49, L1_spar_R→Q01 77, L1_spar_R→Q02 48, L2_spar_L→J2 29, L2_spar_L→Z 24, L2_spar_R→J2 29, L2_spar_R→Z 24
+[OK] L2 root over the J2 belt: root bottom Z 183.0 = upper flange top, belt top 181.0: 1.0 mm
+[OK] J2 self-collision sweep: J2 14…164° (39 poses): L2+head vs L1 min 3.8 mm at 164° (limit 3.0), vs the J2 floor/sleeve 2.0 mm (running gap, limit 1.0)
+[OK] J2 stops: root face on pad at 163° 0.00 mm and 15° 0.00 mm (≤ 0.05); 1° inside the stops L2 clears posts and pads by 0.6 mm (≥ 0.5)
+[OK] back-reach hull model = the CAD: hull -125.7 vs CAD bounding box -125.7 mm at J1 100°, J2 70° (≤ 0.5; E18)
+[OK] commanded poses inside the soft limits: 366 poses (J2 20..162); outside: none
+[OK] free space behind the robot (commanded poses): furthest reach behind J1 349 mm at park (J1 150.0°, J2 160.0°) + 3.0 margin vs the placement rule 400 mm
+[OK] J1 homing stays inside the back wall: J2 min f(J1) never falls on a 1° grid from the switch (-45°) to the hard stop + overtravel 178.9° (f = 15.0° … 79.0°); falls: none
+[OK] folded arm inside the back wall at any J1: elbow on its J2 stop (163°), J1 -68.9…178.9°: 374 mm behind J1 vs the wall 397 (manual: fold the arm before switching on)
+[OK] firmware back-wall table covers every commanded pose: J2 min per J1 (5° steps, next step up used): 5 of 43 J1 steps restrict J2; violations: none
+[OK] workspace sweep: min 4.0 mm (M1_drive_deck_plate at J1 -68.9°, J2 163°), limit 3.0; J1 -68.9…178.9° (stops ± 8.9° overtravel), 12 poses with the cup over the base ran Z up (D57); incl. the module-2 CAD under L1 (lowest Z 110.8)
+[OK] info: reach behind J1 on the hard stops (arm moved by hand): 611 mm behind J1 at J1 178.9°, J2 15° (on the pads)
+RESULT: ALL CHECKS PASS

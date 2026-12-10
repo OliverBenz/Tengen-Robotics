@@ -1,0 +1,712 @@
+{
+ "source": "hardware/integration_v1/build_arm_v1.py (CAD v1.0)",
+ "groups": {
+  "base": {
+   "m": 2.6914681139323298,
+   "cg": [
+    -0.8805858394424014,
+    -73.36291630892924,
+    44.659989375275586
+   ],
+   "Izz_axis": 0.039137264377238225,
+   "parts": [
+    [
+     "E6_ballast_front_R",
+     475.1
+    ],
+    [
+     "E5_ballast_rear_L",
+     397.3
+    ],
+    [
+     "P01_top_plate",
+     393.0
+    ],
+    [
+     "V_M1_NEMA17",
+     340.0
+    ],
+    [
+     "P02_base_shell",
+     303.8
+    ],
+    [
+     "P10_J1_housing",
+     133.6
+    ],
+    [
+     "V_51108_upper",
+     110.0
+    ],
+    [
+     "V_51108_lower",
+     110.0
+    ],
+    [
+     "E1_controller_PCB",
+     80.0
+    ],
+    [
+     "E2_vacuum_pump",
+     60.0
+    ],
+    [
+     "V_M8_rod_90",
+     36.7
+    ],
+    [
+     "E3_valve",
+     30.0
+    ],
+    [
+     "P05_intermediate_90T_30T",
+     27.0
+    ],
+    [
+     "V_6808",
+     26.0
+    ],
+    [
+     "P06_motor_hanger",
+     25.6
+    ],
+    [
+     "P08_clamp_lug_L",
+     13.0
+    ],
+    [
+     "P08_clamp_lug_R",
+     13.0
+    ],
+    [
+     "V_608_bottom",
+     12.0
+    ],
+    [
+     "V_608_top",
+     12.0
+    ],
+    [
+     "V_M1_pulley_20T_metal",
+     8.0
+    ],
+    [
+     "V_M8_washer9021_lo",
+     6.2
+    ],
+    [
+     "V_M8_washer9021_up",
+     6.2
+    ],
+    [
+     "P07_home_switch_bracket",
+     5.8
+    ],
+    [
+     "V_M8_nylock",
+     5.2
+    ],
+    [
+     "E4_DC_jack",
+     5.0
+    ],
+    [
+     "V_jack_M4x25_hanger_a",
+     3.7
+    ],
+    [
+     "V_jack_M4x25_hanger_b",
+     3.7
+    ],
+    [
+     "V_jack_M4x25_axle_pull",
+     3.7
+    ],
+    [
+     "V_stud_M4rod_10",
+     2.9
+    ],
+    [
+     "V_stud_M4rod_165",
+     2.9
+    ],
+    [
+     "V_stud_M4rod_285",
+     2.9
+    ],
+    [
+     "V_M8_thin_nut_lo",
+     2.6
+    ],
+    [
+     "V_M8_thin_nut_up",
+     2.6
+    ],
+    [
+     "P13_axle_pull_yoke",
+     2.5
+    ],
+    [
+     "V_belt_stage2",
+     2.4
+    ],
+    [
+     "V_home_switch_KW11",
+     2.0
+    ],
+    [
+     "P14_thumb_wheel_10",
+     1.8
+    ],
+    [
+     "P14_thumb_wheel_165",
+     1.8
+    ],
+    [
+     "P14_thumb_wheel_285",
+     1.8
+    ],
+    [
+     "V_belt_stage1",
+     1.8
+    ],
+    [
+     "V_stud_washers_10",
+     1.5
+    ],
+    [
+     "V_stud_washers_165",
+     1.5
+    ],
+    [
+     "V_stud_washers_285",
+     1.5
+    ],
+    [
+     "P09b_spacer_mid",
+     1.4
+    ],
+    [
+     "V_pad_lo",
+     1.2
+    ],
+    [
+     "V_pad_hi",
+     1.2
+    ],
+    [
+     "P09a_spacer_top",
+     1.1
+    ],
+    [
+     "V_stud_lower_nut_10",
+     0.9
+    ],
+    [
+     "V_stud_top_nut_10",
+     0.9
+    ],
+    [
+     "V_stud_lower_nut_165",
+     0.9
+    ],
+    [
+     "V_stud_top_nut_165",
+     0.9
+    ],
+    [
+     "V_stud_lower_nut_285",
+     0.9
+    ],
+    [
+     "V_stud_top_nut_285",
+     0.9
+    ],
+    [
+     "V_jack_nut_axle_pull",
+     0.9
+    ],
+    [
+     "V_stud_springs_10",
+     0.3
+    ],
+    [
+     "V_stud_din125_10",
+     0.3
+    ],
+    [
+     "V_stud_springs_165",
+     0.3
+    ],
+    [
+     "V_stud_din125_165",
+     0.3
+    ],
+    [
+     "V_stud_springs_285",
+     0.3
+    ],
+    [
+     "V_stud_din125_285",
+     0.3
+    ],
+    [
+     "V_home_switch_lever",
+     0.2
+    ],
+    [
+     "P09c_shim",
+     0.1
+    ],
+    [
+     "V_padpin_lo",
+     0.1
+    ],
+    [
+     "V_padpin_hi",
+     0.1
+    ]
+   ]
+  },
+  "L1": {
+   "m": 1.4986158042836197,
+   "cg": [
+    54.08130321462445,
+    -0.00798104621364364,
+    137.0478460012191
+   ],
+   "Izz_axis": 0.04330154488994791,
+   "parts": [
+    [
+     "V_M2_NEMA17",
+     340.0
+    ],
+    [
+     "Q01_L1_adapter_tail",
+     223.9
+    ],
+    [
+     "Q04_J2_housing",
+     171.1
+    ],
+    [
+     "P03_J1_rotor_120T",
+     151.9
+    ],
+    [
+     "P04_J1_flange",
+     119.0
+    ],
+    [
+     "V_J2_51107_lower",
+     75.0
+    ],
+    [
+     "V_J2_51107_upper",
+     75.0
+    ],
+    [
+     "V_L1_cables_hose",
+     50.4
+    ],
+    [
+     "V_L1_spar_R",
+     39.0
+    ],
+    [
+     "V_L1_spar_L",
+     39.0
+    ],
+    [
+     "Q05_J2_cable_drum",
+     25.6
+    ],
+    [
+     "V_J2_6807",
+     25.0
+    ],
+    [
+     "V_J2_608_pair",
+     24.0
+    ],
+    [
+     "V_J2_M8_axle",
+     22.1
+    ],
+    [
+     "Q06_J2_intermediate_72T_30T",
+     15.2
+    ],
+    [
+     "Q03_L1_cable_channel",
+     13.4
+    ],
+    [
+     "V_J2_belt_stage2_852_9mm",
+     9.9
+    ],
+    [
+     "Q02_L1_bulkhead_100",
+     9.4
+    ],
+    [
+     "Q02_L1_bulkhead_200",
+     9.4
+    ],
+    [
+     "V_M2_pulley_20T",
+     8.0
+    ],
+    [
+     "V_M4x20_40",
+     3.5
+    ],
+    [
+     "V_M4x20_80",
+     3.5
+    ],
+    [
+     "V_M4x20_160",
+     3.5
+    ],
+    [
+     "V_M4x20_240",
+     3.5
+    ],
+    [
+     "V_M4x20_280",
+     3.5
+    ],
+    [
+     "V_M4x20_320",
+     3.5
+    ],
+    [
+     "V_J2_belt_stage1_202",
+     1.6
+    ],
+    [
+     "V_plunger6x6_200",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_200",
+     1.3
+    ],
+    [
+     "V_plunger6x6_600",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_600",
+     1.3
+    ],
+    [
+     "V_plunger6x6_1000",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_1000",
+     1.3
+    ],
+    [
+     "V_plunger6x6_1400",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_1400",
+     1.3
+    ],
+    [
+     "V_plunger6x6_1800",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_1800",
+     1.3
+    ],
+    [
+     "V_plunger6x6_2200",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_2200",
+     1.3
+    ],
+    [
+     "V_plunger6x6_2600",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_2600",
+     1.3
+    ],
+    [
+     "V_plunger6x6_3000",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_3000",
+     1.3
+    ],
+    [
+     "V_plunger6x6_3400",
+     1.3
+    ],
+    [
+     "V_setscrew_M6x6_3400",
+     1.3
+    ],
+    [
+     "V_dowel4x10_0",
+     1.0
+    ],
+    [
+     "V_dowel4x10_120",
+     1.0
+    ],
+    [
+     "V_dowel4x10_200",
+     1.0
+    ],
+    [
+     "V_springs6_200",
+     0.3
+    ],
+    [
+     "V_springs6_600",
+     0.3
+    ],
+    [
+     "V_springs6_1000",
+     0.3
+    ],
+    [
+     "V_springs6_1400",
+     0.3
+    ],
+    [
+     "V_springs6_1800",
+     0.3
+    ],
+    [
+     "V_springs6_2200",
+     0.3
+    ],
+    [
+     "V_springs6_2600",
+     0.3
+    ],
+    [
+     "V_springs6_3000",
+     0.3
+    ],
+    [
+     "V_springs6_3400",
+     0.3
+    ]
+   ]
+  },
+  "L2": {
+   "m": 0.48413141177840296,
+   "cg": [
+    121.2602759338866,
+    -1.4053504513896102,
+    181.3899704273048
+   ],
+   "Izz_axis": 0.014594709901677402,
+   "parts": [
+    [
+     "Q08_L2_flange_hub",
+     131.3
+    ],
+    [
+     "Q07_J2_rotor_100T",
+     81.3
+    ],
+    [
+     "Q10_head_plate",
+     54.7
+    ],
+    [
+     "V_L2_spar_R",
+     37.5
+    ],
+    [
+     "V_L2_spar_L",
+     37.5
+    ],
+    [
+     "V_head_28BYJ48",
+     37.0
+    ],
+    [
+     "Q09_L2_end_block",
+     35.9
+    ],
+    [
+     "V_head_MGN7_rail",
+     33.0
+    ],
+    [
+     "V_L2_cables_hose",
+     20.7
+    ],
+    [
+     "V_head_hose_cables",
+     8.8
+    ],
+    [
+     "Q11_head_pinion",
+     4.5
+    ],
+    [
+     "V_head_Z_switch",
+     2.0
+    ]
+   ]
+  },
+  "ZQ": {
+   "m": 0.07599266569988403,
+   "cg": [
+    291.87842728879366,
+    -0.2263659241529441,
+    110.23474247262838
+   ],
+   "Izz_axis": 0.006481157046941634,
+   "parts": [
+    [
+     "V_head_quill_tube",
+     25.7
+    ],
+    [
+     "Q12_head_slider_rack",
+     23.7
+    ],
+    [
+     "V_head_MGN7H_carriage",
+     15.0
+    ],
+    [
+     "V_head_bellows_cup",
+     8.0
+    ],
+    [
+     "Q13_head_quill_holder",
+     3.6
+    ]
+   ]
+  }
+ },
+ "ARM": {
+  "L1": 300.0,
+  "L2": 300.0,
+  "if_z": 113.0,
+  "adapter_z": [
+   113.0,
+   121.0
+  ],
+  "adapter_d": 96.0,
+  "belt2_z": [
+   122.5,
+   131.5
+  ],
+  "belt1_z": [
+   137.0,
+   143.0
+  ],
+  "pulley_flange": 1.5,
+  "j2_lo_thrust": [
+   133.5,
+   145.5
+  ],
+  "j2_web": [
+   145.5,
+   157.5
+  ],
+  "j2_up_thrust": [
+   157.5,
+   169.5
+  ],
+  "l2_flange": [
+   170.5,
+   182.5
+  ],
+  "l2_flange_d": 80.0,
+  "spar1_y": 30.0,
+  "spar1_z": 144.0,
+  "spar1_x": [
+   -35.0,
+   272.0
+  ],
+  "spar2_y": 22.0,
+  "spar2_z": 187.0,
+  "spar2_x": [
+   -30.0,
+   265.0
+  ],
+  "j2_block": [
+   240.0,
+   341.0,
+   82.0,
+   134.0
+  ],
+  "cable_z": [
+   109.0,
+   121.0
+  ],
+  "cable_x0": 50.0,
+  "clock_r": 40.0,
+  "clock_z": [
+   104.0,
+   120.0
+  ],
+  "m2_face": 159.0,
+  "tail_x": [
+   -140.0,
+   -35.0
+  ],
+  "inter_hub": [
+   144.5,
+   152.5
+  ],
+  "head_plate": [
+   268.0,
+   276.0,
+   -28.0,
+   24.0,
+   106.0,
+   262.0
+  ],
+  "rail": "MGN7",
+  "rail_L": 150.0,
+  "rail_z0": 108.0,
+  "rail_x": 276.0,
+  "stroke": 100.0,
+  "slider_L": 145.0,
+  "pinion_z": 230.0,
+  "pinion_y": -21.0,
+  "pinion_pd": 20.0,
+  "cup_drop": 105.0,
+  "cup_axis_x": 300.0,
+  "j2_soft": 162.0,
+  "j2_stop": 165.0,
+  "clear_margin": 3.0
+ },
+ "zq_c0_low": 108.0,
+ "zq_c0_high": 208.0,
+ "x_int2": -60.31082809440886,
+ "x_m2": -112.67218815769148,
+ "base_footprint": {
+  "x": [
+   -115.0,
+   115.0
+  ],
+  "y": [
+   -190.0,
+   50.0
+  ]
+ },
+ "clamp_lugs_y": -202.5,
+ "clamp_lugs_x": 95.0
+}
