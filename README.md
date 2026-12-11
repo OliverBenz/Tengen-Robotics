@@ -21,4 +21,5 @@ responsibility for costs or damage resulting from it ([details](arm/README.md#cu
 
 Hardware design (CAD, exports, renders, documentation): [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt).
 Software (CAD build scripts, calculations, generators, tests, firmware): [AGPL-3.0-only](LICENSES/AGPL-3.0-only.txt).
+The same texts are at the top level as [LICENSE](LICENSE) and [LICENSE-AGPL](LICENSE-AGPL).
 Details in [NOTICES.md](NOTICES.md); every file's license is listed in [REUSE.toml](REUSE.toml).
